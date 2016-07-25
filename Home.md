@@ -6,7 +6,7 @@
 
 ## AdBanner
 
-* [Get Ad Banners](adbanner/get_ad_banners.markdown)
+* [Get Ad Banners](https://github.com/StraaS/straas-document/wiki/Get-Ad-Banners)
 * [Get an Ad Banner](adbanner/get_an_ad_banner.markdown)
 
 ## Cateogry
