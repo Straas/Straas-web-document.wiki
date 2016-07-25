@@ -67,7 +67,7 @@
 
 ## Playlist
 
-* [Get Playlist Details](playlist/get_playlist_details.markdown)
+* [Get Playlist Details](https://github.com/StraaS/straas-document/wiki/Get-Playlist-Details)
 * [Get Playlist Details for End Users](playlist/get_playlist_details_for_end_users.markdown)
 * [Get Playlists](playlist/get_playlists.markdown)
 
