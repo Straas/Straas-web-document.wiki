@@ -62,7 +62,7 @@
 
   
 
-* [Get Order](order/get_order.markdown)
+* [Get Order](https://github.com/StraaS/straas-document/wiki/Get-Order)
 * [Get Orders](order/get_orders.markdown)
 
 ## Playlist
