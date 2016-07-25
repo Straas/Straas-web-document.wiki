@@ -1,5 +1,3 @@
-# Straas API Documentation
-
 ## AccountService
 
 * [Create Token](https://github.com/StraaS/straas-document/wiki/Create-Token)
