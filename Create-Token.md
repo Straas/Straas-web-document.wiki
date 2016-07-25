@@ -1,5 +1,3 @@
-## Create Token
-
 ### POST /api/v1/service/token
 
 Create an account service token.
