@@ -16,7 +16,7 @@
 ## Live
 
 * [Get Live Details](https://github.com/StraaS/straas-document/wiki/Get-Live-Details)
-* [Get Lives](live/get_lives.markdown)
+* [Get Lives](https://github.com/StraaS/straas-document/wiki/Get-Lives)
 
 ## Member
 
