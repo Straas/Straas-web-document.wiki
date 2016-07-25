@@ -9,7 +9,7 @@
 * [Get Ad Banners](https://github.com/StraaS/straas-document/wiki/Get-Ad-Banners)
 * [Get an Ad Banner](https://github.com/StraaS/straas-document/wiki/Get-an-Ad-Banner)
 
-## Cateogry
+## Category
 
 * [Get Categories](cateogry/get_categories.markdown)
 
