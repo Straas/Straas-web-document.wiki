@@ -1,1 +1,2 @@
-Buy a video
+## Paywall
+* [Buy a video asset]()
