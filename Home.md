@@ -25,7 +25,7 @@
 
 ## MemberToken
 
-* [Create Member Token](membertoken/create_member_token.markdown)
+* [Create Member Token](https://github.com/StraaS/straas-document/wiki/Create-Member-Token)
 
 ## Order
 
