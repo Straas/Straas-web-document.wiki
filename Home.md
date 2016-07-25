@@ -73,6 +73,6 @@
 
 ## Video
 
-* [Get Video Details](video/get_video_details.markdown)
-* [Get Video Details for End Users](video/get_video_details_for_end_users.markdown)
-* [Get Videos](video/get_videos.markdown)
+* [Get Video Details](https://github.com/StraaS/straas-document/wiki/Get-Video-Details)
+* [Get Video Details for End Users](https://github.com/StraaS/straas-document/wiki/Get-Video-Details-for-End-Users)
+* [Get Videos](https://github.com/StraaS/straas-document/wiki/Get-Videos)
