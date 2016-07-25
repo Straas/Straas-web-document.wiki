@@ -1,23 +1,24 @@
-## MemberToken
-
-* [Create Member Token](https://github.com/StraaS/straas-document/wiki/Create-Member-Token)
-
-## Order
-
-### Before Create Payment
-
-  Before starting a payment, you must:
-
-  1. Register a payment gateway account such as pay2go.
-  2. Enable the monetization module.
+# Prerequisites 
+Before starting a payment, you must:
+  1. Register a payment gateway account such as pay2go. StraaS currently support **智富通**.
+  2. Contact StraaS to enable the monetization module.
   3. Enter the StraaS CMS (Content Management System) and setup the payment gateway information (i.e. __key__ and __secret__).
-  4. Setup the monetization for your assets.
 
-  Now the monetization rules are available by [`GET /api/v1/account/monetization_rules`](#monetizationrules-get-monetization-rules).
+# Getting Started
+  After all the prerequisites are fulfilled, you can now start setup monetization rules through control panel of StraaS CMS.
+
+## Create Monetization Rule
+Each monetization rule indicates a video asset and 
+
+## List Monetization Rules
+
+the monetization rules are available by [`GET /api/v1/account/monetization_rules`](#monetizationrules-get-monetization-rules).
+
+### Create an Order
 
   
-### How to Begin Payment
-
+# Appendix
+## Payment Process
   The payment procedure is divided into 2 parts.
   The first part is the communication between a client device (denoted as CILENT in the following section), which is your customer from browser or mobile App, and your server (denoted as SERVER in the following section).
   The second part is between SERVER and your StraaS CMS (denoted as CMS in following section).
