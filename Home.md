@@ -21,7 +21,7 @@
 ## Member
 
 * [Create New Member](https://github.com/StraaS/straas-document/wiki/Create-New-Member)
-* [Get Member Information](member/get_member_information.markdown)
+* [Get Member Information](https://github.com/StraaS/straas-document/wiki/Get-Member-Information)
 
 ## MemberToken
 
