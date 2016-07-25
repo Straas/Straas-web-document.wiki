@@ -2,7 +2,7 @@
 
 ## AccountService
 
-* [Create Token](accountservice/create_token.markdown)
+* [Create Token](https://github.com/StraaS/straas-document/wiki/Create-Token)
 
 ## AdBanner
 
