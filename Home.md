@@ -68,7 +68,7 @@
 ## Playlist
 
 * [Get Playlist Details](https://github.com/StraaS/straas-document/wiki/Get-Playlist-Details)
-* [Get Playlist Details for End Users](playlist/get_playlist_details_for_end_users.markdown)
+* [Get Playlist Details for End Users](https://github.com/StraaS/straas-document/wiki/Get-Playlist-Details-for-End-Users)
 * [Get Playlists](playlist/get_playlists.markdown)
 
 ## Video
