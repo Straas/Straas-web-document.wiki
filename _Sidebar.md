@@ -2,6 +2,6 @@
 * [Buy a video asset]()
 
 ## Play a stream
-* [Introdution]()
+* [Intro]()
 * [iframe Embed Player]()
 * [SDK Player]()
