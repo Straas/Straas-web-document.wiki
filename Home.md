@@ -20,7 +20,7 @@
 
 ## Member
 
-* [Create New Member](member/create_new_member.markdown)
+* [Create New Member](https://github.com/StraaS/straas-document/wiki/Create-New-Member)
 * [Get Member Information](member/get_member_information.markdown)
 
 ## MemberToken
