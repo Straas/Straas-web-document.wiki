@@ -11,7 +11,7 @@
 
 ## Category
 
-* [Get Categories](cateogry/get_categories.markdown)
+* [Get Categories](https://github.com/StraaS/straas-document/wiki/Get-Categories)
 
 ## Live
 
