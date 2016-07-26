@@ -17,7 +17,7 @@ This section will introduce how use Straas iframe Embedded Player, it's easy to 
 
 In this Example, account_id is "straas-dev", video_id is "zKhrsFP6".
 
-We can see src include two query parameters：autoplay and loop. That means it will auto play this VOD when load the page and loop the VOD.
+You can see src include two query parameters：autoplay and loop. That means it will auto play this VOD when load the iframe and loop the VOD.
 
 * **Params**
 
