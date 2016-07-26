@@ -61,7 +61,7 @@ player = new Player('#player', {
 }, ...)
 ```
 
-* **term**
+* **type**
 
     Player.Type.LIVE：Only single VOD
 
@@ -69,6 +69,7 @@ player = new Player('#player', {
 
     Player.Type.LIVE：A live stream
 
+* **id** (required)：it means video id, you can get it from Straas management.
 
 ## Sample Code
 
