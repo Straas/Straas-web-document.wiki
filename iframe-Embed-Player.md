@@ -1,10 +1,10 @@
 Straas iframe Embed Player have 3 types of player.
 
-* Video：Only single VOD
+* [Video](Video)：Only single VOD
 * Playlist：A list of VOD playlist
 * Live：A live stream
 
-### Video
+### Video<a name="Video"></a>
 
 * url format
 
@@ -54,7 +54,7 @@ Straas iframe Embed Player have 3 types of player.
 </tbody>
 </table>
 
-### Playlist
+### Playlist<a name="Playlist"></a>
 
 * url format
 
@@ -104,7 +104,7 @@ Straas iframe Embed Player have 3 types of player.
 </tbody>
 </table>
 
-### Live
+### Live<a name="Live"></a>
 
 * url format
 
