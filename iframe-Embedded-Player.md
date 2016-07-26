@@ -1,10 +1,6 @@
 # Get Started
 
-Straas streams have three types.
-
-* [Video](#Video)：Only single VOD
-* [Playlist](#Playlist)：A list of VOD playlist
-* [Live](#Live)：A live stream
+This section will introduce how use Straas iframe Embedded Player, it's easy to play three types of Strass stream.
 
 ## Video<a name="Video"></a>
 
