@@ -1,6 +1,6 @@
 # Get Started
 
-This section will introduce how to use Straas iframe Embedded Player, it's easy to play three types of Strass stream：[Video](#Video), [Playlist](#Playlist), [Live](#Live)
+This section introduces how to use StraaS iframe Embedded Player, it's easy to play three types of StraaS stream：[Video](#Video), [Playlist](#Playlist), [Live](#Live)
 
 ## Video<a name="Video"></a>
 
@@ -17,7 +17,7 @@ This section will introduce how to use Straas iframe Embedded Player, it's easy 
 
 In this example, account_id is "straas-dev", video_id is "zKhrsFP6".
 
-Attribute src include two query parameters：autoplay and loop. That means it will auto play this VOD when load the iframe and always loop the VOD.
+Attribute src includes two query parameters：`autoplay` and `loop`. `autoplay` plays the video at the time player is loaded. `loop` play the same vod or next vod in the playlist.
 
 * **Params**
 
@@ -69,8 +69,7 @@ Attribute src include two query parameters：autoplay and loop. That means it wi
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/playlists/v5WchcLs?autoplay=1&loop=1&menu=1"></iframe>
 ```
 
-In this example, attribute src has a new parameter in query: menu.
-It means show playlist menu when value is 1.
+In this example, attribute src has a new parameter in query: `menu`, which means showing playlist menu when value is 1.
 
 * **Params**
 
