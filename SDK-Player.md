@@ -104,3 +104,7 @@ window.StraaSOnInit = function StraaSOnInit() {
   })
 }
 ```
+
+## Init player
+
+player = new Player('#player', ... , ...);
