@@ -38,7 +38,6 @@ curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
 1. To get a member token, you need to get an **account service token** and create a StraaS member first.
 
 2. Send a **GET** request to [create member token API](https://straas.github.io/web-document/#membertoken-create-member-token) to get a member token for your client:
-
 ```
 curl -X GET -H "Content-Type: application/x-www-form-urlencoded" \
 -H "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
