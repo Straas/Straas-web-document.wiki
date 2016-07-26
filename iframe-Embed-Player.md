@@ -17,11 +17,7 @@ Straas iframe Embed Player have 3 types of player.
 
 In this Example, account_id is "straas-dev", video_id is "zKhrsFP6".
 
-This iframe will allow fullscreen mode.
-
-we can see src include two query parameters：autoplay and loop. 
-
-That means it will auto play this VOD when load the page and loop the VOD.
+We can see src include two query parameters：autoplay and loop. That means it will auto play this VOD when load the page and loop the VOD.
 
 
 ```js
