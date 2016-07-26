@@ -42,14 +42,14 @@ Attribute src includes two query parameters：`autoplay` and `loop`. `autoplay` 
 <tr>
 <td>loop</td>
 <td>[1, 0]</td>
-<td>If set to 1, playlist loop</td>
+<td>If set to 1, playlist will loop</td>
 <td>no</td>
 <td>default 0 (false)</td>
 </tr>
 <tr>
 <td>menu</td>
 <td>[1, 0]</td>
-<td>If set to 1, it will playlist menu</td>
+<td>If set to 1, it will show playlist menu</td>
 <td>no</td>
 <td>default 1 (true)</td>
 </tr>
