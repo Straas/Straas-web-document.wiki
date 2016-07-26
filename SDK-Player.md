@@ -60,8 +60,6 @@ player = new Player('#player', {
 }, ...)
 ```
 
-Argument3 is event triggers.
-
 * **type**
 
     - Player.Type.LIVE：Only single VOD
@@ -89,6 +87,49 @@ Argument3 is event triggers.
 
     - playlistMenu：Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
 
+Argument3 is event triggers. You can get video status changed or error from these events.
+
+
+```js
+player = new Player(..., ... , events: {
+      onVideoChange: function onVideoChange(event) {
+        console.log(event)
+        /*
+          {
+            target: player
+            body: {
+              video: {
+                id: '84HhWLCK'
+              }
+            }
+          }
+        */
+      },
+      onError: function onError(event) {
+        console.log(event)
+        /*
+          {
+            target: player
+            body: {
+              // code: Player.ErrorReasonCode.UNAUTHORIZED // meaning: You haven't logged in
+              // code: Player.ErrorReasonCode.FORBIDDEN // meaning: You have logged in, but you don't have permission
+              code: Player.ErrorReasonCode.NOT_FOUND // meaning: The resource is not found
+              reason: 'Video 84HhWLCK not found'
+            }
+          }
+        */
+
+        // ok, now you can do something like this:
+        if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
+          alert(event.body.reason)
+        }
+
+        // You can get DOM of iframe through player.getIframe()
+        player.getIframe().style.border = '3px solid red'
+      },
+    },
+  }))
+```      
 
 ## Sample Code
 
