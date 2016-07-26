@@ -1,10 +1,9 @@
-## Create a member
-
 Every StraaS member has his own resource access right and his purchase records.
 Before using any API related to a StraaS member(e.g. check member's permission of a VOD),
 you have to create a relation between your members and StraaS members. It is better
 to construct the relation immediately when your new member signs up completely.
 
+## Create a member
 To create a new StraaS member, you should get an account service token first
 ([How to get an account token?](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)).
 Once you get the token then send a **POST** request to **Create New Member API**
