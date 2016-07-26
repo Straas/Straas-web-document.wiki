@@ -19,7 +19,7 @@ StraaS provides two ways to play stream：[iframe Embedded](#iframe) Player and 
 
 ## [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)<a name="iframe"></a>
 
-iframe is a html tag for embedded player, StraaS also support this type. If you don't need any javascript, StraaS iframe embedded player is suitable. StraaS iframe embedded player can't play VOD requiring  payment. If you try to do so, an error will be throwed.
+iframe is a html tag for embedded player, StraaS also support this type. If you don't need any javascript, StraaS iframe embedded player is suitable. StraaS iframe embedded player can't play VOD requiring  payment. If you try to do so, an error throw.
 
 ## [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)<a name="player"></a>
 
