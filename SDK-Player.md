@@ -38,6 +38,8 @@ var Player = StraaS.Player
 
 In index.js, it demonstrates how to get player instance.
 
+After get straas player, you need to init it by inject parameter.
+
 ```js
 // index.js
 var player
