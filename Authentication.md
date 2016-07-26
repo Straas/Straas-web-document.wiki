@@ -11,7 +11,6 @@ Members can only access their own assets such as a paid video or a public
 playlist by member tokens.
 
 ## Authenticate your API calls
-### Prerequisites
 To make authenticated calls to StraaS APIs, you should get an access token at
 first. Once you obtain the token, you can start using it to make authenticate
 requests. We use token based authentication. The BEARER token should be provided
