@@ -1,10 +1,10 @@
-# Get Started
+# Getting Started
 
-This section will introduce how to initialize a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
+This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides general control api, such as play, pause and stop and event to listen. 
 
 # Html Sample
 
-Below is a html sample which import Strass SDK and index.js, index.js will introduce how to use Straas SDK.
+Below is a html sample which import StraaS SDK and index.js, index.js is the example of using StraaS SDK.
 
 ```js
 <!DOCTYPE html>
