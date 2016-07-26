@@ -42,16 +42,11 @@ In index.js, it demonstrates how to get player instance.
 // index.js
 var player
 
-// Since SDK script is downloaded asynchronously, you have to define
-// function window.StraaSOnInit in advance. Once script is downloaded,
-// window.StraaSOnInit will be called automatically.
 window.StraaSOnInit = function StraaSOnInit() {
   console.log('onInit called')
 
-  // window.StraaS is available after SDK is downloaded
+  // Get straas player
   var StraaS = window.StraaS
-
-  // StraaS.Player is the player constructor of StraaS
   var Player = StraaS.Player
 
   // First argument is a string, which is a css selector, that indicates the parent DOM of the embbed iframe
