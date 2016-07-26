@@ -1,7 +1,8 @@
 ## Authentication
-* [Two types of access tokens]()
-* [Get an account service token]()
-* [Get a member token]()
+* [Access tokens](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens)
+* [Get an account service token](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)
+* [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
+* [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
 ## Paywall
 * [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
