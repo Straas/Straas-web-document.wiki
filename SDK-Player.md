@@ -46,7 +46,7 @@ Player = new Player(Argument1, Argument2);
 ```
 
 **Argument1** is DOM element(ex: div), in this example is div tag `player`.
-Here select it through "#player" and indicates it to **Argument1**.
+Here select it through `#player` and indicates it to **Argument1**.
 
 ```js
 player = new Player('#player', ...);
