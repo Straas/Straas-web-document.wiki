@@ -12,7 +12,7 @@ Monetization rule the unit of selling content. Each monetization rule includes `
 
   We are planning create monetization rule through api in near future.
 
-## List Monetization Rules
+## List monetization rules
 After your server get the account token ([How to get an account token?](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)), your server can get monetization rules for specific `video_ids` or `playlist_ids` by RESTful API.
 
 Let's say I want to list all the related monetization rules of the video1 and video2.
@@ -20,13 +20,19 @@ Let's say I want to list all the related monetization rules of the video1 and vi
 curl -X GET --header 'Accept: application/json' 
 --header 'Authorization: Bearer <account token>' 
 -d 'video_ids=<videoid1>,<videoid2>' 
-'http://dev.straas.io:3000/api/v1/monetization_rules?page=1&per_page=1&type=video'
+'https://cms.straas.io/api/v1/monetization_rules?page=1&per_page=1&type=video'
 ```
 The detail api reference please see [link](https://straas.github.io/web-document/#monetizationrules-get-monetization-rules).
 
-
-### Create an Order
-
+## Buy a online video (monetization rule)
+To buy a ticket, or buy a monetization rule, your server needs to create an **order** in StraaS paywall system.
+```
+curl -X POST --header 'Accept: application/json' 
+--header 'Authorization: Bearer <account token>' 
+-d '{ "member_id":<your member's id>,
+"monetization_rule_id"=<monetization rule id>}'
+'https://api/v1/account/orders'
+```
   
 # Appendix
 ## Payment Process
