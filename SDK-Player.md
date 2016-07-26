@@ -163,7 +163,7 @@ player = new Player(..., ... , events: {
 
 ## Get iframe from player
 
-You can get iframe object from player instance.
+You can get iframe object from player API getIframe().
 
 ```js
 var iframe = player.getIframe()
