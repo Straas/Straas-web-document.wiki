@@ -1,6 +1,6 @@
-Straas provides two ways to play stream.
-
 # Prerequisites 
+
+Straas provides two ways to play stream.
 
 Before starting using iframe Embed Player or SDK Player, you must:
   1. Register a straas account.
