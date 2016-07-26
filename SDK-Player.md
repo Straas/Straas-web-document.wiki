@@ -1,6 +1,6 @@
 # Get Started
 
-This section will introduce how to init a SDK player. SDK player provides general player control api, such as 'play', 'pause', 'stop'.
+This section will introduce how to init a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
 
 # Sample Player
 
