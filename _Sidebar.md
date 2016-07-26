@@ -1,5 +1,5 @@
 ## Paywall
-* [Buy a video asset]()
+* [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
 
 ## Play a stream
 * [Introducution](https://github.com/StraaS/web-document/wiki/Introducution)
