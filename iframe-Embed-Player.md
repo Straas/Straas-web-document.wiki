@@ -9,7 +9,9 @@ Straas iframe Embed Player have 3 types of player.
 
 * url format
 
-**`https://app.straas.net/[account_id]/videos/[video_id]`**
+<pre><code class="lang-link">https://app.straas.net/[account_id]/videos/[video_id]
+</code></pre>
+
 * Embed html example
 
 **`<iframe frameborder="0" allowfullscreen="allowfullscreen" width="640" height="360" src="https://app.straas.net/straas-dev/videos/zKhrsFP6?autoplay=1&loop=1"></iframe>`**
