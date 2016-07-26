@@ -26,7 +26,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 
 ## How to use Strass SDK<a name="HowTouseStrassSDK"></a>
 
-In index.js, it writes code as below to get player instance.
+In `index.js`, it writes code as below to get player instance.
 
 ```js
 // First, get Straas instance using window.StraaS 
@@ -39,7 +39,7 @@ Player = new Player(Argument1, Argument2);
 
 ## Initialize player<a name="InitializePlayer"></a>
 
-After getting Straas player instance, you need to initialize it.
+After getting StraaS player instance, you need to initialize it.
 
 ```js
 Player = new Player(Argument1, Argument2);
@@ -75,14 +75,14 @@ player = new Player('#player', {
     - Player.Type.LIVE：A live stream
 
 * **id** (required)：
-    - It means video id, you can get it from Straas management.
+    - It means video id, you can get it from StraaS management.
 
 * **accountId** (required)：
-    - Put your Straas account id at this column.
+    - Put your StraaS account id at this column.
 
 * **token** (optional)：
 
-    This token means jwt token, you get this token from [Straas API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
+    This token means jwt token, you get this token from [StraaS API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
     
     - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest. 
     - This token is for verifying whether this user has permission to access this video or not.
