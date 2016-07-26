@@ -37,7 +37,7 @@ On successful authentication the request returns a token in the following form:
 
 Once you get the account level token, you can use it in your next account level API requests.
 
-### Get an member level token
+### Get a member level token
 To get a member level API token, you need to get an **account level token** and 
 **member id** first.
 
