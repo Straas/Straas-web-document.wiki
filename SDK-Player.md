@@ -37,8 +37,8 @@ Player = new Player(Argument1, Argument2, Argument3);
 
 ## Init player
 
-**Argument1 is parent DOM of the embedded iframe, in this example is div tag "player".**
-**Here select it via "#player" and indicates it to Parameter1.**
+###Argument1 is parent DOM of the embedded iframe, in this example is div tag "player".
+Here select it via "#player" and indicates it to Parameter1.
 
 ```js
 player = new Player('#player', ... , ...);
