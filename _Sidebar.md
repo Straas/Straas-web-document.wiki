@@ -1,3 +1,8 @@
+## Authentication
+* [Two types of access tokens]()
+* [Get an account service token]()
+* [Get a member token]()
+
 ## Paywall
 * [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
 
