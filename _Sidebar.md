@@ -5,10 +5,10 @@
 * [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
 ## Sell your content
-* [Prerequisites](https://github.com/StraaS/web-document/wiki/Order-and-Payment#prerequisites)
-* [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Order-and-Payment#create-your-monetization-rule)
-* [List monetization rules](https://github.com/StraaS/web-document/wiki/Order-and-Payment#list-monetization-rules)
-* [Sell content to your customers](https://github.com/StraaS/web-document/wiki/Order-and-Payment#sell-content-to-your-customers)
+* [Prerequisites](https://github.com/StraaS/web-document/wiki/Content-Monetization#prerequisites)
+* [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Content-Monetization#create-your-monetization-rule)
+* [List monetization rules](https://github.com/StraaS/web-document/wiki/Content-Monetization#list-monetization-rules)
+* [Sell content to your customers](https://github.com/StraaS/web-document/wiki/Content-Monetization#sell-content-to-your-customers)
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
