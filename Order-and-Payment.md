@@ -1,18 +1,19 @@
 # Prerequisites 
 Before starting a payment, you must:
+  1. Enable your StraaS monetization module.
   1. Register a payment gateway account such as pay2go. StraaS currently support **智富通**.
   2. Contact StraaS to enable the monetization module.
   3. Enter the StraaS CMS (Content Management System) and setup the payment gateway information (i.e. __key__ and __secret__).
 
 # Getting Started
-  After all the prerequisites are fulfilled, you can now start setup monetization rules through control panel of StraaS CMS.
+## Create your monetization rule
+  After all the prerequisites are fulfilled, you can now start setup monetization rules through control panel of StraaS CMS. 
+Monetization rule the unit of selling content. Each monetization rule includes `video or playlist`, `price`,  and `valid duration` that can be configured. 
 
-## Create Monetization Rule
-Each monetization rule indicates a video asset and 
+  We are planning create monetization rule through api in near future.
 
 ## List Monetization Rules
-
-the monetization rules are available by [`GET /api/v1/account/monetization_rules`](#monetizationrules-get-monetization-rules).
+The monetization rules are available by [`GET /api/v1/account/monetization_rules`](#monetizationrules-get-monetization-rules).
 
 ### Create an Order
 
@@ -35,3 +36,4 @@ the monetization rules are available by [`GET /api/v1/account/monetization_rules
      * After SERVER received the response from CMS, SERVER MUST redirect CLIENT to `redirect_rul` provided by CMS (Http status 302).
      * All the transaction and data model will be handled in the page of `redirect_url`.
   4. After the transaction is accomplished, CLIENT will be redirected to the `return_url` provided by SERVER, and the whole procedure is accomplished.
+***
