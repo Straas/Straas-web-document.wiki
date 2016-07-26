@@ -41,8 +41,9 @@ https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#c
 
 Send a **GET** request to [create member token API](https://straas.github.io/web-document/#membertoken-create-member-token) to get a member token for your client:
 ```
-curl -X GET -H "Content-Type: application/x-www-form-urlencoded" \
--H "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
+curl -X GET --header "Content-Type: application/x-www-form-urlencoded" \
+--header 'Accept: application/json' \
+--header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
 The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/web-document/#accountservice-create-token).  
