@@ -63,18 +63,18 @@ This iframe will allow fullscreen mode, and we can see src include query paramet
 
 ## Playlist<a name="Playlist"></a>
 
-* url format
+* **url format**
 
 <pre><code>https://app.straas.net/[account_id]/playlists/[playlist_id]
 </code></pre>
 
-* Embed html example
+* **Embed html example**
 
 ```js
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/playlists/v5WchcLs?autoplay=1&loop=1&menu=1"></iframe>
 ```
 
-* Params
+* **Params**
 
 <table>
 <thead>
@@ -113,18 +113,18 @@ This iframe will allow fullscreen mode, and we can see src include query paramet
 
 ## Live<a name="Live"></a>
 
-* url format
+* **url format**
 
 <pre><code>https://app.straas.net/[account_id]/lives/[live_id]
 </code></pre>
 
-* Embed html example
+* **Embed html example**
 
 ```js
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/lives/v5WabcLs?autoplay=1"></iframe>
 ```
 
-* Params
+* **Params**
 
 <table>
 <thead>
