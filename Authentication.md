@@ -63,7 +63,7 @@ service token(for account level API) or the member token(for member level API).
 
 Example:
 ```
-curl -X GET -H "Content-Type: application/x-www-form-urlencoded" \
+curl -X GET -H "Accept: application/json" \
 -H "Authorization: Bearer <YOUR_TOKEN>" \
-"https://cms.straas.io/api/v1/account/videos"
+"https://cms.straas.io/api/v1/account/videos?page=1&per_page=10"
 ```
