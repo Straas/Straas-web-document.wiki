@@ -101,7 +101,7 @@ In this example, attribute src has a new parameter in query: `menu`, which means
 <tr>
 <td>menu</td>
 <td>[1, 0]</td>
-<td>If set to 1, it will playlist menu</td>
+<td>If set to 1, it will show playlist menu</td>
 <td>no</td>
 <td>default 1 (true)</td>
 </tr>
