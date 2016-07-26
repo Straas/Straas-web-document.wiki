@@ -102,7 +102,7 @@ player = new Player('#player', {
 **events** is also included in **Argument2**, it handle video changed event or error event.
 
 ```js
-player = new Player(...,{
+player = new Player(..., {
     ...
     events: {
       onVideoChange: function onVideoChange(event) {
