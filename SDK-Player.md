@@ -60,6 +60,8 @@ player = new Player('#player', {
 }, ...)
 ```
 
+Argument3 is event triggers.
+
 * **type**
 
     - Player.Type.LIVE：Only single VOD
