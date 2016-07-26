@@ -27,6 +27,8 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
 
 * How to use Strass SDK
 
+In index.js, it demonstrates how to get player instance.
+
 <pre><code>var Player = StraaS.Player</code></pre>
 
 
