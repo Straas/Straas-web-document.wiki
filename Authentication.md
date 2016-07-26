@@ -52,7 +52,7 @@ curl -X GET -H "Content-Type: application/x-www-form-urlencoded" \
 }
 ```
 
-## Making Authenticated API Requests
+## Make Authenticated API Requests
 Once you get the token, you can add the following header to your request
 `Authorization: Bearer <YOUR_TOKEN>` to make an authenticated requests.
 The `<YOUR_TOKEN>` is the value of the account service token(for account level API)
