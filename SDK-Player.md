@@ -81,9 +81,9 @@ player = new Player('#player', {
 
 * **token** (optional)：
 
-    This token means jwt token, you will get this token from Straas API. And your end-user will keep this token in their device.
+    This token means jwt token, you will get this token from Straas API. And your end-user should keep this token in their device.
     
-    - Guest does not have token that means Null, if this column is Null, SDK will assume this user is guest. 
+    - Guest does not have token (Null), if this column is Null, SDK will assume this user is a guest. 
     - Get token from end-user to verify whether user has permission to see this video or not.
     - SDK will verify token when VOD need to check permission. 
 
