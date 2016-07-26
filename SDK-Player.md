@@ -63,11 +63,15 @@ player = new Player('#player', {
 
 * **type**
 
-    Player.Type.LIVE：Only single VOD
+    - Player.Type.LIVE：Only single VOD
 
-    Player.Type.PLAYLIST：A list of VOD playlist
+    - Player.Type.PLAYLIST：A list of VOD playlist
 
-    Player.Type.LIVE：A live stream
+    - Player.Type.LIVE：A live stream
+
+* **id** (required)：
+
+it means video id, you can get it from Straas management.
 
 * **id** (required)：it means video id, you can get it from Straas management.
 
