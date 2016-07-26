@@ -1,4 +1,4 @@
-### Get Started
+# Get Started
 
 This section will introduce how to init a SDK player.
 
