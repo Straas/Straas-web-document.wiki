@@ -1,6 +1,6 @@
 # Getting Started
 
-This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides general control api, such as play, pause and stop and event to listen. 
+This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen. 
 
 # Html Sample
 
