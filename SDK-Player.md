@@ -4,9 +4,7 @@ This section will introduce how to init a SDK player.
 
 * Import Strass SDK
 
-<pre><code><script src="//app.straas.net/straas_sdk" async></script></code></pre>
-<pre><code class="lang-link">https://app.straas.net/[account_id]/videos/[video_id]
-</code></pre>
+<code><script src="//app.straas.net/straas_sdk" async></script></code>
 
 Below is a html sample which import Strass SDK and index.js, index will introduce how to get player from SDK.
 
