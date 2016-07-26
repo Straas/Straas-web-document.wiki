@@ -2,7 +2,7 @@
 
 This section will introduce how to init a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
 
-# Sample Player
+# Html Sample
 
 Below is a html sample which import Strass SDK and index.js, index.js will introduce how to get player from Straas SDK.
 
