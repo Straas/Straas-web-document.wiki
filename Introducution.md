@@ -2,10 +2,10 @@
 
 Straas provides two ways to play stream.
 
-Before starting using iframe Embed Player or SDK Player, you must:
-  1. Register a straas account.
-  2. Get straas account id and video id.
-  3. Take jwt token from your end-user for verify permission (SDK Player only).
+Before starting using iframe Embedded Player or SDK Player, you must:
+  1. Register a Straas account.
+  2. Get Straas account id and video id.
+  3. Take jwt token from your end-user for verifying permission (SDK Player only).
 
 ## [iframe Embed Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)
 
