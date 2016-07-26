@@ -121,14 +121,14 @@ player = new Player(..., ... , events: {
           {
             target: player
             body: {
-              code: Player.ErrorReasonCode.NOT_FOUND
+              code: Player.ErrorReason.NOT_FOUND
               reason: 'Video 84HhWLCK not found'
             }
           }
         */
 
         // ok, now you can do something like this:
-        if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
+        if (Player.ErrorReason.UNAUTHORIZED === event.body.code) {
           alert(event.body.reason)
         }
       },
@@ -156,9 +156,9 @@ player = new Player(..., ... , events: {
     
     - body：
         - code
-            - Player.ErrorReasonCode.UNAUTHORIZED：You haven't logged in
-            - Player.ErrorReasonCode.FORBIDDEN：You have logged in, but you don't have permission
-            - Player.ErrorReasonCode.NOT_FOUND：The resource is not found
+            - Player.ErrorReason.UNAUTHORIZED：You haven't logged in
+            - Player.ErrorReason.FORBIDDEN：You have logged in, but you don't have permission
+            - Player.ErrorReason.NOT_FOUND：The resource is not found
         - reason：Error message
 
 ## Get iframe from player
@@ -212,14 +212,14 @@ window.StraaSOnInit = function StraaSOnInit() {
           {
             target: player
             body: {
-              code: Player.ErrorReasonCode.NOT_FOUND
+              code: Player.ErrorReason.NOT_FOUND
               reason: 'Video 84HhWLCK not found'
             }
           }
         */
 
         // ok, now you can do something like this:
-        if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
+        if (Player.ErrorReason.UNAUTHORIZED === event.body.code) {
           alert(event.body.reason)
         }
 
