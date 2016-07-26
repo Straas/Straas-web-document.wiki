@@ -1,10 +1,3 @@
-# Prerequisites 
-
-Before starting using SDK Player, you must:
-  1. Register a straas account.
-  2. Get straas account id and video id.
-  3. Take jwt token from your end-user for verify permission.
-
 # Get Started
 
 This section will introduce how to init a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
