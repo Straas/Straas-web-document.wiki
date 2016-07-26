@@ -6,6 +6,8 @@ This section will introduce how to init a SDK player.
 
 <code><script src="//app.straas.net/straas_sdk" async></script></code>
 
+<code>&lt;script src="https://gist.github.com/jonschlinkert/5854601.js"&gt;&lt;/script&gt;</code>
+
 Below is a html sample which import Strass SDK and index.js, index will introduce how to get player from SDK.
 
 <pre><code class="lang-html"><span class="hljs-meta">&lt;!DOCTYPE html&gt;</span>
