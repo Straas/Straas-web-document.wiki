@@ -4,10 +4,10 @@
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
 * [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
-## Paywall
+## Sell your content
 * [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
 
 ## How to play a stream
-* [Introducution](https://github.com/StraaS/web-document/wiki/Introducution)
+* [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
 * [iframe Embed Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
