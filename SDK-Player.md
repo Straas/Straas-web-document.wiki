@@ -34,7 +34,7 @@ var StraaS = window.StraaS
 // Second, get player from StraaS.Player
 var Player = StraaS.Player
 // Last, initialize the player
-Player = new Player(Argument1, Argument2, Argument3);
+Player = new Player(Argument1, Argument2);
 ```
 
 ## Initialize player
@@ -49,7 +49,7 @@ Player = new Player(Argument1, Argument2);
 Here select it through "#player" and indicates it to **Argument1**.
 
 ```js
-player = new Player('#player', ... , ...);
+player = new Player('#player', ...);
 ```
 
 **Argument2** is an object with all the required and optional configuration related to video, and event triggers.
@@ -102,9 +102,8 @@ player = new Player('#player', {
 **events** is also included in **Argument2**, it handle video changed event or error event.
 
 ```js
-player = new Player(..., {
-    type: Player.Type.PLAYLIST,
-    ...,
+player = new Player(...,{
+    ...
     events: {
       onVideoChange: function onVideoChange(event) {
         console.log(event)
