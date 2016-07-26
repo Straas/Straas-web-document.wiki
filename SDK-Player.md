@@ -76,8 +76,10 @@ player = new Player('#player', {
 * **accountId** (required)：
     - Put your Straas account id at this column.
 
-* **token** (required)：
-    - A jwt token, get it from end-user to verify whether user has permission to see this video or not.
+* **token** (optional)：
+    - Null when guest, guest does not have token. 
+    - Get token from end-user to verify whether user has permission to see this video or not.
+    - SDK will verify token when VOD need to check permission. 
 
 ## Sample Code
 
