@@ -4,7 +4,7 @@ This section introduces how to initialize a StraaS player by iframe SDK. StraaS 
 
 # Html Sample
 
-Below is a html sample which import StraaS SDK and index.js, index.js is the example of using StraaS SDK.
+Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the example of using StraaS SDK.
 
 ```js
 <!DOCTYPE html>
