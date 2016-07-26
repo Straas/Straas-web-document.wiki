@@ -33,16 +33,33 @@ var StraaS = window.StraaS
 // Second, get player from StraaS.Player
 var Player = StraaS.Player
 // Last, init the player
-Player = new Player(parameter1, parameter2, parameter3);
+Player = new Player(Argument1, Argument2, Argument3);
 ```
 
 ## Init player
 
-Parameter1 is parent DOM of the embedded iframe, in this example is div tag "player".
+Argument1 is parent DOM of the embedded iframe, in this example is div tag "player".
 Here select it via "#player" and indicates it to Parameter1.
 
 ```js
 player = new Player('#player', ... , ...);
+```
+
+Argument2 is an object with all the required and optional configuration related to video.
+
+
+```js
+player = new Player(..., {
+    type: Player.Type.PLAYLIST, /* Player.Type.VIDEO (default), Player.Type.VIDEO, Player.Type.PLAYLIST */
+    id: '84HhWLCK', // required, put <videoId>'84HhWLCK' for video, or <playlistId>'MNtwmJS4' for playlist
+    accountId: 'straas.io', // required, please replace by your own accountId
+    token: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9', // null, if guest
+    playerVars: {
+      loopPlay: Player.LoopPlay.YES, // Player.LoopPlay.YES, Player.LoopPlay.NO (default)
+      autoPlay: Player.AutoPlay.YES, // Player.AutoPlay.YES, Player.AutoPlay.NO (default)
+      playlistMenu: Player.PlaylistMenu.YES, // Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
+    }, ...
+  })
 ```
 
 ## Sample Code
