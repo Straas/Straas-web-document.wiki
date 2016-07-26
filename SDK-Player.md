@@ -62,9 +62,12 @@ player = new Player('#player', {
 ```
 
 * **term**
-** Player.Type.LIVE：Only single VOD
-** Player.Type.PLAYLIST：A list of VOD playlist
-** Player.Type.LIVE：A live stream
+
+    Player.Type.LIVE：Only single VOD
+
+    Player.Type.PLAYLIST：A list of VOD playlist
+
+    Player.Type.LIVE：A live stream
 
 
 ## Sample Code
