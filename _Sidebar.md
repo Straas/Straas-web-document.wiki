@@ -15,6 +15,10 @@
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
+    - Prerequisites
+    - Getting Started
+    - Stream types
+    - Utilizing StraaS player
 * [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
     - Getting Started
