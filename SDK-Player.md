@@ -34,6 +34,8 @@ var StraaS = window.StraaS
 var Player = StraaS.Player
 ```
 
+## Sample Code
+
 In index.js, it demonstrates how to get player instance.
 
 ```js
