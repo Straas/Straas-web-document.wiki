@@ -84,8 +84,8 @@ player = new Player('#player', {
     This token means jwt token, you will get this token from [Straas API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
     
     - Guest does not have token (Null), if this column is Null, SDK will assume this user is a guest. 
-    - Get token from end-user to verify whether user has permission to see this video or not.
-    - SDK will verify token when VOD need to check permission. 
+    - This token is for verifying whether this user has permission to access this video or not.
+    - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
 * **playerVars** (optional)：
     - loopPlay
