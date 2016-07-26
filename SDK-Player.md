@@ -61,8 +61,7 @@ player = new Player('#player', {
 }, ...)
 ```
 
-* **term**
-: definition
+* **term**: definition
 
 ## Sample Code
 
