@@ -19,3 +19,8 @@
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
     - Getting Started
     - Html Sample
+        - Import Strass SDK
+        - How to use Strass SDK
+        - Initialize player
+        - Get iframe from player
+        - Sample Code
