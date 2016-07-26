@@ -41,9 +41,10 @@ To get a member level API token, you need to get an **account level token** and
 **member id** first.
 
 Send a GET request to **create member token API** to get a member token for your client:
+
 ```
 curl -X GET --header "Content-Type: application/x-www-form-urlencoded" \
---header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>"
+--header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
 
