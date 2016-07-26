@@ -1,4 +1,4 @@
-iframe is a html tag which is simple to embed on html page or some social network such as Facebook, Google+.
+iframe is a html tag which is simple to embed on html page.
 
 Straas iframe Embed Player have 3 types of player.
 * Video：Only single VOD
