@@ -1,5 +1,3 @@
-## Authentication(https://github.com/StraaS/web-document/wiki/Authentication)
-
 ## Paywall
 * [Buy a video asset]()
 
