@@ -52,7 +52,7 @@ Here select it via "#player" and indicates it to Parameter1.
 player = new Player('#player', ... , ...);
 ```
 
-**Argument2** is an object with all the required and optional configuration related to video.**
+**Argument2** is an object with all the required and optional configuration related to video.
 
 
 ```js
@@ -98,7 +98,7 @@ player = new Player('#player', {
         - Player.PlaylistMenu.YES (default)
         - Player.PlaylistMenu.NO
 
-**Argument3** is event triggers. Get video changed event or error event.**
+**Argument3** is event triggers. Get video changed event or error event.
 
 ```js
 player = new Player(..., ... , events: {
