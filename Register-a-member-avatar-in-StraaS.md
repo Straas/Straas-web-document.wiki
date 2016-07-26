@@ -6,7 +6,8 @@ to construct the relation immediately when your new member signs up completely.
 ## Create a new member
 To create a new StraaS member, you should get an account service token first
 ([How to get an account token?](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)).
-Once you get the token then send a **POST** request to **Create New Member API**
+Once you get the token then send a **POST** request to [Create New Member API]
+(https://straas.github.io/web-document/#member-create-new-member)
 to create a new member.
 ```
 curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
