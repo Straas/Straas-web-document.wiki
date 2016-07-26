@@ -45,8 +45,8 @@ After getting Straas player instance, you need to initialize it.
 Player = new Player(Argument1, Argument2, Argument3);
 ```
 
-**Argument1** is parent DOM of the embedded iframe, in this example is div tag "player".
-Here select it via "#player" and indicates it to Parameter1.
+**Argument1** is DOM element(ex: div), in this example is div tag "player".
+Here select it through "#player" and indicates it to **Argument1**.
 
 ```js
 player = new Player('#player', ... , ...);
