@@ -14,6 +14,9 @@ Straas provides two ways to play stream：[iframe Embedded](#iframe) Player and 
 * Playlist：A list of VOD playlist
 * Live：A live stream
 
+
+# Two ways for Strass player
+
 ## [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)<a name="iframe"></a>
 
 iframe is a html tag for embedded player. Straas also support this type, if no coding is required, Straas iframe embedded player is suitable. Straas iframe embedded player can't play VOD which is required to do payment, if you try to embed a video in iframe which need to pay, it will throw no permission error.
