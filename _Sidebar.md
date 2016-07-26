@@ -4,6 +4,9 @@
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
 * [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
+## Register a member avatar in StraaS
+* [Create a StraaS member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-member)
+
 ## Sell your content
 * [Prerequisites](https://github.com/StraaS/web-document/wiki/Content-Monetization#prerequisites)
 * [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Content-Monetization#create-your-monetization-rule)
