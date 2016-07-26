@@ -99,7 +99,7 @@ player = new Player('#player', {
         - Player.PlaylistMenu.YES (default)
         - Player.PlaylistMenu.NO
 
-**events** is also included in **Argument2**, it handle video changed event or error event.
+**events** parameter is also included in **Argument2**, it handle video changed event or error event.
 
 ```js
 player = new Player(..., {
