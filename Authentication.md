@@ -20,7 +20,7 @@ in an Authorization header for all account APIs and all member APIs.
 To get an account level API token, you should get the **uid** and **secret**
 from StraaS team at first.
 
-Send a POST request to **create account token API** to get a valid access token:
+Send a **POST** request to [create account token API](https://straas.github.io/web-document/#accountservice-create-token) to get a valid access token:
 ```
 curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
 -d "uid=<YOUR_APPLICATION_UID>&secret=<YOUR_APPLICATION_SECRET>&type=account_service" \
@@ -40,7 +40,7 @@ Once you get the account level token, you can use it in your next account level 
 To get a member level API token, you need to get an **account level token** and 
 **member id** first.
 
-Send a GET request to **create member token API** to get a member token for your client:
+Send a **GET** request to [create member token API](https://straas.github.io/web-document/#membertoken-create-member-token) to get a member token for your client:
 
 ```
 curl -X GET --header "Content-Type: application/x-www-form-urlencoded" \
