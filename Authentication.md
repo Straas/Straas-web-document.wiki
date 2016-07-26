@@ -1,23 +1,25 @@
-## API Levels
-There are two kinds of APIs, account level APIs and member level APIs,
-indicating different privileges.
-
-Account level APIs are used to access the assets including videos, playlists,
-monetization settings and the member’s data under a StraaS account. Most actions
-can be achieved by these APIs.
-
-Member level APIs are in charge of access control of end users (i.e. audiences).
-Members can only access their own assets such as a paid video or a public
-playlist by member tokens.
-
 ## Authenticate your API calls
 To make authenticated calls to StraaS APIs, you should get an access token at
-first. Once you obtain the token, you can start using it to make authenticate
-requests. We use token based authentication. The BEARER token should be provided
-in an Authorization header for all account APIs and all member APIs.
+first. Once you obtain the token, you can start using it to make authenticated
+requests. StraaS APIs use token-based authentication. The BEARER token should
+be provided in an authorization header for all API calls.
 
-### Get an account level token
-To get an account level API token, you should get the **uid** and **secret**
+### Access tokens
+There are two kinds of APIs, account level APIs and member level APIs,
+indicating different privileges. You need different types of access tokens
+to access these two types of APIs.
+
+**Account service tokens** grant access to account level APIs, which are used
+to access the assets including videos, playlists, monetization settings and 
+the member’s data under a specific StraaS account. Most actions can be achieved
+by account level APIs.
+
+**Member tokens** represent access to Member level APIs, which are in charge
+of access control of end users (i.e. audiences). Members can only access their
+own assets such as a paid video or a public playlist by member tokens.
+
+### Get an account service token
+To get an account service token, you should get the **uid** and **secret**
 from StraaS team at first.
 
 Send a **POST** request to [create account token API](https://straas.github.io/web-document/#accountservice-create-token) to get a valid access token:
@@ -34,10 +36,10 @@ On successful authentication the request returns a token in the following form:
 }
 ```
 
-Once you get the account level token, you can use it in your next account level API requests.
+Once you get the account service token, you can use it in your next account level API requests.
 
-### Get a member level token
-To get a member level API token, you need to get an **account level token** and 
+### Get a member token
+To get a member token, you need to get an **account service token** and 
 **member id** first.
 
 Send a **GET** request to [create member token API](https://straas.github.io/web-document/#membertoken-create-member-token) to get a member token for your client:
@@ -55,4 +57,4 @@ On successful authentication the request returns a token in the following form:
 }
 ```
 
-Once you get the member level token, you can use it in your next member level API requests.
+Once you get the member token, you can use it in your next member level API requests.
