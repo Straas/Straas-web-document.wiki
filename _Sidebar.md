@@ -17,3 +17,5 @@
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
 * [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
+    - Getting Started
+    - Html Sample
