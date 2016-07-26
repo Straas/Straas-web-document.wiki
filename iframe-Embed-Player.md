@@ -1,6 +1,6 @@
 # Get Started
 
-Straas iframe Embed Player have 3 types of player.
+Straas iframe Embed Player have 3 types of stream.
 
 * [Video](#Video)：Only single VOD
 * [Playlist](#Playlist)：A list of VOD playlist
