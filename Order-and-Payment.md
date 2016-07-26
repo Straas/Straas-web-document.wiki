@@ -24,7 +24,7 @@ curl -X GET --header 'Accept: application/json'
 ```
 The detail api reference please see [link](https://straas.github.io/web-document/#monetizationrules-get-monetization-rules).
 
-## Buy a online video (monetization rule)
+## Buy a content through monetization rule) for your customers
 To buy a ticket, or buy a monetization rule, your server needs to create an **order** in StraaS paywall system.
 ```
 curl -X POST --header 'Accept: application/json' 
