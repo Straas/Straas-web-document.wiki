@@ -56,7 +56,7 @@ A success response will look like this:
 }
 ```
 
-## Make Authenticated API Requests
+## Make authenticated API requests
 Once you get the token, you can add the following header to your request to make an authenticated
 request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the account
 service token(for account level API) or the member token(for member level API).
