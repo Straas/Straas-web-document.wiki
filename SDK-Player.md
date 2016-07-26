@@ -18,13 +18,13 @@ Below is a html sample which import StraaS SDK and index.js, index.js is the exa
 </html>
 ```
 
-## Import Strass SDK
+## Import Strass SDK<a name="ImportStrassSDK"></a>
 
 ```js
 <script src="//app.straas.net/straas_sdk" async></script>
 ```
 
-## How to use Strass SDK
+## How to use Strass SDK<a name="HowTouseStrassSDK"></a>
 
 In index.js, it writes code as below to get player instance.
 
@@ -37,7 +37,7 @@ var Player = StraaS.Player
 Player = new Player(Argument1, Argument2);
 ```
 
-## Initialize player
+## Initialize player<a name="InitializePlayer"></a>
 
 After getting Straas player instance, you need to initialize it.
 
@@ -166,7 +166,7 @@ player = new Player(..., {
             - (1020) NOT_PUBLISH：影片不公開
         - reason：Error message
 
-## Get iframe from player
+## Get iframe from player<a name="GetIframeFromPlayer"></a>
 
 You can get iframe object from player API getIframe().
 
@@ -174,7 +174,7 @@ You can get iframe object from player API getIframe().
 var iframe = player.getIframe()
 ```
 
-## Sample Code (index.js)
+## Sample Code (index.js)<a name="SampleCode"></a>
 
 ```js
 // index.js
