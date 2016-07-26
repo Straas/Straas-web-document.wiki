@@ -22,7 +22,8 @@ To get an account service token, you should get the **uid** and **secret** from 
 
 Send a **POST** request to [create account token API](https://straas.github.io/web-document/#accountservice-create-token) to get a valid access token:
 ```
-curl -X POST -H "Content-Type: application/x-www-form-urlencoded" \
+curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
+--header 'Accept: application/json' \
 -d "uid=<YOUR_UID>&secret=<YOUR_SECRET>&type=account_service" \
 "https://cms.straas.io/api/v1/service/token"
 ```
