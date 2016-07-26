@@ -1,7 +1,7 @@
 # Prerequisites 
 
 Before starting using iframe Embedded Player or SDK Player, you must:
-  1. Register a Straas account.
+  1. [Register a Straas account](https://cms-staging.straas.io).
   2. Get Straas account id and video id.
   3. Take jwt token from your end-user for verifying permission (SDK Player only).
 
