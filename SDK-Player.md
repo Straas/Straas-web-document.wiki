@@ -1,6 +1,6 @@
 # Get Started
 
-This section will introduce how to init a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
+This section will introduce how to initialize a SDK player. SDK player provides general control api, such as play, pause and stop and event triggers. 
 
 # Html Sample
 
@@ -33,13 +33,13 @@ In index.js, it writes code as below to get player instance.
 var StraaS = window.StraaS
 // Second, get player from StraaS.Player
 var Player = StraaS.Player
-// Last, init the player
+// Last, initialize the player
 Player = new Player(Argument1, Argument2, Argument3);
 ```
 
-## Init player
+## Initialize player
 
-After getting Straas player instance, you need to init it.
+After getting Straas player instance, you need to initialize it.
 
 ```js
 Player = new Player(Argument1, Argument2, Argument3);
