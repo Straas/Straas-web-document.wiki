@@ -61,7 +61,10 @@ player = new Player('#player', {
 }, ...)
 ```
 
-* **term**: definition
+* **term**
+    Player.Type.PLAYLIST
+    Player.Type.LIVE
+    Player.Type.VIDEO
 
 ## Sample Code
 
