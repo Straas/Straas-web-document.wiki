@@ -8,7 +8,7 @@
 * [Prerequisites](https://github.com/StraaS/web-document/wiki/Order-and-Payment#prerequisites)
 * [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Order-and-Payment#create-your-monetization-rule)
 * [List monetization rules](https://github.com/StraaS/web-document/wiki/Order-and-Payment#list-monetization-rules)
-* [Buy content for your memeber](https://github.com/StraaS/web-document/wiki/Order-and-Payment#buy-a-online-video-monetization-rule)
+* [Buy content for your customers](https://github.com/StraaS/web-document/wiki/Order-and-Payment#buy-a-online-video-monetization-rule)
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
