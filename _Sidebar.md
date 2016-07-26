@@ -10,5 +10,5 @@
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
-* [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)
+* [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
