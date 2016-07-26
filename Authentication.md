@@ -1,4 +1,3 @@
-## Authenticate your API calls
 To make authenticated calls to StraaS APIs, you should get an access token at
 first. Once you obtain the token, you can start using it to make authenticated
 requests. StraaS APIs use token-based authentication. The BEARER token should
