@@ -6,7 +6,7 @@
 ## Paywall
 * [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
 
-## Play a stream
+## How to play a stream
 * [Introducution](https://github.com/StraaS/web-document/wiki/Introducution)
 * [iframe Embed Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
