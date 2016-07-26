@@ -42,7 +42,7 @@ Player = new Player(Argument1, Argument2, Argument3);
 After getting Straas player instance, you need to initialize it.
 
 ```js
-Player = new Player(Argument1, Argument2, Argument3);
+Player = new Player(Argument1, Argument2);
 ```
 
 **Argument1** is DOM element(ex: div), in this example is div tag "player".
@@ -52,7 +52,7 @@ Here select it through "#player" and indicates it to **Argument1**.
 player = new Player('#player', ... , ...);
 ```
 
-**Argument2** is an object with all the required and optional configuration related to video.
+**Argument2** is an object with all the required and optional configuration related to video, and event triggers.
 
 
 ```js
@@ -64,8 +64,9 @@ player = new Player('#player', {
     playerVars: {
       loopPlay: Player.LoopPlay.YES, 
       autoPlay: Player.AutoPlay.YES,
-      playlistMenu: Player.PlaylistMenu.YES }
-}, ...)
+      playlistMenu: Player.PlaylistMenu.YES },
+    events: {...}
+})
 ```
 
 * **type**
@@ -98,10 +99,13 @@ player = new Player('#player', {
         - Player.PlaylistMenu.YES (default)
         - Player.PlaylistMenu.NO
 
-**Argument3** is event triggers. Get video changed event or error event.
+**events** is also included in **Argument2**, it handle video changed event or error event.
 
 ```js
-player = new Player(..., ... , events: {
+player = new Player(..., {
+    type: Player.Type.PLAYLIST,
+    ...,
+    events: {
       onVideoChange: function onVideoChange(event) {
         console.log(event)
         /*
