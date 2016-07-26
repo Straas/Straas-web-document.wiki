@@ -7,17 +7,17 @@ Before starting using iframe Embedded Player or SDK Player, you must:
 
 # Stream types
 
-Straas provides two ways to play stream：[iframe Embedded]() Player and [SDK Player]()
+Straas provides two ways to play stream：[iframe Embedded](#iframe) Player and [SDK Player](#player)
 . Both ways have three types of stream.
 
 * Video：Only single VOD
 * Playlist：A list of VOD playlist
 * Live：A live stream
 
-## [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)
+## [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embed-Player)<a name="iframe"></a>
 
 iframe is a html tag for embedded player. Straas also support this type, if no coding is required, Straas iframe embedded player is suitable. Straas iframe embedded player can't play VOD which is required to do payment, if you try to embed a video in iframe which need to pay, it will throw no permission error.
 
-## [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
+## [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)<a name="player"></a>
 
 SDK Player is completed and more powerful for developer to design advanced player. It supports paywall(payment), html events trigger such as error, video changed event. You should use SDK Player if high customized player is required or video is for sale. 
