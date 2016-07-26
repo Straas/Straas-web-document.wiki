@@ -27,10 +27,12 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
 
 ## How to use Strass SDK
 
-<pre><code>// First, get Straas instance using window.StraaS 
+```js
+// First, get Straas instance using window.StraaS 
 var StraaS = window.StraaS
 // Then, we can get player from StraaS.Player
-var Player = StraaS.Player</code></pre>
+var Player = StraaS.Player
+```
 
 In index.js, it demonstrates how to get player instance.
 
