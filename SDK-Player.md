@@ -5,7 +5,6 @@ This section will introduce how to init a SDK player.
 * Import Strass SDK
 
 <section>
-  <p>example.html</p>
   <pre><code data-trim>
 <script src="//app.straas.net/straas_sdk" async></script>
   </code></pre>
