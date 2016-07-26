@@ -33,6 +33,7 @@ curl -X POST --header 'Accept: application/json'
 "monetization_rule_id"=<monetization rule id>}'
 'https://api/v1/account/orders'
 ```
+The detail reference please see [link](https://straas.github.io/web-document/#order-create-order)
   
 # Appendix
 ## Payment Process
