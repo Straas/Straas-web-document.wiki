@@ -42,6 +42,8 @@ curl -X GET -H "Content-Type: application/x-www-form-urlencoded" \
 -H "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
+The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/web-document/#accountservice-create-token).  
+The `<MEMBER_ID>` is your member's id that you passed to [create new member API](https://straas.github.io/web-document/#member-create-new-member) when creating a new member.
 
 A success response will look like this:
 ```
