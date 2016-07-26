@@ -81,6 +81,14 @@ player = new Player('#player', {
     - Get token from end-user to verify whether user has permission to see this video or not.
     - SDK will verify token when VOD need to check permission. 
 
+* **playerVars** (optional)：
+    - loopPlay：Player.LoopPlay.YES, Player.LoopPlay.NO (default)
+
+    - autoPlay：Player.AutoPlay.YES, Player.AutoPlay.NO (default)
+
+    - playlistMenu：Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
+
+
 ## Sample Code
 
 In index.js, first it gets player instance. After get straas player, you need to init it by injecting parameter.
