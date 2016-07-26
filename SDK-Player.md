@@ -19,7 +19,7 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
 </html>
 ```
 
-* Import Strass SDK
+## Import Strass SDK
 
 ```js
 <script src="//app.straas.net/straas_sdk" async></script>
