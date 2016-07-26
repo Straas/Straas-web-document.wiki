@@ -2,12 +2,6 @@
 
 This section will introduce how to init a SDK player.
 
-* Import Strass SDK
-
-```js
-<script src="//app.straas.net/straas_sdk" async></script>
-```
-
 Below is a html sample which import Strass SDK and index.js, index.js will introduce how to get player from Straas SDK.
 
 ```js
@@ -21,6 +15,12 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
     <script src="./index.js"></script>
   </body>
 </html>
+```
+
+* Import Strass SDK
+
+```js
+<script src="//app.straas.net/straas_sdk" async></script>
 ```
 
 * Get Straas Player
