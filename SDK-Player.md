@@ -49,7 +49,7 @@ Argument2 is an object with all the required and optional configuration related 
 
 
 ```js
-player = new Player(..., {
+player = new Player('#player', {
     type: Player.Type.PLAYLIST, /* Player.Type.VIDEO (default), Player.Type.VIDEO, Player.Type.PLAYLIST */
     id: '84HhWLCK', // required, put <videoId>'84HhWLCK' for video, or <playlistId>'MNtwmJS4' for playlist
     accountId: 'straas.io', // required, please replace by your own accountId
@@ -58,8 +58,7 @@ player = new Player(..., {
       loopPlay: Player.LoopPlay.YES, // Player.LoopPlay.YES, Player.LoopPlay.NO (default)
       autoPlay: Player.AutoPlay.YES, // Player.AutoPlay.YES, Player.AutoPlay.NO (default)
       playlistMenu: Player.PlaylistMenu.YES, // Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
-    }, ...
-  })
+    }, ...)
 ```
 
 ## Sample Code
