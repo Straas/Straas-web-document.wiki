@@ -23,3 +23,74 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
 * Get Straas Player
 
 <pre><code>var Player = StraaS.Player</code></pre>
+
+
+```js
+// index.js
+var player
+
+// Since SDK script is downloaded asynchronously, you have to define
+// function window.StraaSOnInit in advance. Once script is downloaded,
+// window.StraaSOnInit will be called automatically.
+window.StraaSOnInit = function StraaSOnInit() {
+  console.log('onInit called')
+
+  // window.StraaS is available after SDK is downloaded
+  var StraaS = window.StraaS
+
+  // StraaS.Player is the player constructor of StraaS
+  var Player = StraaS.Player
+
+  // First argument is a string, which is a css selector, that indicates the parent DOM of the embbed iframe
+  // Second argument is an object with all the required and optional configuration.
+  // Initializing this constructor will create an <iframe>, which is StraaS player after SDK is downloaded.
+  player = new Player('#player', {
+    type: Player.Type.PLAYLIST, /* Player.Type.VIDEO (default), Player.Type.VIDEO, Player.Type.PLAYLIST */
+    id: '84HhWLCK', // required, put <videoId>'84HhWLCK' for video, or <playlistId>'MNtwmJS4' for playlist
+    accountId: 'straas.io', // required, please replace by your own accountId
+    token: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9', // null, if guest
+    playerVars: {
+      loopPlay: Player.LoopPlay.YES, // Player.LoopPlay.YES, Player.LoopPlay.NO (default)
+      autoPlay: Player.AutoPlay.YES, // Player.AutoPlay.YES, Player.AutoPlay.NO (default)
+      playlistMenu: Player.PlaylistMenu.YES, // Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
+    },
+    events: {
+      onVideoChange: function onVideoChange(event) {
+        console.log(event)
+        /*
+          {
+            target: player
+            body: {
+              video: {
+                id: '84HhWLCK'
+              }
+            }
+          }
+        */
+      },
+      onError: function onError(event) {
+        console.log(event)
+        /*
+          {
+            target: player
+            body: {
+              // code: Player.ErrorReasonCode.UNAUTHORIZED // meaning: You haven't logged in
+              // code: Player.ErrorReasonCode.FORBIDDEN // meaning: You have logged in, but you don't have permission
+              code: Player.ErrorReasonCode.NOT_FOUND // meaning: The resource is not found
+              reason: 'Video 84HhWLCK not found'
+            }
+          }
+        */
+
+        // ok, now you can do something like this:
+        if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
+          alert(event.body.reason)
+        }
+
+        // You can get DOM of iframe through player.getIframe()
+        player.getIframe().style.border = '3px solid red'
+      },
+    },
+  })
+}
+```
