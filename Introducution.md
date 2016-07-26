@@ -2,7 +2,7 @@
 
 Straas provides two ways to play stream. Both ways have three types of stream.
 
-* Video]：Only single VOD
+* Video：Only single VOD
 * Playlist：A list of VOD playlist
 * Live：A live stream
 
