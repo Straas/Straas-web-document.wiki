@@ -71,7 +71,7 @@ We can see src include two query parameters：autoplay and loop. That means it w
 * **Embed html example**
 
 In this Example, We can see a new parameter in query: menu.
-It means show playlist menu if value is 1
+It means show playlist menu, because value is 1.
 
 ```js
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/playlists/v5WchcLs?autoplay=1&loop=1&menu=1"></iframe>
