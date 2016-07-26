@@ -33,7 +33,16 @@ var StraaS = window.StraaS
 // Second, get player from StraaS.Player
 var Player = StraaS.Player
 // Last, init the player
-Player = new Player(divTag, videoInformation, events);
+Player = new Player(parameter1, parameter2, parameter3);
+```
+
+## Init player
+
+Parameter1 is parent DOM of the embedded iframe, in this example is div tag "player".
+Here select it via "#player" and indicates it to Parameter1.
+
+```js
+player = new Player('#player', ... , ...);
 ```
 
 ## Sample Code
@@ -104,7 +113,3 @@ window.StraaSOnInit = function StraaSOnInit() {
   })
 }
 ```
-
-## Init player
-
-player = new Player('#player', ... , ...);
