@@ -87,8 +87,7 @@ player = new Player('#player', {
 
     - playlistMenu：Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
 
-Argument3 is event triggers. You can get video status changed or error from these events.
-
+Argument3 is event triggers. Get video changed event or error event.
 
 ```js
 player = new Player(..., ... , events: {
