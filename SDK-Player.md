@@ -129,3 +129,6 @@ window.StraaSOnInit = function StraaSOnInit() {
   })
 }
 ```
+
+term
+: definition
