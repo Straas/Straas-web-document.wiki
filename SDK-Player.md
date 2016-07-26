@@ -39,7 +39,7 @@ Player = new Player(Argument1, Argument2, Argument3);
 
 ## Init player
 
-After get Straas player instance, you need to init it.
+After getting Straas player instance, you need to init it.
 
 ```js
 Player = new Player(Argument1, Argument2, Argument3);
