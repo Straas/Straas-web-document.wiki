@@ -71,9 +71,13 @@ player = new Player('#player', {
 
 * **id** (required)：
 
-it means video id, you can get it from Straas management.
+    - It means video id, you can get it from Straas management.
 
-* **id** (required)：it means video id, you can get it from Straas management.
+* **accountId** (required)：
+    - Put your Straas account id at this column.
+
+* **token** (required)：
+    - A jwt token, get it from end-user to verify whether user has permission to see this video or not.
 
 ## Sample Code
 
