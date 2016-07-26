@@ -19,9 +19,40 @@ Straas iframe Embed Player have 3 types of player.
 
 * Params
 
-Name	Value	Meaning	Mandatory	Note
-autoplay	[1, 0]	If set to 1, video will autoplay	no	default 0 (false)
-loop	[1, 0]	If set to 1, video will loop	no	default 0 (false)
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>Mandatory</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>autoplay</td>
+<td>[1, 0]</td>
+<td>If set to 1, playlist will autoplay</td>
+<td>no</td>
+<td>default 0 (false)</td>
+</tr>
+<tr>
+<td>loop</td>
+<td>[1, 0]</td>
+<td>If set to 1, playlist will loop</td>
+<td>no</td>
+<td>default 0 (false)</td>
+</tr>
+<tr>
+<td>menu</td>
+<td>[1, 0]</td>
+<td>If set to 1, it will show playlist menu</td>
+<td>no</td>
+<td>default 1 (true)</td>
+</tr>
+</tbody>
+</table>
 
 ### Playlist
 
