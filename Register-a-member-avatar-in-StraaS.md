@@ -22,3 +22,5 @@ A success response will look like this:
   "email": "yourmember@email.com"
 }
 ```
+
+The detail api reference please see [link](https://straas.github.io/web-document/#member-create-new-member).
