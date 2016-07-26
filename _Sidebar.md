@@ -16,9 +16,12 @@
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
 * [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
+    - [Video](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#video)
+    - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
+    - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
 * [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
-    - Import Strass SDK
-    - How to use Strass SDK
-    - Initialize player
-    - Get iframe from player
-    - Sample Code
+    - [Import Strass SDK]()
+    - [How to use Strass SDK]()
+    - [Initialize player]()
+    - [Get iframe from player]()
+    - [Sample Code]()
