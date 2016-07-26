@@ -61,6 +61,9 @@ player = new Player('#player', {
 }, ...)
 ```
 
+* **term**
+: definition
+
 ## Sample Code
 
 In index.js, first it gets player instance. After get straas player, you need to init it by injecting parameter.
@@ -129,6 +132,3 @@ window.StraaSOnInit = function StraaSOnInit() {
   })
 }
 ```
-
-term
-: definition
