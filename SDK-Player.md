@@ -122,9 +122,6 @@ player = new Player(..., ... , events: {
         if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
           alert(event.body.reason)
         }
-
-        // You can get DOM of iframe through player.getIframe()
-        player.getIframe().style.border = '3px solid red'
       },
     },
   }))
@@ -190,6 +187,9 @@ window.StraaSOnInit = function StraaSOnInit() {
         if (Player.ErrorReasonCode.UNAUTHORIZED === event.body.code) {
           alert(event.body.reason)
         }
+
+        // You can get DOM of iframe through player.getIframe()
+        player.getIframe().style.border = '3px solid red'
       },
     },
   })
