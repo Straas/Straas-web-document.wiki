@@ -1,8 +1,9 @@
 Straas provides two ways to play stream.
-* iframe Embed Player
-* SDK Player 
+
+### iframe Embed Player
 
 iframe is a html tag for embed player. Straas also provides this type, if no coding is required, Straas iframe player is suitable. Straas iframe player can't play VOD which is required to do payment.
 
+### SDK Player 
 
 SDK Player is complete and more powerful for developer to design advanced player. It supports paywall, html events trigger. It should use SDK Player if high customized player is required.  
