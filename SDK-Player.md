@@ -30,8 +30,10 @@ Below is a html sample which import Strass SDK and index.js, index.js will intro
 ```js
 // First, get Straas instance using window.StraaS 
 var StraaS = window.StraaS
-// Then, we can get player from StraaS.Player
+// Second, get player from StraaS.Player
 var Player = StraaS.Player
+// Last, init the player
+Player = new Player(divTag, videoInformation, events);
 ```
 
 ## Sample Code
@@ -47,7 +49,7 @@ window.StraaSOnInit = function StraaSOnInit() {
 
   // Get straas player
   var StraaS = window.StraaS
-  var Player = StraaS.Player
+  var player = StraaS.Player
 
   // First argument is a string, which is a css selector, that indicates the parent DOM of the embbed iframe
   // Second argument is an object with all the required and optional configuration.
