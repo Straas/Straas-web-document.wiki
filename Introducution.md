@@ -7,7 +7,8 @@ Before starting using iframe Embedded Player or SDK Player, you must:
 
 # Stream types
 
-Straas provides two ways to play stream. Both ways have three types of stream.
+Straas provides two ways to play stream：[iframe Embedded] Player and [SDK Player]
+. Both ways have three types of stream.
 
 * Video：Only single VOD
 * Playlist：A list of VOD playlist
