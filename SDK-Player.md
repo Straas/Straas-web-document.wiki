@@ -37,14 +37,14 @@ Player = new Player(Argument1, Argument2, Argument3);
 
 ## Init player
 
-Argument1 is parent DOM of the embedded iframe, in this example is div tag "player".
-Here select it via "#player" and indicates it to Parameter1.
+**Argument1 is parent DOM of the embedded iframe, in this example is div tag "player".**
+**Here select it via "#player" and indicates it to Parameter1.**
 
 ```js
 player = new Player('#player', ... , ...);
 ```
 
-Argument2 is an object with all the required and optional configuration related to video.
+**Argument2 is an object with all the required and optional configuration related to video.**
 
 
 ```js
@@ -87,7 +87,7 @@ player = new Player('#player', {
 
     - playlistMenu：Player.PlaylistMenu.YES (default), Player.PlaylistMenu.NO
 
-Argument3 is event triggers. Get video changed event or error event.
+**Argument3 is event triggers. Get video changed event or error event.**
 
 ```js
 player = new Player(..., ... , events: {
