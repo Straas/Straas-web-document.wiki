@@ -15,9 +15,11 @@ This section will introduce how use Straas iframe Embedded Player, it's easy to 
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="640" height="360" src="https://app.straas.net/straas-dev/videos/zKhrsFP6?autoplay=1&loop=1"></iframe>
 ```
 
+```js
 In this Example, account_id is "straas-dev", video_id is "zKhrsFP6".
 
 You can see src include two query parameters：autoplay and loop. That means it will auto play this VOD when load the iframe and loop the VOD.
+```
 
 * **Params**
 
