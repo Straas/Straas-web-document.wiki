@@ -5,7 +5,7 @@
 * [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
 ## Sell your content
-* [prerequisites](https://github.com/StraaS/web-document/wiki/Order-and-Payment#prerequisites)
+* [Prerequisites](https://github.com/StraaS/web-document/wiki/Order-and-Payment#prerequisites)
 * [Initiate your paywall service](https://github.com/StraaS/web-document/wiki/Order-and-Payment)
 
 ## How to play a stream
