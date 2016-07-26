@@ -45,7 +45,7 @@ After getting Straas player instance, you need to initialize it.
 Player = new Player(Argument1, Argument2);
 ```
 
-**Argument1** is DOM element(ex: div), in this example is div tag ｀player｀.
+**Argument1** is DOM element(ex: div), in this example is div tag `player`.
 Here select it through "#player" and indicates it to **Argument1**.
 
 ```js
