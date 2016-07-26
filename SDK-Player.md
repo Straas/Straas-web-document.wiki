@@ -159,9 +159,11 @@ player = new Player(..., {
     
     - body：
         - code
-            - Player.ErrorReason.UNAUTHORIZED：You haven't logged in
-            - Player.ErrorReason.FORBIDDEN：You have logged in, but you don't have permission
-            - Player.ErrorReason.NOT_FOUND：The resource is not found
+            - (1001) Player.ErrorReason.UNAUTHORIZED：You haven't logged in
+            - (1003) Player.ErrorReason.FORBIDDEN：You have logged in, but you don't have permission
+            - (1004) Player.ErrorReason.NOT_FOUND：The resource is not found
+            - (1010) NOT_ALLOW_DOMAIN：內容擁有者不開放於其他網站上觀看
+            - (1020) NOT_PUBLISH：影片不公開
         - reason：Error message
 
 ## Get iframe from player
