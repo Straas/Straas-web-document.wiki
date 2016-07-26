@@ -82,9 +82,9 @@ player = new Player('#player', {
 
 * **token** (optional)：
 
-    This token means jwt token, you will get this token from [Straas API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
+    This token means jwt token, you get this token from [Straas API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
     
-    - Guest does not have token (Null), if this column is Null, SDK will assume this user is a guest. 
+    - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest. 
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
@@ -152,7 +152,7 @@ player = new Player(..., {
 
 * **onError**：
 
-    This event will trigger when error happened.
+    This event trigger when error happened.
 
     - target: player
         - The player object
