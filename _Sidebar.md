@@ -5,7 +5,7 @@
 * [Make Authenticated API Requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
 ## Register a member avatar in StraaS
-* [Create a StraaS member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-member)
+* [Create a new member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
 
 ## Sell your content
 * [Prerequisites](https://github.com/StraaS/web-document/wiki/Content-Monetization#prerequisites)
