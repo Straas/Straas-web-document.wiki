@@ -23,4 +23,4 @@ iframe is a html tag for embedded player, Straas also support this type. If no c
 
 ## [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)<a name="player"></a>
 
-SDK Player is completed and more powerful for developer to design advanced player. It supports paywall(payment), html events trigger such as error, video changed event. You should use SDK Player if high customized player is required or video is for sale. 
+SDK Player is completed and more powerful for developer to design advanced player. It supports paywall (payment), html events trigger such as error, video changed event. You should use SDK Player if high customized player is required or video is for sale. 
