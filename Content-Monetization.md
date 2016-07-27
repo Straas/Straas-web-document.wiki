@@ -25,7 +25,7 @@ curl -X GET --header 'Accept: application/json'
 The detail api reference please see [link](https://straas.github.io/web-document/#monetizationrules-get-monetization-rules).
 
 ## Sell content to your customers
-To sell a ticket, or sell a monetization rule, your server needs to create an **order** for your customers in StraaS paywall system.
+To sell a ticket, or sell a monetization rule, your server needs to create an **order** for your customers, which is a [created member](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member), in StraaS paywall system.
 ```
 curl -X POST --header 'Accept: application/json' 
 --header 'Authorization: Bearer <account token>' 
