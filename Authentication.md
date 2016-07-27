@@ -20,7 +20,7 @@ own assets such as a paid video or a public playlist by member tokens.
 ## Get an account service token
 To get an account service token, you should get the **uid** and **secret** from StraaS team at first.
 
-Send a **POST** request to [create account token API](https://straas.github.io/web-document/#accountservice-create-token) to get a valid access token:
+Send a **POST** request to [create account token API](https://straas.github.io/StraaS-web-document/#accountservice-create-token) to get a valid access token:
 ```
 curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
 --header 'Accept: application/json' \
@@ -39,13 +39,13 @@ To get a member token, you need to get an **account service token** and create a
 ([How to create a StraaS member?](
 https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)).
 
-Send a **GET** request to [create member token API](https://straas.github.io/web-document/#membertoken-create-member-token) to get a member token for your client:
+Send a **GET** request to [create member token API](https://straas.github.io/StraaS-web-document/#membertoken-create-member-token) to get a member token for your client:
 ```
 curl -X GET --header 'Accept: application/json' \
 --header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
-The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/web-document/#accountservice-create-token).  
+The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#accountservice-create-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when creating a new member.
 
 A success response will look like this:
