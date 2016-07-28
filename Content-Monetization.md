@@ -34,7 +34,7 @@ curl -X POST --header 'Accept: application/json'
 "redirect_url": <the url you want to redirect to after transaction is accomplished}'
 'https://api/v1/account/orders'
 ```
-The detail reference please see [link](https://straas.github.io/web-document/#order-create-order)
+The detail reference please see [link](https://straas.github.io/StraaS-web-document/#order-create-order)
 
 Please note that there are extra flow need to be implemented in your server, see the detail in [payment process](https://github.com/StraaS/web-document/wiki/Order-and-Payment#payment-process).
   
@@ -48,7 +48,7 @@ Please note that there are extra flow need to be implemented in your server, see
      * e.g. An User clicks the purchase button in the web page and then send a request to SERVER to create an order.
 
   2. [SERVER <-> CMS] Create an order
-     * After SERVER received CLIENT's request, SERVER creates an order by the [`API POST /api/v1/account/orders`](https://straas.github.io/web-document/#order-create-order) with the monetization rule.
+     * After SERVER received CLIENT's request, SERVER creates an order by the [`API POST /api/v1/account/orders`](https://straas.github.io/StraaS-web-document/#order-create-order) with the monetization rule.
      * Note that:
        * The `return_url` should be provided in the API request by SERVER.
        * The `redirect_url` is provided in the API response by CMS .
