@@ -43,7 +43,7 @@ Send a **GET** request to [create member token API](https://straas.github.io/Str
 ```
 curl -X POST --header 'Accept: application/json' \
 --header "Authorization: Bearer <YOUR_APP_TOKEN>" \
-"https://cms.straas.io/api/v1/account/member/<MEMBER_ID>/token"
+"https://cms.straas.io/api/v1/app/members/<MEMBER_ID>/token"
 ```
 The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#get-an-app-resource-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
