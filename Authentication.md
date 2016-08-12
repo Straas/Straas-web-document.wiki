@@ -57,12 +57,11 @@ A success response will look like this:
 
 ## Make authenticated API requests
 Once you get the token, you can add the following header to your request to make an authenticated
-request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the account
-service token(for account level API) or the member token(for member level API).
+request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the app resource token(for app APIs) or the member token(for member APIs).
 
 Example:
 ```
 curl -X GET -H "Accept: application/json" \
 -H "Authorization: Bearer <YOUR_TOKEN>" \
-"https://cms.straas.io/api/v1/account/videos?page=1&per_page=10"
+"https://cms.straas.io/api/v1/app/videos?page=1&per_page=10"
 ```
