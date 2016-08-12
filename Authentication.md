@@ -4,23 +4,23 @@ StraaS APIs use token-based authentication. The BEARER token should
 be provided in an Authorization header for all API calls.
 
 ## Access tokens
-There are two kinds of resources in StraaS's APIs, app APIs and member APIs,
-indicating different resources and privileges. You need different types of access tokens
+There are two kinds of StraaS's APIs, app APIs and member APIs,
+indicating different roles and privileges. You need different types of access tokens
 to access these two types of APIs.
 
-**App resource tokens** grant access to account APIs, which are used
+**Application tokens** grant access to app APIs, which are used
 to access the assets including videos, playlists, monetization settings and 
 the member’s data under a specific StraaS account. Most actions can be achieved
-by app resources APIs.
+by app APIs.
 
 **Member tokens** represent access to Member resources, which are in charge
 of access control of end users (i.e. audiences). Members can only access their
 own assets such as a paid video or a public playlist by member tokens.
 
-## Get an app resource token
-To get an app resource token, you should get the **client_id** and **client_secret** from StraaS team at first.
+## Get an application token
+To get an application token, you should get the **client_id** and **client_secret** from StraaS team at first.
 
-Send a **POST** request to [create app resource token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
+Send a **POST** request to [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
 curl -X POST --header "Content-Type: application/json" \
 --header 'Accept: application/json' \
@@ -35,17 +35,17 @@ A success response will look like this:
 }
 ```
 ## Get a member token
-To get a member token, you need to get an **app resource token** and create a StraaS member first
+To get a member token, you need to get an **application token** and create a StraaS member first
 ([How to create a StraaS member?](
 https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)).
 
-Send a **GET** request to [create member token API](https://straas.github.io/StraaS-web-document/#member-create-member-token) to get a member token for your client:
+Send a **POST** request to [create member token API](https://straas.github.io/StraaS-web-document/#member-create-member-token) to get a member token for your client:
 ```
 curl -X POST --header 'Accept: application/json' \
 --header "Authorization: Bearer <YOUR_APP_TOKEN>" \
 "https://cms.straas.io/api/v1/app/members/<MEMBER_ID>/token"
 ```
-The `<YOUR_APP_TOKEN>` is the app resource token that you get from [create app resource token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token).  
+The `<YOUR_APP_TOKEN>` is the app token that you get from [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
 
 A success response will look like this:
@@ -57,7 +57,7 @@ A success response will look like this:
 
 ## Make authenticated API requests
 Once you get the token, you can add the following header to your request to make an authenticated
-request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the app resource token(for app APIs) or the member token(for member APIs).
+request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the app token(for app APIs) or the member token(for member APIs).
 
 Example:
 ```
