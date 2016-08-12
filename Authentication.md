@@ -18,7 +18,7 @@ of access control of end users (i.e. audiences). Members can only access their
 own assets such as a paid video or a public playlist by member tokens.
 
 ## Get an app resource token
-To get an app resource token, you should get the **client_id** and **client_s** from StraaS team at first.
+To get an app resource token, you should get the **client_id** and **client_secret** from StraaS team at first.
 
 Send a **POST** request to [create account token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
