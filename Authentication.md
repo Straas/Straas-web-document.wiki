@@ -13,7 +13,7 @@ to access the assets including videos, playlists, monetization settings and
 the member’s data under a specific StraaS account. Most actions can be achieved
 by app APIs.
 
-**Member tokens** represent access to Member resources, which are in charge
+**Member tokens** represent access to member APIs, which are in charge
 of access control of end users (i.e. audiences). Members can only access their
 own assets such as a paid video or a public playlist by member tokens.
 
