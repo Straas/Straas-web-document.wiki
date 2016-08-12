@@ -8,7 +8,7 @@ There are two kinds of resources in StraaS's APIs, app APIs and member APIs,
 indicating different resources and privileges. You need different types of access tokens
 to access these two types of APIs.
 
-**App resource tokens** grant access to account level APIs, which are used
+**App resource tokens** grant access to account APIs, which are used
 to access the assets including videos, playlists, monetization settings and 
 the member’s data under a specific StraaS account. Most actions can be achieved
 by app resources APIs.
