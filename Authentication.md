@@ -1,31 +1,31 @@
-To make authenticated calls to StraaS APIs, you should get an access token first.
-Once you obtain the token, you can start using it to make authenticated requests.
+To make authenticated calls to StraaS APIs, you will retrieve an `client_id` and `client_secret` 
+from StraaS operation team. Once you obtain secrets, you can start to make authenticated requests.
 StraaS APIs use token-based authentication. The BEARER token should
 be provided in an Authorization header for all API calls.
 
 ## Access tokens
-There are two kinds of APIs, account level APIs and member level APIs,
-indicating different privileges. You need different types of access tokens
+There are two kinds of resources in StraaS's APIs, app APIs and member APIs,
+indicating different resources and privileges. You need different types of access tokens
 to access these two types of APIs.
 
-**Account service tokens** grant access to account level APIs, which are used
+**App resource tokens** grant access to account level APIs, which are used
 to access the assets including videos, playlists, monetization settings and 
 the member’s data under a specific StraaS account. Most actions can be achieved
-by account level APIs.
+by app resources APIs.
 
-**Member tokens** represent access to Member level APIs, which are in charge
+**Member tokens** represent access to Member resources, which are in charge
 of access control of end users (i.e. audiences). Members can only access their
 own assets such as a paid video or a public playlist by member tokens.
 
-## Get an account service token
-To get an account service token, you should get the **uid** and **secret** from StraaS team at first.
+## Get an app resource token
+To get an app resource token, you should get the **client_id** and **client_s** from StraaS team at first.
 
-Send a **POST** request to [create account token API](https://straas.github.io/StraaS-web-document/#accountservice-create-token) to get a valid access token:
+Send a **POST** request to [create account token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
 curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
 --header 'Accept: application/json' \
--d "uid=<YOUR_UID>&secret=<YOUR_SECRET>&type=account_service" \
-"https://cms.straas.io/api/v1/service/token"
+-d "client_id=<YOUR_UID>&client_secret=<YOUR_SECRET>]" \
+"https://cms.straas.io/api/v1/app/token"
 ```
 
 A success response will look like this:
@@ -45,8 +45,8 @@ curl -X GET --header 'Accept: application/json' \
 --header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
-The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#accountservice-create-token).  
-The `<MEMBER_ID>` is your member's id that you passed to the API when creating a new member.
+The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#get-an-app-resource-token).  
+The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
 
 A success response will look like this:
 ```
