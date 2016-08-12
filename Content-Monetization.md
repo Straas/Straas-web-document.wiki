@@ -8,7 +8,7 @@ Before starting a payment, you must:
 # Getting Started
 ## Create your monetization rule
   After all the prerequisites are fulfilled, you can now start setup monetization rules through control panel of StraaS CMS. 
-Monetization rule the unit of selling content. Each monetization rule includes `video` or `playlist`, `price`,  and `valid duration` that can be configured. 
+Monetization rule is the unit of selling content. Each monetization rule includes `video` or `playlist`, `price`,  and `valid duration` that can be configured. 
 
   We are planning create monetization rule through api in near future.
 
