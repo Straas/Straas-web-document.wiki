@@ -29,4 +29,4 @@
     - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
 
 ## Common Concept
-[Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Pagination)
+* [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
