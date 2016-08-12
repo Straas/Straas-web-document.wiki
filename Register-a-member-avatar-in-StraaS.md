@@ -4,8 +4,8 @@ you have to create a relation between your members and StraaS members. It is bet
 to construct the relation immediately when your new member signs up completely.
 
 ## Create a new member
-To create a new StraaS member, you should get an account service token first
-([How to get an account token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)).
+To create a new StraaS member, you should get an app token first
+([How to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)).
 Once you get the token then send a **POST** request to [Create New Member API]
 (https://straas.github.io/StraaS-web-document/#member-create-new-member)
 to create a new member.
