@@ -35,7 +35,7 @@ A success response will look like this:
 }
 ```
 ## Get a member token
-To get a member token, you need to get an **account service token** and create a StraaS member first
+To get a member token, you need to get an **app resource token** and create a StraaS member first
 ([How to create a StraaS member?](
 https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)).
 
