@@ -22,9 +22,9 @@ To get an app resource token, you should get the **client_id** and **client_secr
 
 Send a **POST** request to [create account token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
-curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
+curl -X POST --header "Content-Type: application/json" \
 --header 'Accept: application/json' \
--d "client_id=<YOUR_UID>&client_secret=<YOUR_SECRET>]" \
+-d "client_id=<YOUR_CLIENT_ID>&client_secret=<YOUR_CLIENT_SECRET>]" \
 "https://cms.straas.io/api/v1/app/token"
 ```
 
@@ -42,7 +42,7 @@ https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#c
 Send a **GET** request to [create member token API](https://straas.github.io/StraaS-web-document/#membertoken-create-member-token) to get a member token for your client:
 ```
 curl -X GET --header 'Accept: application/json' \
---header "Authorization: Bearer <YOUR_ACCOUNT_TOKEN>" \
+--header "Authorization: Bearer <YOUR_APP_TOKEN>" \
 "https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
 ```
 The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#get-an-app-resource-token).  
