@@ -19,8 +19,7 @@ Let's say I want to list all the related monetization rules of the video1 and vi
 ```
 curl -X GET --header 'Accept: application/json' 
 --header 'Authorization: Bearer <account token>' 
--d 'video_ids=<videoid1>,<videoid2>' 
-'https://cms.straas.io/api/v1/monetization_rules?page=1&per_page=1&type=video'
+'https://cms.straas.io/api/v1/monetization_rules?video_ids=<video1>,<video2>'
 ```
 The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#monetizationrules-get-monetization-rules).
 
