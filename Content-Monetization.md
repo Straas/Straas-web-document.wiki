@@ -55,4 +55,4 @@ Please note that there are extra flow need to be implemented in your server, see
      * After SERVER received the response from CMS, SERVER MUST redirect CLIENT to `redirect_url` provided by CMS (Http status 302).
      * All the transaction and data model will be handled in the page of `redirect_url`.
   4. After the transaction is accomplished, CLIENT will be redirected to the `return_url` provided by SERVER, and the whole procedure is accomplished.
-***
+
