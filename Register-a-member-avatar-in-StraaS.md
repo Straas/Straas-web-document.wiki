@@ -10,7 +10,7 @@ Once you get the token then send a **POST** request to [Create New Member API]
 (https://straas.github.io/StraaS-web-document/#member-create-new-member)
 to create a new member.
 ```
-curl -X POST --header "Content-Type: application/x-www-form-urlencoded" \
+curl -X POST --header "Content-Type: application/json" \
 -d "id=<YOUR_MEMBER'S_ID>&email=<YOUR_MEMBER'S_EMAIL>" \
 "https://cms.straas.io/api/v1/account/members"
 ```
