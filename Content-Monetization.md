@@ -3,7 +3,7 @@ Before starting a payment, you must:
   1. Enable your StraaS monetization module.
   1. Register a payment gateway account such as pay2go. StraaS currently support **智富通**.
   2. Contact StraaS to enable the monetization module.
-  3. Enter the StraaS CMS (Content Management System) and setup the payment gateway information (i.e. __key__ and __secret__).
+  3. Enter the StraaS CMS (Content Management System) and setup the payment gateway information (i.e. __hash_key__ and __hash_iv__).
 
 # Getting Started
 ## Create your monetization rule
