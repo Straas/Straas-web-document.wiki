@@ -35,7 +35,7 @@ curl -X POST --header 'Accept: application/json'
 ```
 The detail reference please see [link](https://straas.github.io/StraaS-web-document/#order-create-order)
 
-Please note that there are extra flow need to be implemented in your server, see the detail in [payment process](https://github.com/StraaS/web-document/wiki/Order-and-Payment#payment-process).
+Please note that there are extra flow need to be implemented in your server, see the detail in [payment process](https://github.com/StraaS/StraaS-web-document/wiki/Content-Monetization#payment-process).
   
 # Appendix
 ## Payment Process
