@@ -1,6 +1,6 @@
 ## Authentication
 * [Access tokens](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens)
-* [Get an app token](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)
+* [Get an app resource token](https://github.com/StraaS/web-document/wiki/Authentication#get-an-account-service-token)
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
 * [Make authenticated API requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
