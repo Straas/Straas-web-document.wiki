@@ -39,11 +39,11 @@ To get a member token, you need to get an **app resource token** and create a St
 ([How to create a StraaS member?](
 https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)).
 
-Send a **GET** request to [create member token API](https://straas.github.io/StraaS-web-document/#membertoken-create-member-token) to get a member token for your client:
+Send a **GET** request to [create member token API](https://straas.github.io/StraaS-web-document/#member-create-member-token) to get a member token for your client:
 ```
-curl -X GET --header 'Accept: application/json' \
+curl -X POST --header 'Accept: application/json' \
 --header "Authorization: Bearer <YOUR_APP_TOKEN>" \
-"https://cms.straas.io/api/v1/account/member_token?member_id=<MEMBER_ID>"
+"https://cms.straas.io/api/v1/account/member/<MEMBER_ID>/token"
 ```
 The `<YOUR_ACCOUNT_TOKEN>` is the account service token that you get from [create account token API](https://straas.github.io/StraaS-web-document/#get-an-app-resource-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
