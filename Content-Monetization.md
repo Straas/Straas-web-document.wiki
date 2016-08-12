@@ -13,7 +13,7 @@ Monetization rule is the unit of selling content. Each monetization rule include
   We are planning create monetization rule through api in near future.
 
 ## List monetization rules
-After your server get the account token ([How to get an account token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), your server can get monetization rules for specific `video_ids` or `playlist_ids` by RESTful API.
+After your server get the app token ([How to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), your server can get monetization rules for specific `video_ids` or `playlist_ids` by RESTful API.
 
 Let's say I want to list all the related monetization rules of the video1 and video2.
 ```
