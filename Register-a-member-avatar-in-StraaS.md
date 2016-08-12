@@ -12,7 +12,7 @@ to create a new member.
 ```
 curl -X POST --header "Content-Type: application/json" \
 -d "id=<YOUR_MEMBER'S_ID>&email=<YOUR_MEMBER'S_EMAIL>" \
-"https://cms.straas.io/api/v1/account/members"
+"https://cms.straas.io/api/v1/app/members"
 ```
 
 A success response will look like this:
