@@ -27,3 +27,6 @@
     - [Initialize player](https://github.com/StraaS/web-document/wiki/SDK-Player#initialize-player)
     - [Get iframe from player](https://github.com/StraaS/web-document/wiki/SDK-Player#get-iframe-from-player)
     - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
+
+## Pagination
+[Basic of Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Pagination)
