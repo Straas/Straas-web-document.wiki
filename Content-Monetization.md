@@ -22,7 +22,7 @@ curl -X GET --header 'Accept: application/json'
 -d 'video_ids=<videoid1>,<videoid2>' 
 'https://cms.straas.io/api/v1/monetization_rules?page=1&per_page=1&type=video'
 ```
-The detail api reference please see [link](https://straas.github.io/web-document/#monetizationrules-get-monetization-rules).
+The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#monetizationrules-get-monetization-rules).
 
 ## Sell content to your customers
 To sell a ticket, or sell a monetization rule, your server needs to create an **order** for your customers, which are [created members](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member), in StraaS paywall system.
