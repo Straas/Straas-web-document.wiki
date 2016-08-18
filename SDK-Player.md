@@ -70,7 +70,7 @@ player = new Player('#player', {
 ```
 
 * **type**
-    - Player.Type.LIVE：Only single VOD
+    - Player.Type.VIDEO: Only single VOD
     - Player.Type.PLAYLIST：A list of VOD playlist
     - Player.Type.LIVE：A live stream
 
