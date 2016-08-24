@@ -12,6 +12,7 @@
 * [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Content-Monetization#create-your-monetization-rule)
 * [List monetization rules](https://github.com/StraaS/web-document/wiki/Content-Monetization#list-monetization-rules)
 * [Sell content to your customers](https://github.com/StraaS/web-document/wiki/Content-Monetization#sell-content-to-your-customers)
+* [Sell content by redeem code](https://github.com/StraaS/StraaS-web-document/wiki/Content-Monetization#sell-your-content-by-redeem-code-passcode-or-gift-code)
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
