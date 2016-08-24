@@ -5,14 +5,13 @@ Before starting a payment, you must:
   2. Contact StraaS to enable the monetization module.
   3. Enter the StraaS CMS (Content Management System) and setup the payment gateway information (i.e. __hash_key__ and __hash_iv__).
 
-# Getting Started
-## Create your monetization rule
+# Create your monetization rule
   After all the prerequisites are fulfilled, you can now start setup monetization rules through control panel of StraaS CMS. 
 Monetization rule is the unit of selling content. Each monetization rule includes `video` or `playlist`, `price`,  and `valid duration` that can be configured. 
 
   We are planning create monetization rule through api in near future.
 
-## List monetization rules
+# List monetization rules
 After your server get the app token ([How to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)), your server can get monetization rules for specific `video_ids` or `playlist_ids` by RESTful API.
 
 Let's say I want to list all the related monetization rules of the video1 and video2.
@@ -23,7 +22,7 @@ curl -X GET --header 'Accept: application/json'
 ```
 The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#monetizationrules-get-monetization-rules).
 
-## Sell content to your customers
+# Sell content to your customers
 To sell a ticket, or sell a monetization rule, your server needs to create an **order** for your customers, which are [created members](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member), in StraaS paywall system.
 ```
 curl -X POST --header 'Accept: application/json' 
@@ -36,7 +35,10 @@ curl -X POST --header 'Accept: application/json'
 The detail reference please see [link](https://straas.github.io/StraaS-web-document/#order-create-order)
 
 Please note that there are extra flow need to be implemented in your server, see the detail in [payment process](https://github.com/StraaS/StraaS-web-document/wiki/Content-Monetization#payment-process).
-  
+ 
+# Sell your content by redeem code, passcode or git code
+Through StraaS.io you can easily create the passcode in StraaS CMS and let StraaS takes care the rest of the service. Your audiences can easily type in the redeem code in StraaS's player and authorized to the streaming. 
+ 
 # Appendix
 ## Payment Process
   The payment procedure is divided into 2 parts.
