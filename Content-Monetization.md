@@ -36,7 +36,7 @@ The detail reference please see [link](https://straas.github.io/StraaS-web-docum
 
 Please note that there are extra flow need to be implemented in your server, see the detail in [payment process](https://github.com/StraaS/StraaS-web-document/wiki/Content-Monetization#payment-process).
  
-# Sell your content by redeem code, passcode or git code
+# Sell your content by redeem code, passcode or gift code
 Through StraaS.io you can easily create the passcode in StraaS CMS and let StraaS takes care the rest of the service. Your audiences can easily type in the redeem code in StraaS's player and authorized to the streaming. 
  
 # Appendix
