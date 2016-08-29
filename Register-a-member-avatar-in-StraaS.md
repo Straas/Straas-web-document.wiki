@@ -20,7 +20,55 @@ A success response will look like this:
 {
   "id": "your_member_id",
   "email": "yourmember@email.com"
+  "name": null,
+  "avatar_url": null,
+  "personal_url": null,
+  "membership_type": "free"
 }
 ```
 
 The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#member-create-new-member).
+
+## Create a new member for message service
+A `name` and an `avatar_url` are required in the message SDK.
+
+You may pass the two parameters with [Create New Member API]
+(https://straas.github.io/StraaS-web-document/#member-create-new-member).
+
+```
+curl -X POST --header "Content-Type: application/json" \
+-d "id=<YOUR_MEMBER'S_ID>&email=<YOUR_MEMBER'S_EMAIL>&name=<YOUR_MEMBER'S_NAME>&avatar_url=<YOUR_MEMBER'S_AVATAR_URL>" \
+"https://cms.straas.io/api/v1/app/members"
+```
+A success response will look like this:
+```
+{
+  "id": "your_member_id",
+  "email": "yourmember@email.com"
+  "name": "your member name",
+  "avatar_url": "http://your.member.avatar.jpg",
+  "personal_url": null,
+  "membership_type": "free"
+}
+```
+
+You can also update the name and avatar url by [Update Member API]
+(https://straas.github.io/StraaS-web-document/#member-update-member) later.
+
+```
+curl -X PUT --header "Content-Type: application/json" \
+-d "name=<YOUR_MEMBER'S_NAME>&avatar_url=<YOUR_MEMBER'S_AVATAR_URL>" \
+"https://cms.straas.io/api/v1/app/members/<YOUT_MEMBER'S_ID>"
+```
+
+A success response looks like this:
+```
+{
+  "id": "your_member_id",
+  "email": "yourmember@email.com"
+  "name": "your member new name",
+  "avatar_url": "http://your.member.new.avatar.jpg",
+  "personal_url": null,
+  "membership_type": "free"
+}
+```
