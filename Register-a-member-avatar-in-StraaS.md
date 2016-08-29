@@ -32,7 +32,7 @@ The detail api reference please see [link](https://straas.github.io/StraaS-web-d
 ## Create a new member for message service
 A `name` and an `avatar_url` are required in the message SDK.
 
-You may pass the two parameters with [Create New Member API]
+You may build the two parameters by [Create New Member API]
 (https://straas.github.io/StraaS-web-document/#member-create-new-member).
 
 ```
