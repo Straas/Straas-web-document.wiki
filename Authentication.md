@@ -24,7 +24,7 @@ Send a **POST** request to [create app token API](https://straas.github.io/Straa
 ```
 curl -X POST --header "Content-Type: application/json" \
 --header 'Accept: application/json' \
--d "client_id=<YOUR_CLIENT_ID>&client_secret=<YOUR_CLIENT_SECRET>]" \
+-d "client_id=<YOUR_CLIENT_ID>&client_secret=<YOUR_CLIENT_SECRET>" \
 "https://cms.straas.io/api/v1/app/token"
 ```
 
