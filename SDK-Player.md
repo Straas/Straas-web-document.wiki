@@ -99,6 +99,7 @@ player = new Player('#player', {
         - Player.PlaylistMenu.YES (default)
         - Player.PlaylistMenu.NO
 
+## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
 
 ```js
@@ -166,6 +167,18 @@ player = new Player(..., {
             - (1020) NOT_PUBLISH：影片不公開
         - reason：Error message
 
+## Player Functions
+Besides player events, player functions enable developers to control the player object in a synchronous way. 
+```js
+player.playVideo(): void
+player.pauseVideo(): void
+player.mute(): void
+player.unMute(): void
+player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
+```
+
+
+
 ## Get iframe from player<a name="GetIframeFromPlayer"></a>
 
 You can get iframe object from player API getIframe().
@@ -173,6 +186,7 @@ You can get iframe object from player API getIframe().
 ```js
 var iframe = player.getIframe()
 ```
+
 
 ## Sample Code (index.js)<a name="SampleCode"></a>
 
@@ -230,6 +244,8 @@ window.StraaSOnInit = function StraaSOnInit() {
 
         // You can get DOM of iframe through player.getIframe()
         player.getIframe().style.border = '3px solid red'
+        // pause the video streaming
+        player.pause()
       },
     },
   })
