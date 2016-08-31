@@ -26,6 +26,8 @@
     - [Import Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#import-strass-sdk)
     - [How to use Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#how-to-use-strass-sdk)
     - [Initialize player](https://github.com/StraaS/web-document/wiki/SDK-Player#initialize-player)
+    - [Player Events](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-events)
+    - [Player Functions](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-functions)
     - [Get iframe from player](https://github.com/StraaS/web-document/wiki/SDK-Player#get-iframe-from-player)
     - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
 
