@@ -29,7 +29,8 @@
     - [Player Events](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-events)
     - [Player Functions](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-functions)
     - [Get iframe from player](https://github.com/StraaS/web-document/wiki/SDK-Player#get-iframe-from-player)
-    - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs
+    - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
+
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
 
