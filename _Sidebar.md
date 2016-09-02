@@ -37,4 +37,4 @@
 ## Messaging SDK
 * [Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service)
     - [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
-    - [iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
+    - [Iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
