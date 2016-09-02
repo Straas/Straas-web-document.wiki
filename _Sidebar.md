@@ -29,7 +29,11 @@
     - [Player Events](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-events)
     - [Player Functions](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-functions)
     - [Get iframe from player](https://github.com/StraaS/web-document/wiki/SDK-Player#get-iframe-from-player)
-    - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
-
+    - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
+
+## Messaging SDK
+* [Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service)
+    - [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
+    - [iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
