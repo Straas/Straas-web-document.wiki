@@ -1,4 +1,3 @@
-(Constructing)
 To start using StraaS Messaging Service, you need to assure you have registered an account in [cms.straas.io](https://cms.straas.io), and register your member data to **StraaS** by this [tutorial.](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
 
 ## Two kinds of Messaging SDKs
@@ -74,6 +73,3 @@ This event fires when errors that cannot handled by sdk occurs.
 * `onGuestLogin`
 This event fires when a guest user try to type in a member only chatroom and the developer can handle the following login process.
 
- 
-### Messaging Javascript SDK
-#### Enter a room
