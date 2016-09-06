@@ -1,6 +1,6 @@
 # Getting Started
 
-This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen. 
+This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen.
 
 # Html Sample
 
@@ -29,7 +29,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 In `index.js`, it writes code as below to get player instance.
 
 ```js
-// First, get Straas instance using window.StraaS 
+// First, get Straas instance using window.StraaS
 var StraaS = window.StraaS
 // Second, get player from StraaS.Player
 var Player = StraaS.Player
@@ -58,11 +58,11 @@ player = new Player('#player', ...);
 ```js
 player = new Player('#player', {
     type: Player.Type.PLAYLIST,
-    id: '84HhWLCK', 
+    id: '84HhWLCK',
     accountId: 'straas.io',
     token: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9',
     playerVars: {
-      loopPlay: Player.LoopPlay.YES, 
+      loopPlay: Player.LoopPlay.YES,
       autoPlay: Player.AutoPlay.YES,
       playlistMenu: Player.PlaylistMenu.YES },
     events: {...}
@@ -83,8 +83,8 @@ player = new Player('#player', {
 * **token** (optional)：
 
     This token means jwt token, you get this token from [StraaS API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
-    
-    - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest. 
+
+    - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest.
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
@@ -136,12 +136,15 @@ player = new Player(..., {
           alert(event.body.reason)
         }
       },
+      canplay: function(event) {},
+      volumechange: function(event) {},
+      // ...and more events, see below
     },
   }))
-```      
+```
 
 * **onVideoChange**
-     
+
     This event only trigger when type is Player.Type.PLAYLIST
 
     - target: player
@@ -157,7 +160,7 @@ player = new Player(..., {
 
     - target: player
         - The player object
-    
+
     - body：
         - code
             - (1001) Player.ErrorReason.UNAUTHORIZED：You haven't logged in
@@ -167,8 +170,30 @@ player = new Player(..., {
             - (1020) NOT_PUBLISH：影片不公開
         - reason：Error message
 
+* **abort**
+* **canplay**
+* **canplaythrough**
+* **durationchange**
+* **emptied**
+* **ended**
+* **loadeddata**
+* **loadedmetadata**
+* **loadstart**
+* **pause**
+* **play**
+* **playing**
+* **progress**
+* **ratechange**
+* **seeked**
+* **seeking**
+* **stalled**
+* **suspend**
+* **timeupdate**
+* **volumechange**
+* **waiting**
+
 ## Player Functions
-Besides player events, player functions enable developers to control the player object in a synchronous way. 
+Besides player events, player functions enable developers to control the player object in a synchronous way.
 ```js
 player.playVideo(): void
 player.pauseVideo(): void
