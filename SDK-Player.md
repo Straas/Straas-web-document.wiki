@@ -111,7 +111,7 @@ player = new Player(..., {
         /*
           {
             target: player
-            body: {
+            data: {
               video: {
                 id: '84HhWLCK'
               }
@@ -124,7 +124,7 @@ player = new Player(..., {
         /*
           {
             target: player
-            body: {
+            data: {
               code: Player.ErrorReason.NOT_FOUND
               reason: 'Video 84HhWLCK not found'
             }
@@ -132,8 +132,8 @@ player = new Player(..., {
         */
 
         // ok, now you can do something like this:
-        if (Player.ErrorReason.UNAUTHORIZED === event.body.code) {
-          alert(event.body.reason)
+        if (Player.ErrorReason.UNAUTHORIZED === event.data.code) {
+          alert(event.data.reason)
         }
       },
       canplay: function(event) {},
@@ -150,7 +150,7 @@ player = new Player(..., {
     - target: player
         - The player object
 
-    - body：
+    - data：
         - video
             - id：It means id of this video
 
@@ -161,7 +161,7 @@ player = new Player(..., {
     - target: player
         - The player object
 
-    - body：
+    - data：
         - code
             - (1001) Player.ErrorReason.UNAUTHORIZED：You haven't logged in
             - (1003) Player.ErrorReason.FORBIDDEN：You have logged in, but you don't have permission
