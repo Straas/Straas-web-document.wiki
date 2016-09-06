@@ -136,7 +136,7 @@ player = new Player(..., {
           alert(event.data.reason)
         }
       },
-      canplay: function(event) {},
+      canplay: function(event) {},// This callback is triggered when video can be played
       volumechange: function(event) {},
       // ...and more events, see below
     },
