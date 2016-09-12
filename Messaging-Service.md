@@ -23,7 +23,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       // 2. This code loads the iframe chatroom API code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "mgr.straas.net/iframe/sdk";
+      tag.src = "https://mgr.straas.net/sdk/javascripts/iframe-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
@@ -32,17 +32,15 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       var StraaSChatroom;
       function onStraaSChatroomIframeReady() {
         chatroom = new StraaS.Chatoom('chatroom', {
-          appId: <app id provided from StraaS>,
-          roomId: <room id of the pre-created room>,
-          memberId: <member jwt by StraaS CMS of your memeber>,
+          accountId: <app id provided from StraaS>,
+          chatroomName: <chatroomName provided by StraaS>,
+          memberToken: <member jwt by StraaS CMS of your memeber>,
           height: '390',
           width: '640',
           events: {
             'onReady': onChatroomReady,
-            'onError': onChatroomError,
-            'onGuestLogin': onGuestLogin // This event fires when a guest user try to type in a member only chatroom
           }
-        })
+        }
       }
 
       // 4. The API will call this function when the chatroom is ready.
@@ -50,13 +48,6 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
          console.log('chatroom is ready')
       }
 
-      function onChatroomError(e) {
-         console.log('sth wrong')
-      }
-      
-      function onGuestLogin(e) {
-         console.log('a guest want to login, usually prompts a login UI')
-      }
     </script>
   </body>
 </html>
@@ -66,10 +57,3 @@ The API fires events to notify your application of changes to the chatroom. As n
 
 * `onReady`
 This event fires when chatrooms sdk is loaded and the user is connected to the pre assigned room.
-
-* `onError`
-This event fires when errors that cannot handled by sdk occurs.
-
-* `onGuestLogin`
-This event fires when a guest user try to type in a member only chatroom and the developer can handle the following login process.
-
