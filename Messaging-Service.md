@@ -31,10 +31,10 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       //    after the API code downloads.
       var StraaSChatroom;
       function onStraaSChatroomIframeReady() {
-        chatroom = new StraaS.Chatoom('chatroom', {
-          accountId: <app id provided from StraaS>,
+        chatroom = new StraaS.Chatroom('chatroom', {
+          accountId: <account_id provided from StraaS>,
           chatroomName: <chatroomName provided by StraaS>,
-          memberToken: <member jwt by StraaS CMS of your memeber>,
+          memberToken: <member jwt by StraaS CMS of your memeber, use null if this is an guest>,
           height: '390',
           width: '640',
           events: {
