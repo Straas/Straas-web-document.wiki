@@ -22,10 +22,10 @@ To get an application token, you should get the **client_id** and **client_secre
 
 Send a **POST** request to [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
-curl -X POST --header "Content-Type: application/json" \
+curl -X POST --header 'Content-Type: application/json' \
 --header 'Accept: application/json' \
--d "client_id=<YOUR_CLIENT_ID>&client_secret=<YOUR_CLIENT_SECRET>" \
-"https://cms.straas.io/api/v1/app/token"
+-d '{"client_id":<YOUR_CLIENT_ID>,"client_secret":<YOUR_CLIENT_SECRET>}' \
+'https://cms.straas.io/api/v1/app/token'
 ```
 
 A success response will look like this:
