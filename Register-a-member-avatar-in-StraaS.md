@@ -60,9 +60,11 @@ You can also update the name and avatar url by [Update Member API]
 (https://straas.github.io/StraaS-web-document/#member-update-member) later.
 
 ```
-curl -X PUT --header "Content-Type: application/json" \
--d "name=<YOUR_MEMBER'S_NAME>&avatar_url=<YOUR_MEMBER'S_AVATAR_URL>" \
-"https://cms.straas.io/api/v1/app/members/<YOUT_MEMBER'S_ID>"
+curl -X PUT --header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer <TOKEN>' \
+-d '{ "email":<YOUR_MEMBER'S_EMAIL>, "avatar_url":<YOUR_MEMBER'S_AVATAR_URL> }' \
+'https://cms-staging.straas.io/api/v1/app/members/<YOUR_MEMBER'S_ID>'
 ```
 
 A success response looks like this:
