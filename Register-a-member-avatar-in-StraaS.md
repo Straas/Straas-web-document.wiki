@@ -13,7 +13,7 @@ to create a new member.
 curl -X POST --header 'Content-Type: application/json' \
 --header 'Accept: application/json' \
 --header 'Authorization: Bearer <TOKEN>' \
--d '{ "id":<YOUR_MEMBER'S_ID>, "email":<YOUR_MEMBER'S_EMAIL>}' \
+-d '{ "id":<YOUR_MEMBER'S_ID>, "email":<YOUR_MEMBER'S_EMAIL> }' \
 'https://cms.straas.io/api/v1/app/members'
 ```
 
