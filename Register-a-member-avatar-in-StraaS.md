@@ -10,7 +10,10 @@ Once you get the token then send a **POST** request to [Create New Member API]
 (https://straas.github.io/StraaS-web-document/#member-create-new-member)
 to create a new member.
 ```
-curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' --header 'Authorization: Bearer <TOKEN>' -d '{ "id":<YOUR_MEMBER'S_ID>, "email":<YOUR_MEMBER'S_EMAIL>}' 'https://cms.straas.io/api/v1/app/members'
+curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' \
+--header 'Authorization: Bearer <TOKEN>' \
+-d '{ "id":<YOUR_MEMBER'S_ID>, "email":<YOUR_MEMBER'S_EMAIL>}' \
+'https://cms.straas.io/api/v1/app/members'
 ```
 
 A success response will look like this:
@@ -34,9 +37,10 @@ You may build the two parameters by [Create New Member API]
 (https://straas.github.io/StraaS-web-document/#member-create-new-member).
 
 ```
-curl -X POST --header "Content-Type: application/json" \
--d "id=<YOUR_MEMBER'S_ID>&email=<YOUR_MEMBER'S_EMAIL>&name=<YOUR_MEMBER'S_NAME>&avatar_url=<YOUR_MEMBER'S_AVATAR_URL>" \
-"https://cms.straas.io/api/v1/app/members"
+curl -X POST --header 'Content-Type: application/json' \
+--header 'Accept: application/json' --header 'Authorization: Bearer <TOKEN>' \
+-d '{ "id":<YOUR_MEMBER'S_ID>, "email":<YOUR_MEMBER'S_EMAIL>, "avatar_url":<YOUR_MEMBER'S_AVATAR_URL> }' \
+'https://cms.straas.io/api/v1/app/members'
 ```
 A success response will look like this:
 ```
