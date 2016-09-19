@@ -41,9 +41,10 @@ https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#c
 
 Send a **POST** request to [create member token API](https://straas.github.io/StraaS-web-document/#member-create-member-token) to get a member token for your client:
 ```
-curl -X POST --header 'Accept: application/json' \
---header "Authorization: Bearer <YOUR_APP_TOKEN>" \
-"https://cms.straas.io/api/v1/app/members/<MEMBER_ID>/token"
+curl -X POST -H 'Accept: application/json' \
+-H "Authorization: Bearer <YOUR_APP_TOKEN>" \
+-H "Content-Length: 0" \
+"https://cms.straas-staging.io/api/v1/app/members/<MEMBER_ID>/token"
 ```
 The `<YOUR_APP_TOKEN>` is the app token that you get from [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
