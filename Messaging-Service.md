@@ -23,7 +23,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       // 2. This code loads the iframe chatroom API code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "https://mgr.straas.net/sdk/javascripts/iframe-sdk.js";
+      tag.src = "https://mgk.straas.net/sdk/1.0/iframe-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
