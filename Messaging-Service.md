@@ -39,7 +39,8 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           width: '640',
           events: {
             'onReady': onChatroomReady,
-          }
+          },
+          styleCSS: <URL of custom css file>
         }
       }
 
