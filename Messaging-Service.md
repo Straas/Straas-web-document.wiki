@@ -40,7 +40,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           events: {
             'onReady': onChatroomReady,
           },
-          styleCSS: <URL of custom css file, please refer section CSS file example>
+          styleURL: <URL of custom css file, please refer section CSS file example>
         }
       }
 
