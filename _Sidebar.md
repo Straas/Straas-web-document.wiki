@@ -38,4 +38,4 @@
 * [Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service)
     - [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
     - [Iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
-    - [How to Customize Your Chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#how-to-customize-your-chatroom)
+      - [How to Customize Your Chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#how-to-customize-your-chatroom-in-iframe-sdk)
