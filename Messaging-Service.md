@@ -59,10 +59,12 @@ The API fires events to notify your application of changes to the chatroom. As n
 * `onReady`
 This event fires when chatrooms sdk is loaded and the user is connected to the pre assigned room.
 
-### How to Customize Your Chatroom
-To customize your own look and feel, you need provide your own css file url to sdk and the correspondent css template is provided in the following
+#### How to Customize Your Chatroom in Iframe SDK
+To customize your own look and feel in our iframe sdk, you need provide your own css file url to sdk when initialization. The config is called `styleCSS`. 
 
-#### CSS File Template
+The correspondent css template is provided in the following
+
+##### CSS File Template
 ```css
 @charset "utf-8";
 /*調整聊天背景顏色*/
