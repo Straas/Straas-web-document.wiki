@@ -40,7 +40,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           events: {
             'onReady': onChatroomReady,
           },
-          styleCSS: <URL of custom css file, please refer section [CSS file example](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#css-file-example))>
+          styleCSS: <URL of custom css file, please refer section CSS file example>
         }
       }
 
