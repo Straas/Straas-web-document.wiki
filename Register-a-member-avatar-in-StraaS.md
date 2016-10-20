@@ -28,6 +28,9 @@ A success response will look like this:
   "membership_type": "free"
 }
 ```
+Note that, the pattern of **member ID** could be
+- email 
+- a string with length from 3 to 50, follows regular expression `"^[-_A-Za-z0-9]+$"`
 
 The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#member-create-new-member).
 
