@@ -28,7 +28,7 @@ A success response will look like this:
   "membership_type": "free"
 }
 ```
-Note that, the pattern of **member ID** could be
+Note that, the pattern of **YOUR_MEMBER'S_ID** could be
 - email 
 - a string with length from 3 to 50, follows regular expression `"^[-_A-Za-z0-9]+$"`
 
