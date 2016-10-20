@@ -87,4 +87,4 @@ After the member is created, the services of StraaS can retrieve the related use
 
 You can learn how to get a member token in [get member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-a-member-token). Note that the member token has expired period which is `24 hours`, you can build a cache based on this information.
 
-After you get a member token, you can let your members use StraaS's service with their own identities.
+After you get a member token and provide it to our sdk, you can let your members use StraaS's service with their own identities.
