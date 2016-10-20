@@ -6,7 +6,7 @@
 
 ## Register a member avatar in StraaS
 * [Create a new member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
-
+* [Retrieve your member in StraaS](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#retrieve-your-member-in-straas)
 ## Sell your content
 * [Prerequisites](https://github.com/StraaS/web-document/wiki/Content-Monetization#prerequisites)
 * [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Content-Monetization#create-your-monetization-rule)
