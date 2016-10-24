@@ -270,4 +270,13 @@ a:hover,
 	background: rgba(255, 255, 255, .2);
 	border-radius: 5px;
 }
+/*隱藏頭圖樣式*/
+/*Hide face image*/
+/*.face,
+.face-img {
+	display: none;
+}
+.block {
+    padding: 7px 5px 2px 7px;
+}*/
 ```
