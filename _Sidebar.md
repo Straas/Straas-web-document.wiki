@@ -35,7 +35,7 @@
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
 
-## Create Interactions
+## Realtime Interactions
 * [Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service)
     - [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
     - [Iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
