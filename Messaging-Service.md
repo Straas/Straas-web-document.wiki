@@ -280,3 +280,18 @@ a:hover,
     padding: 7px 5px 2px 7px;
 }*/
 ```
+
+### Roles of Messaging Service
+To provide different management privileges for different users, we offer `role` to define the preset of privilege. 
+
+Following tables provide an overview of the `role-privilege` mappings.
+
+##### User Operation
+
+|   |promote NORMAL(member) to be MODERATOR|demote MODERATOR to be NORMAL(member)"| block NORMAL| revive blocked user|
+|---|---|---|---|---|
+|LOCAL_MANAGER|O|O|O|O|
+|MASTER|O|O|O|O|
+|MODERATOR|X|X|O|O|
+|NORMAL(member)|X|X|X|X|
+|NORMAL(guest)|X|X|X|X|
