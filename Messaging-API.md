@@ -30,7 +30,7 @@ create a chatroom without and owner, app token authorization ([how to get an app
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
 
-- **Request Body**: `application/x-www-form-urlencoded` 或是 `application/json`
+- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
@@ -67,7 +67,7 @@ create a chatroom without and owner, app token authorization ([how to get an app
     | 500 | Internal Server Error | |
 
 ### [PUT] Create or update manager's role
-Change some member's role to be `LOCAL_MANAGER or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service))
+Change some member's role to be `LOCAL_MANAGER or `NORMAL` . (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service))
 authorization is needed
 
 - **Client**:
