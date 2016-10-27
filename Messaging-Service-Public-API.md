@@ -6,6 +6,7 @@ Besides client side sdks, StraaS messaging service also provides server side api
 All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), which you have to provide bear token in request header.
 
 And currently have following functions: 
+
 1. [`POST` `https://mgp.straas.net/public_chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
 2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 
