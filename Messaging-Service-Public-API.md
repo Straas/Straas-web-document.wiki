@@ -6,6 +6,9 @@ Besides client side sdks, StraaS messaging service also provides server side api
 All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), which you have to provide bear token in request header.
 
 And currently have following functions: 
+1. [`POST` `https://mgp.straas.net/public_chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
+
 
 ### [POST] Create chatroom
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
@@ -114,9 +117,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | `ok` |  |  |
 
     ```json
-    {
-      "ok": "true"
-    } 
+    {} 
     ```
 - **Error Response**:
 
