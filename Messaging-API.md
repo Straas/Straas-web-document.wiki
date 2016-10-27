@@ -67,8 +67,6 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
 
 ### [PUT] Create or update manager's role
 Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service))
-authorization is needed
-
 - **Method**: PUT `/manager`
 - **Example**: 
 
