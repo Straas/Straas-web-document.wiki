@@ -3,18 +3,17 @@
 Besides client side sdks, StraaS messaging service also provides server side api for higher privilege control actions. The server-to-server apis locate in an isolated cluster, which have hostname
 #### Hostname: `https://mgp.straas.net`  
 
+All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), which you have to provide bear token in request header.
+
 And currently have following functions: 
 
 ### [POST] Create chatroom
-create a chatroom without and owner, app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)) is needed.
-- **Client**:
-    1. partner's server who uses StraaS Messaging Service
-
+Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
 - **Method**: POST `/public_chatroom`
 - **Example**: 
 
     ```sh
-      curl -H "Content-Type: application/json" -H "Authorization: Bearer <TOKEN>" -X POST \
+      curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
       -d '{"chatroom_name":"<CHATROOM_NAME>"}' \
       <host>/public_chatroom
     ```
@@ -36,11 +35,11 @@ create a chatroom without and owner, app token authorization ([how to get an app
     |---|---|---|---|
     | `chatroom_name` | v |  |  |
 
-    **Ex:**
+    **E.g.:**
 
     ```json
     {
-      "chatroom_name": "khtest"
+      "chatroom_name": "straas-test"
     }
     ```
 
@@ -67,11 +66,8 @@ create a chatroom without and owner, app token authorization ([how to get an app
     | 500 | Internal Server Error | |
 
 ### [PUT] Create or update manager's role
-Change some member's role to be `LOCAL_MANAGER or `NORMAL` . (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service))
+Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service))
 authorization is needed
-
-- **Client**:
-    1. partner's server who uses StraaS Messaging Service
 
 - **Method**: PUT `/manager`
 - **Example**: 
@@ -93,7 +89,7 @@ authorization is needed
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
 
-- **Request Body**: `application/x-www-form-urlencoded` 或是 `application/json`
+- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
@@ -105,8 +101,8 @@ authorization is needed
 
     ```json
     {
-      "member_id": "kueihuachen@ikala.tv",
-      "chatroom_name": "khtest",
+      "member_id": "test@straas.io",
+      "chatroom_name": "straas-test",
       "role": "LOCAL_MANAGER"
     }
     ```
