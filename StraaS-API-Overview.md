@@ -8,7 +8,7 @@ StraaS API is composed of the following structure:
 
 `https://cms.straas.io/api/<API_VERSION>/<API_TYPE>/<RESOURCE>`
 
-API type represents two kinds of StraaS APIs, app APIs and member APIs, indicating different roles and privileges. The role of user of `app` API represents account which may be an enterprise or an organization and the role of user of `member` API represents account's members (i.e., the end user in your member system.)
+API type indicates different roles and privileges with **app** and **member**. The role of user of **app API** represents account which may be an enterprise or an organization and the role of user of **member API** represents account's members (i.e., the end user in your member system.)
 
 Generally speaking, you should use app APIs to interact with the StraaS service in the server side and use member APIs to access StraaS service in the client side.
 
