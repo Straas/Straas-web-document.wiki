@@ -1,4 +1,3 @@
-# NOTE: API in this document will be online on 29, Oct.
 # Introduction
 Besides client side sdks, StraaS messaging service also provides server side api for higher privilege control actions. The server-to-server apis locate in an isolated cluster, which have hostname
 #### Hostname: `https://mgp.straas.net`  
