@@ -22,7 +22,7 @@ curl -X GET --header 'Accept: application/json' \
 
 For the client side, you can integrate with the SDK instead of the member APIs. Please refer to the documents of [Web SDK](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player), [Android SDK](https://github.com/StraaS/StraaS-android-sdk-sample) and [iOS SDK](https://github.com/StraaS/StraaS-iOS-sdk).
 
-Please refer to [StraaS APIs documents](https://straas.github.io/StraaS-web-document/) for full functions.
+More API details are described in [StraaS APIs Documentation](https://straas.github.io/StraaS-web-document/).
 
 ## Integrate with StraaS Service
 * [Authentication](https://github.com/StraaS/web-document/wiki/Authentication)
