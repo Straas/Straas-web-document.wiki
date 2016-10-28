@@ -7,19 +7,19 @@ All the public apis use app token authorization ([how to get an app token?](http
 
 And currently have following functions: 
 
-1. [`POST` `https://mgp.straas.net/public_chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`POST` `https://mgp.straas.net/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
 2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 
 
 ### [POST] Create chatroom
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
-- **Method**: POST `/public_chatroom`
+- **Method**: POST `/public-chatroom`
 - **Example**: 
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
       -d '{"chatroom_name":"<CHATROOM_NAME>"}' \
-      <host>/public_chatroom
+      <host>/public-chatroom
     ```
 
 - **Headers**:
