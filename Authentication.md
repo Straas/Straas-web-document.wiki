@@ -8,14 +8,16 @@ There are two kinds of StraaS's APIs, app APIs and member APIs,
 indicating different roles and privileges. You need different types of access tokens
 to access these two types of APIs.
 
-**Application tokens** grant access to app APIs, which are used
+**Application token** grants access to app APIs, which are used
 to access the assets including videos, playlists, monetization settings and 
 the member’s data under a specific StraaS account. Most actions can be achieved
 by app APIs.
 
-**Member tokens** represent access to member APIs, which are in charge
+**Member token** represents access to member APIs, which are in charge
 of access control of end users (i.e. audiences). Members can only access their
 own assets such as a paid video or a public playlist by member tokens.
+
+**NOTE that for security reason, each token will be expired 24 hours after created. Please implement the related cache to improve the performance**
 
 ## Get an application token
 To get an application token, you should get the **client_id** and **client_secret** from StraaS team at first.
