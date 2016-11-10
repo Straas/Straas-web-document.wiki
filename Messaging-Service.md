@@ -33,7 +33,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       function onStraaSChatroomIframeReady() {
         chatroom = new StraaS.Chatroom('chatroom', {
           accountId: <account_id provided from StraaS>,
-          showOnlineUserThreshold: <number of threshold to show online user count>,
+          showOnlineUserThreshold: <threshold to determine if show online user number>,
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
           height: '390',
