@@ -298,7 +298,7 @@ Following tables provide an overview of the `role-privilege` mappings.
 |BLOCKED|X|X|X|X|
 
 ##### Message Operations
-|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: MUTE|remove message|flush all messages|skip interval|
+|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|
 |---|---|---|---|---|---|---|
 |LOCAL_MANAGER|O|O|O|O|O|O|
 |MASTER|O|O|O|O|O|O|
