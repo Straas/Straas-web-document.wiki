@@ -18,7 +18,7 @@ Let's say I want to list all the related monetization rules of the video1 and vi
 ```
 curl -X GET --header 'Accept: application/json' 
 --header 'Authorization: Bearer <app token>' 
-'https://cms.straas.io/api/v1/monetization_rules?video_ids=<video1>,<video2>'
+'https://app.straas.net/api/v1/monetization_rules?video_ids=<video1>,<video2>'
 ```
 The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#monetizationrules-get-monetization-rules).
 
@@ -30,7 +30,7 @@ curl -X POST --header 'Accept: application/json'
 -d '{ "member_id":<your member's id>,
 "monetization_rule_id"=<monetization rule id>,
 "redirect_url": <the url you want to redirect to after transaction is accomplished}'
-'https://api/v1/app/orders'
+'https://app.straas.net/api/v1/app/orders'
 ```
 The detail reference please see [link](https://straas.github.io/StraaS-web-document/#order-create-order)
 
