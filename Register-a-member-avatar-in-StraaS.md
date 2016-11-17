@@ -67,7 +67,7 @@ curl -X PUT --header 'Content-Type: application/json' \
 --header 'Accept: application/json' \
 --header 'Authorization: Bearer <TOKEN>' \
 -d '{ "email":<YOUR_MEMBER'S_EMAIL>, "avatar_url":<YOUR_MEMBER'S_AVATAR_URL> }' \
-'https://cms-staging.straas.io/api/v1/app/members/<YOUR_MEMBER'S_ID>'
+'https://app.straas.net/api/v1/app/members/<YOUR_MEMBER'S_ID>'
 ```
 
 A success response looks like this:
