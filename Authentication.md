@@ -27,7 +27,7 @@ Send a **POST** request to [create app token API](https://straas.github.io/Straa
 curl -X POST --header 'Content-Type: application/json' \
 --header 'Accept: application/json' \
 -d '{"client_id":<YOUR_CLIENT_ID>,"client_secret":<YOUR_CLIENT_SECRET>}' \
-'https://cms.straas.io/api/v1/app/token'
+'https://app.straas.net/api/v1/app/token'
 ```
 
 A success response will look like this:
@@ -46,7 +46,7 @@ Send a **POST** request to [create member token API](https://straas.github.io/St
 curl -X POST -H 'Accept: application/json' \
 -H "Authorization: Bearer <YOUR_APP_TOKEN>" \
 -H "Content-Length: 0" \
-"https://cms.straas.io/api/v1/app/members/<MEMBER_ID>/token"
+"https://app.straas.net/api/v1/app/members/<MEMBER_ID>/token"
 ```
 The `<YOUR_APP_TOKEN>` is the app token that you get from [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token).  
 The `<MEMBER_ID>` is your member's id that you passed to the API when create a new member.
@@ -66,5 +66,5 @@ Example:
 ```
 curl -X GET -H "Accept: application/json" \
 -H "Authorization: Bearer <YOUR_TOKEN>" \
-"https://cms.straas.io/api/v1/app/videos?page=1&per_page=10"
+"https://app.straas.net/api/v1/app/videos?page=1&per_page=10"
 ```
