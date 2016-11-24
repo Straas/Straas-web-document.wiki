@@ -60,7 +60,7 @@ player = new Player('#player', {
     type: Player.Type.PLAYLIST,
     id: '84HhWLCK',
     accountId: 'straas.io',
-    token: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9',
+    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ',
     playerVars: {
       loopPlay: Player.LoopPlay.YES,
       autoPlay: Player.AutoPlay.YES,
@@ -249,13 +249,13 @@ window.StraaSOnInit = function StraaSOnInit() {
 
   // Get straas player
   var StraaS = window.StraaS
-  var player = StraaS.Player
+  var Player = StraaS.Player
 
   player = new Player('#player', {
     type: Player.Type.PLAYLIST,
     id: '84HhWLCK',
     accountId: 'straas.io'
-    token: 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9',
+    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ',
     playerVars: {
       loopPlay: Player.LoopPlay.YES,
       autoPlay: Player.AutoPlay.YES,
