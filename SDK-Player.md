@@ -2,6 +2,10 @@
 
 This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen.
 
+# DEMO
+
+[https://straas.github.io/straas-sdk-example/](https://straas.github.io/straas-sdk-example/)
+
 # Html Sample
 
 Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the example of using StraaS SDK.
@@ -12,7 +16,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
   <head> <meta charset="utf-8"> </head>
   <body>
     <div id="player"></div>
-    <script src="https://app.straas.net/straas_sdk" async></script>
+    <script src="https://app.straas.net/straas_sdk"></script>
     <script src="./index.js"></script>
   </body>
 </html>
@@ -21,12 +25,12 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 ## Import Strass SDK<a name="ImportStrassSDK"></a>
 
 ```js
-<script src="//app.straas.net/straas_sdk" async></script>
+<script src="//app.straas.net/straas_sdk"></script>
 ```
 
 ## How to use Strass SDK<a name="HowTouseStrassSDK"></a>
 
-In `index.js`, it writes code as below to get player instance. Notice that: StraaS is asynchronous importing, so you will need to put all your code running inside `StraaSOnInit`.
+In [index.js](https://straas.github.io/straas-sdk-example/basic/index.js), it writes code as below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to put all your code running inside `StraaSOnInit`.
 
 ```js
 // First, register a `StraaSOnInit` on the `window`
@@ -54,23 +58,25 @@ window['StraaSOnInit'] = function() {
 
   var Player = StraaS.Player
 
-  playerInstance = new Player(Argument1, Argument2);
+  playerInstance = new Player(Argument1, Argument2)
 }
 ```
+
+see section [Initialize player](#initialize-player) for Argument1 and Argument2
 
 ## Initialize player<a name="InitializePlayer"></a>
 
 After getting StraaS player instance, you need to initialize it.
 
 ```js
-playerInstance = new Player(Argument1, Argument2);
+playerInstance = new Player(Argument1, Argument2)
 ```
 
 **Argument1** is DOM element(ex: div), in this example is div tag `player`.
 Here select it through `#player` and indicates it to **Argument1**.
 
 ```js
-playerInstance = new Player('#player', ...);
+playerInstance = new Player('#player', ...)
 ```
 
 **Argument2** is an object with all the required and optional configuration related to video, and event triggers.
@@ -167,6 +173,8 @@ player = new Player('#player', {
 	    ]
 	  })
 	```
+
+  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/straas-sdk-example/plugin-usage/)
 
 * **playerVars** (optional)：
     - loopPlay
