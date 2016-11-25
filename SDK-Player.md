@@ -63,14 +63,14 @@ window['StraaSOnInit'] = function() {
 After getting StraaS player instance, you need to initialize it.
 
 ```js
-Player = new Player(Argument1, Argument2);
+playerInstance = new Player(Argument1, Argument2);
 ```
 
 **Argument1** is DOM element(ex: div), in this example is div tag `player`.
 Here select it through `#player` and indicates it to **Argument1**.
 
 ```js
-player = new Player('#player', ...);
+playerInstance = new Player('#player', ...);
 ```
 
 **Argument2** is an object with all the required and optional configuration related to video, and event triggers.
@@ -78,15 +78,18 @@ player = new Player('#player', ...);
 
 ```js
 player = new Player('#player', {
-    type: Player.Type.PLAYLIST,
-    id: '84HhWLCK',
-    accountId: 'straas.io',
-    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ',
-    playerVars: {
-      loopPlay: Player.LoopPlay.YES,
-      autoPlay: Player.AutoPlay.YES,
-      playlistMenu: Player.PlaylistMenu.YES },
-    events: {...}
+  type: Player.Type.VIDEO,
+  id: '84HhWLCK',                        // requirement, replace by yours
+  accountId: 'straas.io',                // requirement, replace by yours
+  token: '',
+  playerVars: {
+    loopPlay: Player.LoopPlay.YES,
+    autoPlay: Player.AutoPlay.YES,
+    playlistMenu: Player.PlaylistMenu.YES,
+  },
+  events: {...},
+  deps: [...],
+  plugins: [...],
 })
 ```
 
@@ -108,6 +111,62 @@ player = new Player('#player', {
     - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest.
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
+
+* **deps** (optional):
+	The `deps` takes your urls (`*.js` and `*.css`) and SDK will import they internally, which means you can either import videojs plugins or import libraries such as `lodash` and `jQuery` on this argument.
+
+  If You importted libraries, you can use the functionality that provided by libraries on your plugins.
+
+	for instance:
+
+	```
+	  var playerInstance = new Player('#player', {
+	    id: 'QHYo2rfH',
+	    accountId: 'straas.io',
+	    type: Player.Type.VIDEO,
+	    deps: [
+	      'https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js',
+	      'https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js',
+	      'https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.css',
+	    ]
+	  })
+	```
+
+	also see Argument2.`plugins`
+
+* **plugins** (optional):
+
+	The `plugins` takes your argument for your videojs plugins, SDK will register and initialize the plugins internally. Before you use this, make sure you are specified urls as dependencies on the argument2.`deps`.
+
+	for instance:
+
+	```
+	  var playerInstance = new Player('#player', {
+	    id: 'QHYo2rfH',
+	    accountId: 'straas.io',
+	    type: Player.Type.VIDEO,
+	    deps: [
+	      // for example we use the videojs plugin:
+	      // https://github.com/funnyordie/videojs-imageOverlay
+	      'https://cdn.rawgit.com/funnyordie/videojs-imageOverlay/master/videojs.imageOverlay.js',
+	      'https://cdn.rawgit.com/funnyordie/videojs-imageOverlay/master/videojs.imageOverlay.css',
+	    ],
+	    plugins: [
+	      {
+	        // follow the plugin usage, find the name, in this case `imageOverlay`
+	        name: 'imageOverlay',
+	        // then put plugin options here:
+	        options: {
+	          image_url: 'http://assets0.ordienetworks.com/misc/JimCarreyEyebrow.jpg',
+	          click_url: 'https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewAlbum?id=624854547',
+	          opacity: 1,
+	          start_time: 5,
+	          height: '20%',
+	        }
+	      }
+	    ]
+	  })
+	```
 
 * **playerVars** (optional)：
     - loopPlay
@@ -190,19 +249,19 @@ player = new Player(..., {
             - (1012) Player.ErrorReason.NOT_ALLOW_DOMAIN：內容擁有者不開放於其他網站上觀看
             - (1023) Player.ErrorReason.UNAVAILABLE：影片不公開
         - reason：Error message
-* **abort**	
+* **abort**
   * Sent when playback is aborted; for example, if the media is playing and is restarted from the beginning, this event is sent.
-* **canplay** 
+* **canplay**
   * Sent when enough data is available that the media can be played, at least for a couple of frames.  This corresponds to the HAVE_ENOUGH_DATA readyState.
-* **canplaythrough** 
+* **canplaythrough**
   * Sent when the ready state changes to CAN_PLAY_THROUGH, indicating that the entire media can be played without interruption, assuming the download rate remains at least at the current level. It will also be fired when playback is toggled between paused and playing. Note: Manually setting the currentTime will eventually fire a canplaythrough event in firefox. Other browsers might not fire this event.
-* **durationchange** 
+* **durationchange**
  * The metadata has loaded or changed, indicating a change in duration of the media.  This is sent, for example, when the media has loaded enough that the duration is known.
-* **emptied** 
+* **emptied**
  * The media has become empty; for example, this event is sent if the media has already been loaded (or partially loaded), and the load() method is called to reload it.
-* **encrypted** 
+* **encrypted**
  * The user agent has encountered initialization data in the media data.
-* **ended** 
+* **ended**
  * Sent when playback completes.
 * **loadeddata**
  * The first frame of the media has finished loading.
@@ -210,7 +269,7 @@ player = new Player(..., {
  * The media's metadata has finished loading; all attributes now contain as much useful information as they're going to.
 * **loadstart**
  * Sent when loading of the media begins.
-* **pause** 
+* **pause**
  * Sent when playback is paused.
 * **play**
  * Sent when playback of the media starts after having been paused; that is, when playback is resumed after a prior pause event.
@@ -224,7 +283,7 @@ player = new Player(..., {
  * Sent when a seek operation completes.
 * **seeking**
  * Sent when a seek operation begins.
-* **stalled** 
+* **stalled**
  * Sent when the user agent is trying to fetch media data, but data is unexpectedly not forthcoming.
 suspend	Sent when loading of the media is suspended; this may happen either because the download has completed or because it has been paused for any other reason.
 * **timeupdate**
@@ -232,10 +291,7 @@ suspend	Sent when loading of the media is suspended; this may happen either beca
 * **volumechange**
  * Sent when the audio volume changes (both when the volume is set and when the muted attribute is changed).
 * **waiting**
- * Sent when the requested operation (such as playback) is delayed pending the completion of another operation (such as a seek).
-
-
-
+ * Sent when the requested operation (such as playback) is delayed pending the completion of another operation (such as a
 
 
 ## Player Functions
