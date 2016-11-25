@@ -26,15 +26,36 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 
 ## How to use Strass SDK<a name="HowTouseStrassSDK"></a>
 
-In `index.js`, it writes code as below to get player instance.
+In `index.js`, it writes code as below to get player instance. Notice that: StraaS is asynchronous importing, so you will need to put all your code running inside `StraaSOnInit`.
 
 ```js
-// First, get Straas instance using window.StraaS
-var StraaS = window.StraaS
-// Second, get player from StraaS.Player
-var Player = StraaS.Player
+// First, register a `StraaSOnInit` on the `window`
+var playerInstance
+window['StraaSOnInit'] = function() {}
+
+// Next, get Straas instance using window.StraaS
+var playerInstance
+window['StraaSOnInit'] = function() {
+  var StraaS = window.StraaS
+}
+
+// Next, get player from StraaS.Player
+var playerInstance
+window['StraaSOnInit'] = function() {
+  var StraaS = window.StraaS
+
+  var Player = StraaS.Player
+}
+
 // Last, initialize the player
-Player = new Player(Argument1, Argument2);
+var playerInstance
+window['StraaSOnInit'] = function() {
+  var StraaS = window.StraaS
+
+  var Player = StraaS.Player
+
+  playerInstance = new Player(Argument1, Argument2);
+}
 ```
 
 ## Initialize player<a name="InitializePlayer"></a>
