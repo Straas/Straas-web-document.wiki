@@ -2,7 +2,7 @@
 
 You have an admin panel, you have StraaS CMS, uh! Addon for StraaS CMS.
 
-If your own service has a web admin UI already, you might wish to combine it with StraaS CMS instead of letting your users to use two separated systems, then Addon for StraaS CMS is here for the rescue.
+If your own service has an admin panel already, you might wish to combine it with StraaS CMS instead of letting your users to use two separated systems, then Addon for StraaS CMS is here for the rescue.
 
 StraaS CMS users will be able to access your own admin panel in CMS through an iframe if you implement single sign-on (SSO) as described in this document.
 
