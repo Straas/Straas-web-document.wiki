@@ -1,6 +1,6 @@
 #Overview
 
-You have an admin panel, you have StraaS CMS, uh! StraaS CMS Addon.
+You have an admin panel, you have StraaS CMS, uh! Addon for StraaS CMS.
 
 If your own service has a web admin UI already, you might wish to combine it with StraaS CMS instead of letting your users to use two separated systems, then StraaS CMS Addon is here for the rescue.
 
