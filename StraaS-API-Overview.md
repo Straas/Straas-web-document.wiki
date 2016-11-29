@@ -1,7 +1,7 @@
 This guide provides the general information about StraaS APIs and how to integrate with StraaS service.
 
 * [About StraaS API structure](https://github.com/StraaS/web-document/wiki/StraaS-API-Overview#straas-api-structure)
-* [How to integrate with StraaS service](https://github.com/StraaS/web-document/wiki/StraaS-API-Overview#Integrate-with-StraaS-Service)
+* [How to integrate with StraaS service](https://github.com/StraaS/StraaS-web-document/wiki/StraaS-API-Overview#integrate-with-straas-service)
  
 ## StraaS API Structure
 StraaS API is composed of the following structure:
