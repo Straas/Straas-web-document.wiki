@@ -30,4 +30,4 @@ More API details are described in [StraaS APIs Documentation](https://straas.git
 * [Sell your content](https://github.com/StraaS/web-document/wiki/Sell-your-content)
 * [How to play a stream](https://github.com/StraaS/web-document/wiki/How-to-play-a-stream)
 * [Common Concept](https://github.com/StraaS/web-document/wiki/Common-Concept)
-* [Addon for StraaS CMS](https://github.com/StraaS/web-document/wiki/Addon-for-StraaS)
+* [Addon for StraaS CMS](https://github.com/StraaS/web-document/wiki/Addon-for-StraaS-CMS)
