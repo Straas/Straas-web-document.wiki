@@ -2,6 +2,7 @@
 In this topic, you will learn how to quickly utilize StraaS Messaging Service to build you own chat app.
 
 Before you start, you need to make sure:
+
 1. Apply for account in [StraaS.io](https://straas.io)
 2. Get client secret in [StraaS CMS](https://cms.straas.io)
 3. [optional] If you want to let your users chat with their own identities, you need to register your member in StraaS.io by this [tutorial.](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
