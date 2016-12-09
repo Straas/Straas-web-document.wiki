@@ -118,6 +118,26 @@ player = new Player('#player', {
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
+* **options** (optional):
+  Use `options` to customize the StraaS Player with your own videojs
+  options such as `inactivityTimeout: 6000`.
+
+  for instance:
+
+  ```
+  var playerInstance = new Player('#player', {
+    id: 'QHYo2rfH',
+    accountId: 'straas.io',
+    type: Player.Type.VIDEO,
+    options: {
+      // take the control bar disappear after 6 seconds (defaults 2 seconds)
+      inactivityTimeout: 6000,
+    }
+  })
+  ```
+
+  for more videojs options, see [videojs docs](http://docs.videojs.com/index.html)
+
 * **deps** (optional):
 	The `deps` takes your urls (`*.js` and `*.css`) and SDK will import they internally, which means you can either import videojs plugins or import libraries such as `lodash` and `jQuery` on this argument.
 
