@@ -107,7 +107,7 @@ peerConn.oniceconnectionstatechange = function(event) {
 };
 ```
 
-- To stop broadcasting manually, Call API `DELETE /broadcasts/webrtc`.
+- To stop broadcasting manually, call API `DELETE /broadcasts/webrtc`.
 
 ```
 function stopBroadcasting() {
