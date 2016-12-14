@@ -3,7 +3,14 @@
 ### Overview
 
 StraaS provides a set of APIs for browsers to broadcast, utilizing WebRTC WebAPIs.
-Typical WebRTC signalling is now a dedicated API call to start broadcasting.
+
+WebRTC provides browsers with Real-Time Communications (RTC) capabilities.
+With WebRTC-enabled browsers, you can start broadcasting to StraaS without installing other broadcasting software on your PC.
+
+In order to establish a WebRTC connection,
+signalling service is required to exchange SDP & ICE candidate information.
+We provide a dedicated API to achieve the signalling process.
+You need only a single API call to start broadcasting.
 
 ### Prerequisite
 
