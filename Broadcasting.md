@@ -102,7 +102,7 @@ peerConn.oniceconnectionstatechange = function(event) {
   if (pc.iceconnectionstate === "failed" ||
       pc.iceconnectionstate === "disconnected" ||
       pc.iceconnectionstate === "closed") {
-    // Broadcasting is stopped.
+    // peer connection encountered some errors.
     stopBroadcasting();
 };
 ```
