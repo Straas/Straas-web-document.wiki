@@ -81,9 +81,7 @@ function startBroadcasting() {
   })
   .then(() => {
     for (let candidate of remoteCandidates) {
-      peerConn.addIceCandidate(new RTCIceCandidate({
-        candidate: candidate
-      }));
+      peerConn.addIceCandidate(new RTCIceCandidate({candidate: candidate}));
     }
   });
 }
