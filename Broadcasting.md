@@ -130,7 +130,6 @@ function stopBroadcasting() {
   | stream_key | V | Stream key of the live event. | string |
   | sdp | V | Offer SDP. Candidate information must be appended. | string |
 
-- Response Status: `200`
 - Response Fields:
 
   | Name | Description | Type |
@@ -147,5 +146,3 @@ function stopBroadcasting() {
   | Name | Required | Description | Type |
   |---|---|---|---|
   | stream_key | V | Stream key of the live event. | string |
-
-- Response Status: `200`
