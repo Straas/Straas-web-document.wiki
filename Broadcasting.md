@@ -90,7 +90,7 @@ function startBroadcasting() {
 ```
 
 - Now all set! You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
- - Reference: https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange
+ - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
 
 ```
 peerConn.oniceconnectionstatechange = function(event) {
