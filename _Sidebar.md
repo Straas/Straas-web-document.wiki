@@ -38,6 +38,8 @@
 
 ## Broadcasting
 * [WebRTC in Browser](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#webrtc-in-browser)
+    - [Getting Started](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#getting-started)
+    - [API Reference](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#api-reference)
 
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
