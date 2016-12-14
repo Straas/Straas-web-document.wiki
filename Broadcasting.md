@@ -7,20 +7,114 @@ Typical WebRTC signalling is now a dedicated API call to start broadcasting.
 
 ## Prerequisite
 
-- Acquire stream key of the live event, via StraaS CMS portal.
+- Acquire stream key of the live event, via StraaS CMS portal or Straas APIs.
 
 ## Getting Started
 
-1. Prepare your MediaStream using WebAPI `MediaDevices.getUserMedia()`
+- Prepare MediaStream using WebAPI `MediaDevices.getUserMedia()`.
+ - **Note:** Now we only support stream of 720p video w/ audio.
 
 ```
-mediaDevices.getUserMedia({
+let stream;
+
+navigator.mediaDevices.getUserMedia({
   audio: true,
   video: {
     width: { min: 1280 },
     height: { min: 720 },
   }
 })
+.then(mediaStream => {
+  stream = mediaStream;
+});
+```
+
+- Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
+ - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
+
+```
+let peerConn = new RTCPeerConnection({
+  iceServers: [{url: "stun:stun.l.google.com:19302"}]
+}, {
+  optional: [{'DtlsSrtpKeyAgreement': false}]
+});
+let iceCandidates = '';
+let offerSDP;
+
+peerConn.onicecandidate = function (event) {
+  if (event.candidate) {
+   iceCandidates += ('a=' + event.candidate.candidate + '\r\n');
+  } else {
+    console.log('ICE gathering has finished');
+    startBroadcasting(); // Will define later
+  }
+};
+
+peerConn.addStream(stream);
+peerConn.createOffer()
+.then(offer => {
+  offerSDP = offer;
+  return peerConn.setLocalDescription(offer);
+});
+```
+
+- Call API `POST /broadcasts/webrtc` when ICE gathering has finished, and set remote description from the API response.
+
+```
+function startBroadcasting() {
+  let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
+  let headers = 'Content-Type: application/json';
+  let body = {
+    stream_key: <your stream key>,
+    sdp: offerSDP + iceCandidates,
+  };
+  let remoteCandidates;
+
+  // Replace your HTTP request function here
+  httpRequest('POST', path, headers, body)
+  .then(responseText => {
+    let response = JSON.parse(responseText);
+    let remoteDesc = new RTCSessionDescription({type: 'answer', sdp: response.sdp});
+
+    remoteCandidates = response.remoteCandidates;
+    return this.peerConn.setRemoteDescription(remoteDesc);
+  })
+  .then(() => {
+    for (let candidate of remoteCandidates) {
+      peerConn.addIceCandidate(new RTCIceCandidate({
+        candidate: candidate
+      }));
+    }
+  });
+}
+```
+
+- Now all set! You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
+ - Reference: https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange
+
+```
+peerConn.oniceconnectionstatechange = function(event) {
+  if (pc.iceconnectionstate === "failed" ||
+      pc.iceconnectionstate === "disconnected" ||
+      pc.iceconnectionstate === "closed") {
+    // Broadcasting is stopped.
+    stopBroadcasting();
+};
+```
+
+- To stop broadcasting manually, Call API `DELETE /broadcasts/webrtc`.
+
+```
+function stopBroadcasting() {
+  let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
+  let headers = 'Content-Type: application/json';
+  let body = {
+    stream_key: <your stream key>,
+  };
+
+  // Replace your HTTP request function here
+  httpRequest('DELETE', path, headers, body);
+}
 ```
 
 ## APIs
