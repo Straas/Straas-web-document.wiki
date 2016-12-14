@@ -14,7 +14,7 @@ You need only a single API call to start broadcasting.
 
 ### Prerequisite
 
-- Acquire stream key of the live event, via StraaS CMS portal or Straas APIs.
+- Acquire stream key of the live event, via StraaS CMS portal or StraaS APIs.
 
 ### Getting Started
 
