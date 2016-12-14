@@ -37,7 +37,7 @@
     - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
 
 ## Broadcasting
-- WebRTC in Browser [WIP]
+* [WebRTC in Browser](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#webrtc-in-browser)
 
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
