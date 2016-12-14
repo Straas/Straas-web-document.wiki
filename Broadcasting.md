@@ -21,7 +21,7 @@ You need only a single API call to start broadcasting.
 - Prepare MediaStream using WebAPI `MediaDevices.getUserMedia()`.
  - **Note:** Now we only support stream of 720p video w/ audio.
 
-```
+```js
 let stream;
 
 navigator.mediaDevices.getUserMedia({
@@ -39,7 +39,7 @@ navigator.mediaDevices.getUserMedia({
 - Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
  - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
 
-```
+```js
 let peerConn = new RTCPeerConnection({
   iceServers: [{url: "stun:stun.l.google.com:19302"}]
 }, {
@@ -67,7 +67,7 @@ peerConn.createOffer()
 
 - Call API `POST /broadcasts/webrtc` when ICE gathering has finished, and set remote description from the API response.
 
-```
+```js
 function startBroadcasting() {
   let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
   let headers = 'Content-Type: application/json';
@@ -97,7 +97,7 @@ function startBroadcasting() {
 - Now all set! You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
  - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
 
-```
+```js
 peerConn.oniceconnectionstatechange = function(event) {
   if (pc.iceconnectionstate === "failed" ||
       pc.iceconnectionstate === "disconnected" ||
@@ -109,7 +109,7 @@ peerConn.oniceconnectionstatechange = function(event) {
 
 - To stop broadcasting manually, call API `DELETE /broadcasts/webrtc`.
 
-```
+```js
 function stopBroadcasting() {
   let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
   let headers = 'Content-Type: application/json';
