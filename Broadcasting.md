@@ -84,7 +84,7 @@ function startBroadcasting() {
     let remoteDesc = new RTCSessionDescription({type: 'answer', sdp: response.sdp});
 
     remoteCandidates = response.remoteCandidates;
-    return this.peerConn.setRemoteDescription(remoteDesc);
+    return peerConn.setRemoteDescription(remoteDesc);
   })
   .then(() => {
     for (let candidate of remoteCandidates) {
