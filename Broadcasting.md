@@ -117,7 +117,7 @@ function stopBroadcasting() {
 }
 ```
 
-## APIs
+## API Reference
 
 - API Host: `rtc-middleware-production.straas.io`
 
