@@ -1,15 +1,15 @@
-# WebRTC in Browser
+## WebRTC in Browser
 
-## Overview
+### Overview
 
 StraaS provides a set of APIs for browsers to broadcast, utilizing WebRTC WebAPIs.
 Typical WebRTC signalling is now a dedicated API call to start broadcasting.
 
-## Prerequisite
+### Prerequisite
 
 - Acquire stream key of the live event, via StraaS CMS portal or Straas APIs.
 
-## Getting Started
+### Getting Started
 
 - Prepare MediaStream using WebAPI `MediaDevices.getUserMedia()`.
  - **Note:** Now we only support stream of 720p video w/ audio.
@@ -117,11 +117,11 @@ function stopBroadcasting() {
 }
 ```
 
-## API Reference
+### API Reference
 
 - API Host: `rtc-middleware-production.straas.io`
 
-### Start Broadcasting
+#### Start Broadcasting
 
 - Path: `POST /broadcasts/webrtc`
 - Headers: `Content-Type: application/json`
@@ -140,7 +140,7 @@ function stopBroadcasting() {
   | sdp | Answer SDP. | string |
   | remoteCandidates | List of remote candidates strings. | list |
 
-### Stop Broadcasting
+#### Stop Broadcasting
 
 - Path: `DELETE /broadcasts/webrtc`
 - Headers: `Content-Type: application/json`
