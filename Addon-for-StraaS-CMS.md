@@ -18,7 +18,7 @@ To ensure your addon is embeddable within StraaS CMS. Your site must accept http
 
 #Addon setting
 
-After you specified the name, icon, sso_url, secret of your addon in our CMS. This addon entry will be displayed in CMS menu.
+After you specified the name, icon, sso_url, secret of your addon in our CMS (帳號管理 > 附加功能). This addon entry will be displayed in CMS menu.
 
 #Signing in the user on redirect
 
