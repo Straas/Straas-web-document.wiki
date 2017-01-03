@@ -60,7 +60,7 @@ peerConn.onicecandidate = function (event) {
 peerConn.addStream(stream);
 peerConn.createOffer()
 .then(offer => {
-  offerSDP = offer;
+  offerSDP = offer.sdp;
   return peerConn.setLocalDescription(offer);
 });
 ```
@@ -99,9 +99,8 @@ function startBroadcasting() {
 
 ```js
 peerConn.oniceconnectionstatechange = function(event) {
-  if (pc.iceconnectionstate === "failed" ||
-      pc.iceconnectionstate === "disconnected" ||
-      pc.iceconnectionstate === "closed") {
+  if (peerConn.iceconnectionstate === "failed" ||
+      peerConn.iceconnectionstate === "closed") {
     // peer connection encountered some errors.
     stopBroadcasting();
 };
