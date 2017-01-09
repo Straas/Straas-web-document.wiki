@@ -1,3 +1,18 @@
+<!-- TOC -->
+
+- [Getting Started](#getting-started)
+- [DEMO](#demo)
+- [HTML Sample](#html-sample)
+  - [Import StrasS SDK](#import-strass-sdk)
+  - [How to use StrasS SDK](#how-to-use-strass-sdk)
+  - [Initialize player](#initialize-player)
+  - [Player Events](#player-events)
+  - [Player Functions](#player-functions)
+  - [Get iframe from player](#get-iframe-from-player)
+  - [Sample Code (index.js)](#sample-code-indexjs)
+
+<!-- /TOC -->
+
 # Getting Started
 
 This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen.
@@ -6,7 +21,7 @@ This section introduces how to initialize a StraaS player by iframe SDK. StraaS 
 
 [https://straas.github.io/straas-sdk-example/](https://straas.github.io/straas-sdk-example/)
 
-# Html Sample
+# HTML Sample
 
 Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the example of using StraaS SDK.
 
@@ -22,36 +37,48 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 </html>
 ```
 
-## Import Strass SDK<a name="ImportStrassSDK"></a>
+## Import StrasS SDK
 
 ```js
-<script src="//app.straas.net/straas_sdk"></script>
+<script src="https://app.straas.net/straas_sdk"></script>
 ```
 
-## How to use Strass SDK<a name="HowTouseStrassSDK"></a>
+## How to use StrasS SDK
 
-In [index.js](https://straas.github.io/straas-sdk-example/basic/index.js), it writes code as below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to put all your code running inside `StraaSOnInit`.
+In [index.js](https://straas.github.io/StraaS-web-sdk-sample/basic/index.js), it writes code as
+below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to
+put all your code running inside `StraaSOnInit`.
+
+First, register a `StraaSOnInit` on the `window`:
 
 ```js
-// First, register a `StraaSOnInit` on the `window`
 var playerInstance
 window['StraaSOnInit'] = function() {}
+```
 
-// Next, get Straas instance using window.StraaS
+Next, get StraaS instance using window.StraaS:
+
+```js
 var playerInstance
 window['StraaSOnInit'] = function() {
   var StraaS = window.StraaS
 }
+```
 
-// Next, get player from StraaS.Player
+Next, get Player class from StraaS.Player:
+
+```js
 var playerInstance
 window['StraaSOnInit'] = function() {
   var StraaS = window.StraaS
 
   var Player = StraaS.Player
 }
+```
 
-// Last, initialize the player
+Finally, initialize the player with arguments:
+
+```js
 var playerInstance
 window['StraaSOnInit'] = function() {
   var StraaS = window.StraaS
@@ -64,7 +91,7 @@ window['StraaSOnInit'] = function() {
 
 see section [Initialize player](#initialize-player) for Argument1 and Argument2
 
-## Initialize player<a name="InitializePlayer"></a>
+## Initialize player
 
 After getting StraaS player instance, you need to initialize it.
 
@@ -92,6 +119,10 @@ player = new Player('#player', {
     loopPlay: Player.LoopPlay.YES,
     autoPlay: Player.AutoPlay.YES,
     playlistMenu: Player.PlaylistMenu.YES,
+    showViewsCount: true,
+  },
+  options: {
+    inactivityTimeout: 6000,
   },
   events: {...},
   deps: [...],
@@ -197,15 +228,36 @@ player = new Player('#player', {
   also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/straas-sdk-example/plugin-usage/)
 
 * **playerVars** (optional)：
-    - loopPlay
-        - Player.LoopPlay.YES
-        - Player.LoopPlay.NO (default)
-    - autoPlay
-        - Player.AutoPlay.YES
-        - Player.AutoPlay.NO (default)
-    - playlistMenu
-        - Player.PlaylistMenu.YES (default)
-        - Player.PlaylistMenu.NO
+  #### loopPlay
+
+    - `Player.LoopPlay.YES`
+
+    - `Player.LoopPlay.NO` (default)
+
+  #### autoPlay
+
+    - `Player.AutoPlay.YES`
+
+    - `Player.AutoPlay.NO` (default)
+
+  #### playlistMenu
+
+    - `Player.PlaylistMenu.YES` (default)
+
+    - `Player.PlaylistMenu.NO`
+
+  #### showViewsCount
+  > A threshold for views count of Video.
+
+    - `true` (default) - Always show Views Count
+
+    - `false` - Always hide Views Count
+
+    - `<X: number>` - Show Views Count if views >= X, the reverse is hide if views < X.
+
+      for instance:
+
+      `showViewsCount: 300` if views >= 300, show Views Count
 
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
@@ -334,7 +386,7 @@ player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
 
 
 
-## Get iframe from player<a name="GetIframeFromPlayer"></a>
+## Get iframe from player
 
 You can get iframe object from player API getIframe().
 
@@ -343,7 +395,7 @@ var iframe = player.getIframe()
 ```
 
 
-## Sample Code (index.js)<a name="SampleCode"></a>
+## Sample Code (index.js)
 
 ```js
 // index.js
