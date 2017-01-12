@@ -347,10 +347,20 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
         })
 
-        // 4. Please use <init> function to initiative MessageManager SDK. After this, you can start use APIs
+        // 4. Please use <init> function to initiative MessageManager SDK.
         messageManager.init()
-      }
-
+          .then(function() {
+            // 5. Connect to your chat room, after connected, you can enjoy APIs.
+            messageManager.connect(<chatroomName provided by StraaS>, {
+              events: {
+                aggregated_data_add: (msg) => {},
+                raw_data_add: (msg) => {},
+                ...
+              },
+              isPersonalChat: <true or false>,
+              withDataChannel: <true or false>,
+          })
+        }
     </script>
   </body>
 </html>
