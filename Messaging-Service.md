@@ -333,15 +333,21 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
       tag.src = "https://mgk.straas.net/sdk/1.0/message-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
-
-      // 2. This function creates an <MessageManager>
-      //    after the API code downloads.
+      
       var messageManager;
+
+      // 2. This function triggers after message-sdk.js is downloaded.
+      // It provides <createMessageManager> to help you get MessageManager SDK instance
       function onStraaSMessageManagerSdkReady(createMessageManager) {
+        
+        // 3. Please use <createMessageManager> to create MessageManager SDK instance
+        // <createMessageManager> is also a exported function
         messageManager = createMessageManager({
-          accountId: inputAccountId.val(),
-          memberToken: memberToken,
+          accountId: <account_id provided from StraaS>,
+          memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
         })
+
+        // 4. Please use <init> function to initiative MessageManager SDK. After this, you can start use APIs
         messageManager.init()
       }
 
