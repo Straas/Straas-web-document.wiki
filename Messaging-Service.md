@@ -380,6 +380,7 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
 There are two flags about connection.
 
 `isPersonalChat`: Whether the target chatroom is a personal chatroom.
+
 `withDataChannel`: Whether you want to enable the data channel feature or not.
 
 #### MessageManager SDK APIs
