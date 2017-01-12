@@ -36,6 +36,8 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           showOnlineUserThreshold: <threshold to determine if show online user number>,
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
+          isPersonalChat: <true or false>,
+          withDataChannel: <true or false>,
           height: '390',
           width: '640',
           events: {
