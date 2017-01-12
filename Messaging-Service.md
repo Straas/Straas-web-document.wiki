@@ -365,3 +365,7 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
   </body>
 </html>
 ```
+
+#### MessageManager SDK APIs
+More details, please refer branch [gh-pages](https://github.com/StraaS/StraaS-web-document/tree/gh-pages).
+Download the branch, open `/messaging/index.html` which a JSDoc html to introduce how to use APIs
