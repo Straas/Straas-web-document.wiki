@@ -318,3 +318,34 @@ Following tables provide an overview of the `role-privilege` mappings.
 
 
 ### MessageManager SDK
+StraaS MessageManager sdk provides an non-UI sdk to help you get chat room information.
+
+#### MessageManager SDK Getting Started
+The sample HTML page below creates an MessageManager SDK into your webpage.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <script>
+      // 1. This code loads the MessageManager SDK code asynchronously.
+      var tag = document.createElement('script');
+
+      tag.src = "https://mgk.straas.net/sdk/1.0/message-sdk.js";
+      var firstScriptTag = document.getElementsByTagName('script')[0];
+      firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+      // 2. This function creates an <MessageManager>
+      //    after the API code downloads.
+      var messageManager;
+      function onStraaSMessageManagerSdkReady(createMessageManager) {
+        messageManager = createMessageManager({
+          accountId: inputAccountId.val(),
+          memberToken: memberToken,
+        })
+        messageManager.init()
+      }
+
+    </script>
+  </body>
+</html>
+```
