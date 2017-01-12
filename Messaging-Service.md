@@ -315,3 +315,6 @@ Following tables provide an overview of the `role-privilege` mappings.
 |NORMAL(member)|X|
 |NORMAL(guest)|X|
 |BLOCKED|X|
+
+
+### MessageManager SDK
