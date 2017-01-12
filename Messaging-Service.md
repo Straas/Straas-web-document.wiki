@@ -61,8 +61,8 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
 #### Connection flag
 There are two flags about connection.
 
-IS_PERSONAL_CHAT: Whether the target chatroom is a personal chatroom.
-WITH_DATA_CHANNEL: Whether you want to enable the data channel feature or not.
+isPersonalChat: Whether the target chatroom is a personal chatroom.
+withDataChannel: Whether you want to enable the data channel feature or not.
 
 #### Events
 The API fires events to notify your application of changes to the chatroom. As noted in the previous section, you can subscribe to specific event when you creating the iframe sdk.
