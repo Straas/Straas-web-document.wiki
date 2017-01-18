@@ -384,4 +384,4 @@ There are two flags about connection.
 `withDataChannel`: Whether you want to enable the data channel feature or not.
 
 #### MessageManager SDK APIs
-More details, please download branch [gh-pages](https://github.com/StraaS/StraaS-web-document/tree/gh-pages), open `/messaging/index.html` which a JSDoc html to introduce how to use APIs
+For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
