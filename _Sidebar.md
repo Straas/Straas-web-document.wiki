@@ -59,4 +59,5 @@
       - [Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
 
 ## API Document
-* [API Document](https://straas.github.io/StraaS-web-document/)
+* [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
+* [StraaS MessageManager API Document](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
