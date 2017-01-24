@@ -32,4 +32,4 @@ As shown, the data is form-encoded in the POST body. The payload within jwt cont
 
 If the jwt you get is valid and within expiration time, you should create a user session through whatever method you normally use, most likely setting a cookie. And you might make it expires at the same time with the jwt for better security.
 
-Otherwise if the jwt is invalid or expired, the user should be shown a page with an HTTP status code of 403. Along with notice messages: "Your access is expired, please reload your CMS to re-authorize."
+Otherwise if the jwt is invalid or expired, the user should be shown a page with an HTTP status code of 403. Along with notice messages: "Your access is expired, please reload StraaS CMS to re-authorize."
