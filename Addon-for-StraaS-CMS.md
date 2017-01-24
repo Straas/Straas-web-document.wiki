@@ -28,7 +28,7 @@ Requests will look like:
 POST #{sso_url}
 jwt=#{jwt}
 
-As shown, the data is form-encoded in the POST body. The payload within jwt contains your CMS account_id & the user's email. Jwt is computed with JWT standard which expires in 30 minutes, using the secret from your addon setting. You could verify the jwt since you have secret in your hand.
+As shown, the data is form-encoded in the POST body. Jwt is computed with JWT standard which expires in 30 minutes, using the secret from your addon setting. The payload within jwt contains your CMS account_id & the user's email. You could verify the jwt since you have secret in your hand.
 
 If the jwt you get is valid and within expiration time, you should create a user session through whatever method you normally use, most likely setting a cookie. And you might make it expires at just the jwt's expiration time for better security.
 
