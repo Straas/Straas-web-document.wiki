@@ -37,7 +37,6 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
           isPersonalChat: <true or false>,
-          withDataChannel: <true or false>,
           height: '390',
           width: '640',
           events: {
@@ -62,8 +61,6 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
 There are two flags about connection.
 
 `isPersonalChat`: Whether the target chatroom is a personal chatroom.
-
-`withDataChannel`: Whether you want to enable the data channel feature or not.
 
 #### Events
 The API fires events to notify your application of changes to the chatroom. As noted in the previous section, you can subscribe to specific event when you creating the iframe sdk.
@@ -368,7 +365,6 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
                 ...
               },
               isPersonalChat: <true or false>,
-              withDataChannel: <true or false>,
           })
         }
     </script>
@@ -380,8 +376,6 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
 There are two flags about connection.
 
 `isPersonalChat`: Whether the target chatroom is a personal chatroom.
-
-`withDataChannel`: Whether you want to enable the data channel feature or not.
 
 #### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
