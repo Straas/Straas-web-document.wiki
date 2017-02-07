@@ -120,6 +120,7 @@ player = new Player('#player', {
     autoPlay: Player.AutoPlay.YES,
     playlistMenu: Player.PlaylistMenu.YES,
     showViewsCount: true,
+    ...
   },
   options: {
     inactivityTimeout: 6000,
@@ -258,6 +259,15 @@ player = new Player('#player', {
       for instance:
 
       `showViewsCount: 300` if views >= 300, show Views Count
+
+  #### hidePaymentUI
+  > Specify the built-in payment UI will be shown or hidden.
+
+  > Useful if you are prefer to implement your own payment UI/UX.
+
+    - `true` - Always hidden built-in payment UI
+
+    - `false` (default) - Show built-in payment UI if payment rules exists
 
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
