@@ -407,64 +407,6 @@ var iframe = player.getIframe()
 
 ## Sample Code (index.js)
 
-```js
-// index.js
-var player
+Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-web-sdk-sample/tree/gh-pages/basic)
 
-window.StraaSOnInit = function StraaSOnInit() {
-  console.log('onInit called')
-
-  // Get straas player
-  var StraaS = window.StraaS
-  var Player = StraaS.Player
-
-  player = new Player('#player', {
-    type: Player.Type.PLAYLIST,
-    id: '84HhWLCK',
-    accountId: 'straas.io'
-    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.TJVA95OrM7E2cBab30RMHrHDcEfxjoYZgeFONFh7HgQ',
-    playerVars: {
-      loopPlay: Player.LoopPlay.YES,
-      autoPlay: Player.AutoPlay.YES,
-      playlistMenu: Player.PlaylistMenu.YES
-    },
-    events: {
-      onVideoChange: function onVideoChange(event) {
-        console.log(event)
-        /*
-          {
-            target: player
-            body: {
-              video: {
-                id: '84HhWLCK'
-              }
-            }
-          }
-        */
-      },
-      onError: function onError(event) {
-        console.log(event)
-        /*
-          {
-            target: player
-            body: {
-              code: Player.ErrorReason.NOT_FOUND
-              reason: 'Video 84HhWLCK not found'
-            }
-          }
-        */
-
-        // ok, now you can do something like this:
-        if (Player.ErrorReason.UNAUTHORIZED === event.body.code) {
-          alert(event.body.reason)
-        }
-
-        // You can get DOM of iframe through player.getIframe()
-        player.getIframe().style.border = '3px solid red'
-        // pause the video streaming
-        player.pause()
-      },
-    },
-  })
-}
-```
+for more, please see [online demo](https://straas.github.io/StraaS-web-sdk-sample/), also see [online demo source code](https://github.com/StraaS/StraaS-web-sdk-sample)
