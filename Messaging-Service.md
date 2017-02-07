@@ -389,7 +389,15 @@ StraaS MessageManager sdk provides node.js server side npm lib.
 npm install straas-message-sdk
 ```
 
-##### ES6
+##### import lib by ES6
 ```
 import createMessageManager from 'straas-message-sdk' 
 ```
+
+##### import lib by ES5
+```
+var createMessageManager = require('straas-message-sdk').default
+```
+
+#### MessageManager SDK APIs
+For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
