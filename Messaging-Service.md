@@ -324,7 +324,7 @@ Following tables provide an overview of the `role-privilege` mappings.
 |BLOCKED|X|
 
 
-### MessageManager SDK <Browser client side>
+### MessageManager SDK (Browser client side)
 StraaS MessageManager sdk provides an non-UI sdk to help you get chat room information.
 
 #### MessageManager SDK Getting Started
@@ -380,11 +380,16 @@ There are two flags about connection.
 #### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
 
-### MessageManager SDK <Node.js server side>
+### MessageManager SDK (Node.js server side)
 StraaS MessageManager sdk provides node.js server side npm lib.
 
 #### MessageManager SDK Getting Started
 
 ```
 npm install straas-message-sdk
+```
+
+##### ES6
+```
+import createMessageManager from 'straas-message-sdk' 
 ```
