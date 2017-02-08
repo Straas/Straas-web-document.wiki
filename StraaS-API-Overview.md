@@ -17,7 +17,7 @@ For example, you can access a video list with the following app API.
 ```
 curl -X GET --header 'Accept: application/json' \
 --header 'Authorization: Bearer <APP_TOKEN>' \
-'https://cms.straas.io/api/v1/app/videos?page=1'
+'https://app.straas.net/api/v1/app/videos?page=1'
 ```
 
 For the client side, you can integrate with the SDK instead of the member APIs. Please refer to the documents of [Web SDK](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player), [Android SDK](https://github.com/StraaS/StraaS-android-sdk-sample) and [iOS SDK](https://github.com/StraaS/StraaS-iOS-sdk).
