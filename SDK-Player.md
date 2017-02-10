@@ -3,8 +3,8 @@
 - [Getting Started](#getting-started)
 - [DEMO](#demo)
 - [HTML Sample](#html-sample)
-  - [Import StrasS SDK](#import-strass-sdk)
-  - [How to use StrasS SDK](#how-to-use-strass-sdk)
+  - [Import StraaS SDK](#import-straaS-sdk)
+  - [How to use StraaS SDK](#how-to-use-straaS-sdk)
   - [Initialize player](#initialize-player)
   - [Player Events](#player-events)
   - [Player Functions](#player-functions)
@@ -37,13 +37,13 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 </html>
 ```
 
-## Import StrasS SDK
+## Import StraaS SDK
 
 ```js
 <script src="https://app.straas.net/straas_sdk"></script>
 ```
 
-## How to use StrasS SDK
+## How to use StraaS SDK
 
 In [index.js](https://straas.github.io/StraaS-web-sdk-sample/basic/index.js), it writes code as
 below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to
