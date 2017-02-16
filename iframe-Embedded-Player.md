@@ -46,6 +46,20 @@ Attribute src includes two query parameters：`autoplay` and `loop`. `autoplay` 
 <td>no</td>
 <td>default 0 (false)</td>
 </tr>
+<tr>
+<td>views_count</td>
+<td>[1, 0]</td>
+<td>If set to 1, player will show views count</td>
+<td>no</td>
+<td>default 1 (true)</td>
+</tr>
+<tr>
+<td>object_fit</td>
+<td>[contain, cover]</td>
+<td>Set object fit mode for video and poster</td>
+<td>no</td>
+<td>default contain</td>
+</tr>
 </tbody>
 </table>
 
@@ -98,6 +112,13 @@ In this example, attribute src has a new parameter in query: `menu`, which means
 <td>no</td>
 <td>default 1 (true)</td>
 </tr>
+<tr>
+<td>object_fit</td>
+<td>[contain, cover]</td>
+<td>Set object fit mode for video and poster</td>
+<td>no</td>
+<td>default contain</td>
+</tr>
 </tbody>
 </table>
 
@@ -133,6 +154,26 @@ In this example, attribute src has a new parameter in query: `menu`, which means
 <td>If set to 1, live will autoplay</td>
 <td>no</td>
 <td>default 0 (false)</td>
+</tr>
+<tr>
+<td>views_count</td>
+<td>[1, 0]</td>
+<td>If set to 1, player will show content views count</td>
+<td>no</td>
+<td>default 1 (true)</td>
+</tr>
+<td>users_count</td>
+<td>[1, 0]</td>
+<td>If set to 1, player will show current online users count</td>
+<td>no</td>
+<td>default 1 (true)</td>
+</tr>
+<tr>
+<td>object_fit</td>
+<td>[contain, cover]</td>
+<td>Set object fit mode for video and poster</td>
+<td>no</td>
+<td>default contain</td>
 </tr>
 </tbody>
 </table>
