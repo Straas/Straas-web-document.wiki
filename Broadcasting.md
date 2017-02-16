@@ -69,7 +69,7 @@ peerConn.createOffer()
 
 ```js
 function startBroadcasting() {
-  let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
+  let path = 'https://rtc-middleware.straas.io/broadcasts/webrtc';
   let headers = 'Content-Type: application/json';
   let body = {
     stream_key: <your stream key>,
@@ -110,7 +110,7 @@ peerConn.oniceconnectionstatechange = function(event) {
 
 ```js
 function stopBroadcasting() {
-  let path = 'https://rtc-middleware-production.straas.io/broadcasts/webrtc';
+  let path = 'https://rtc-middleware.straas.io/broadcasts/webrtc';
   let headers = 'Content-Type: application/json';
   let body = {
     stream_key: <your stream key>,
@@ -123,7 +123,7 @@ function stopBroadcasting() {
 
 ### API Reference
 
-- API Host: `rtc-middleware-production.straas.io`
+- API Host: `rtc-middleware.straas.io`
 
 #### Start Broadcasting
 
