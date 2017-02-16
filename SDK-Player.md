@@ -6,6 +6,7 @@
   - [Import StraaS SDK](#import-straas-sdk)
   - [How to use StraaS SDK](#how-to-use-straas-sdk)
   - [Initialize player](#initialize-player)
+  - [Player APIs](#player-apis)
   - [Player Events](#player-events)
   - [Player Functions](#player-functions)
   - [Get iframe from player](#get-iframe-from-player)
