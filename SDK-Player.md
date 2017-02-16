@@ -273,8 +273,88 @@ player = new Player('#player', {
   #### objectFit
   > Set object fit mode of player's video and poster.
 
-    - `contain` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
-    - `cover` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
+    - `Player.ObjectFit.CONTAIN` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
+    - `Player.ObjectFit.COVER` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
+
+## Player APIs
+> Getters and setters of SDK player.
+
+```js
+...
+var width = player.videoWidth // get player video source width
+var height = player.videoHeight // get player video source height
+...
+
+player.volume = 0.5 // set player volume to 0.5
+...
+```
+
+* **controls**
+
+  Get or set whether or not the controls are showing.
+
+* **currentTime**
+
+  Get or set the current time (in seconds)
+
+* **duration**
+
+  Get the length in time of the video in seconds.
+
+* **ended**
+
+  Get whether or not the player is in the "ended" state.
+
+* **muted**
+
+  Get the current muted state, or turn mute on or off.
+
+* **networkState**
+
+  Get the current state of network activity for the element, from the codes in the list below.
+
+    - NETWORK_EMPTY (numeric value 0) The element has not yet been initialised. All attributes are in their initial states.
+    - NETWORK_IDLE (numeric value 1) The element's resource selection algorithm is active and has selected a resource, but it is not actually using the network at this time.
+    - NETWORK_LOADING (numeric value 2) The user agent is actively trying to download data.
+    - NETWORK_NO_SOURCE (numeric value 3) The element's resource selection algorithm is active, but it has not yet found a resource to use.
+
+* **paused**
+
+  Get if the player is paused.
+
+* **playbackRate**
+
+  Get or set the current playback rate. A playback rate of 1.0 represents normal speed and 0.5 would indicate half-speed playback, for instance.
+
+* **readyState**
+
+  Get a value that expresses the current state of the element with respect to rendering the current playback position, from the codes in the list below.
+
+  - HAVE_NOTHING (numeric value 0) No information regarding the media resource is available.
+  - HAVE_METADATA (numeric value 1) Enough of the resource has been obtained that the duration of the resource is available.
+  - HAVE_CURRENT_DATA (numeric value 2) Data for the immediate current playback position is available.
+  - HAVE_FUTURE_DATA (numeric value 3) Data for the immediate current playback position is available, as well as enough data for the user agent to advance the current playback position in the direction of playback.
+  - HAVE_ENOUGH_DATA (numeric value 4) The user agent estimates that enough data is available for playback to proceed uninterrupted.
+
+* **seeking**
+
+  Get whether or not the player is in the "seeking" state.
+
+* **src**
+
+  Get the video source.
+
+* **videoHeight**
+
+  Get video height.
+
+* **videoWidth**
+
+  Get video Width.
+
+* **volume**
+
+  Get or set the current volume of the media.
 
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
