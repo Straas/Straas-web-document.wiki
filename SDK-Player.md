@@ -120,6 +120,7 @@ player = new Player('#player', {
     autoPlay: Player.AutoPlay.YES,
     playlistMenu: Player.PlaylistMenu.YES,
     showViewsCount: true,
+    objectFit: Player.ObjectFit.COVER,
     ...
   },
   options: {
@@ -268,6 +269,12 @@ player = new Player('#player', {
     - `true` - Always hidden built-in payment UI
 
     - `false` (default) - Show built-in payment UI if payment rules exists
+
+  #### objectFit
+  > Set object fit mode of player's video and poster.
+
+    - `contain` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
+    - `cover` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
 
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
