@@ -1,17 +1,16 @@
 
 
-The Statistics Sync REST APIs provide data synchronization of media statistics
-(including views, unique views, view time, page views and CCU) from Straas to your site.
+The Statistics Sync REST APIs provide data synchronization of media statistics from Straas to your site.
 
 ## Definitions
 
 | Term | Description |
 | --- | --- |
-| PV (page views) | Total number of pages where the media (Live of VOD) embedded loaded |
-| view count | Total number of the media (Live of VOD) played |
-| UU(unique users) | Total number of the media (Live of VOD) played by individual users |
-| view time | Total media view time of all users |
-| CCU(concurrent user) | The number of users connected at the same time |
+| pageview_count | Number of times the media (Live of VOD) embedded page loaded  |
+| pageview_uu | Number of times the media (Live of VOD) embedded page loaded by distinct users |
+| play_count | Number of times the media (Live of VOD) played |
+| play_uu | Number of times the media (Live of VOD) played by distinct users |
+| play_time | Total play time of the media in seconds |
 
 ## Concept
 
@@ -32,8 +31,7 @@ Note that returned index are in ascending order but **NOT** continuous number.
 
 ## Sync Live/VOD view count, view time and unique users
 
-This API provide data synchronization of daily views, unique user views and total view time of
-both Live and VOD.
+This API provides data synchronization of **daily** statistics of both Live and VOD.
 
 ### Endpoint
 
@@ -65,9 +63,11 @@ GET <FILL_BY_FE>
 | [data.account] | string | user account |
 | [data.media] | string | live ID or VOD ID |
 | [data.mode] | string | media mode, "vod" or "live" |
-| [data.view_count] | integer | number of views |
-| [data.unique_view_count] | integer | number of unique-user views |
-| [data.view_time] | integer | total view time in seconds |
+| [data.pageview_count] | integer | Number of times the media (Live of VOD) embedded page loaded  |
+| [data.pageview_uu] | integer | Number of times the media (Live of VOD) embedded page loaded by distinct users |
+| [data.play_count] | integer | Number of times the media (Live of VOD) played |
+| [data.play_uu] | integer | Number of times the media (Live of VOD) played by distinct users |
+| [data.play_time] | integer | Total play time of the media in seconds |
 
 ### Status
 
@@ -112,7 +112,8 @@ Response:
 
 ## Sync Live/VOD page view
 
-This API provide data synchronization page views of Live and VOD.
+This API provides data synchronization pageview of Live and VOD.
+Please note that pageview is cumulated data, **NOT** daily statistics.
 
 ### Endpoint
 
@@ -182,7 +183,7 @@ Response:
 
 ## Sync Live concurrent users
 
-This API provide data synchronization concurrent users of Live.
+This API provides data synchronization concurrent users of Live.
 
 ### Endpoint
 
