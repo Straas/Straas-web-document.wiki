@@ -8,6 +8,7 @@ And currently have following functions:
 
 1. [`POST` `https://mgp.straas.net/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
 2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
+3. [`GET` `https://mgp.straas.net/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 
 
 ### [POST] Create chatroom
@@ -127,3 +128,65 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 401 | Unauthorized | wrong /expired token |
     | 404 | Not Found | chat/member not found |
     | 500 | Internal Server Error | | 
+
+### [GET] Sync Aggregated Data
+Get recently changed aggregated data of some chats that belong to some account
+
+- **Method**: GET `/sync-aggregated-data`
+- **Example**: 
+
+    ```sh
+      curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" \
+      <host>/sync-aggregated-data?index=1487060435000&page_size=100
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `index` | v | use unix time in millisecond as index | couldn't sync data **two months ago**|
+    | `page_size` |  | number of results to return | range (1 ~ 1000), default 100 |
+
+- **Request Body**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `next_index` | index for next sync | it would return the same value as input, if there doesn't have any updated aggregated data |
+    | `data[]` | array contains aggregated data of chat |  |
+
+    ```json
+    {
+      "next_index": "1487080435000",
+      "data":
+      [{
+        "chat_id": "58104d56b1e769eb00e266fe",
+        "chatroom_name": "chat1",
+        "aggregated": [{ "key": "key1", "n": 11 }, { "key": "key2", "n": 22 }]
+      }, {
+        "chat_id": "58104d56b1e769eb00e777fe",
+        "chatroom_name": "chat2",
+        "aggregated": [{ "key": "key3", "n": 33 }]
+      }]
+    }
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 500 | Internal Server Error | |
