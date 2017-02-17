@@ -114,7 +114,7 @@ Response:
 }
 ```
 
-## Sync Live/VOD page view
+## Sync Live/VOD Hit Count
 
 This API provides data synchronization pageview of Live and VOD.
 Please note that pageview is cumulated data, **NOT** daily statistics.
