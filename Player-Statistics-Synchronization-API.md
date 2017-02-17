@@ -6,8 +6,8 @@ The Statistics Sync REST APIs provide data synchronization of media statistics f
 
 | Term | Description |
 | --- | --- |
-| hit_count | Number of times the media (Live or VOD) embedded page loaded  |
-| hit_uu | Number of distinct users who ever loaded the media (Live or VOD) embedded page |
+| hit_count | Number of times the media (Live or VOD) hit |
+| hit_uu | Number of distinct users who ever loaded the media (Live or VOD) hit |
 | play_count | Number of times the media (Live or VOD) played |
 | play_uu | Number of distinct users who ever played the media (Live or VOD) |
 | play_duration | Total play time of the media (Live or VOD) in seconds |
