@@ -92,9 +92,11 @@ Response:
       "account" "myaccount",
       "media": "dfojiDkfjlasdf9",
       "mode": "live",
-      "view_count": 100,
-      "unique_view_count": "60",
-      "view_time": 560000
+      "hit_count": 210,
+      "hit_uu": 110,
+      "play_count": 130,
+      "play_uu": 100,
+      "play_duration": 560000
     },
     {
       "index": "4100",
@@ -102,9 +104,11 @@ Response:
       "account" "myaccount",
       "media": "88iikkksdlfwD",
       "mode": "vod",
-      "view_count": 200,
-      "unique_view_count": "120",
-      "view_time": 330000
+      "hit_count": 200,
+      "hit_uu": 100,
+      "play_count": "120",
+      "play_uu": 90,
+      "play_duration": 330000
     },
   ]
 }
@@ -144,7 +148,7 @@ GET <FILL_BY_FE>
 | [data.account] | string | user account |
 | [data.media] | string | live ID or VOD ID |
 | [data.mode] | string | media mode, "vod" or "live" |
-| [data.view_count] | integer | number of page views |
+| [data.value] | integer | number of page views |
 
 ### Status
 
@@ -168,14 +172,14 @@ Response:
       "account" "myaccount",
       "media": "dfojiDkfjlasdf9",
       "mode": "live",
-      "view_count": 100,
+      "value": 100,
     },
     {
       "index": "4100",
       "account" "myaccount",
       "media": "88iikkksdlfwD",
       "mode": "vod",
-      "view_count": 200,
+      "value": 200,
     },
   ]
 }
