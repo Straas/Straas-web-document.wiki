@@ -7,10 +7,10 @@ The Statistics Sync REST APIs provide data synchronization of media statistics f
 | Term | Description |
 | --- | --- |
 | pageview_count | Number of times the media (Live or VOD) embedded page loaded  |
-| pageview_uu | Number of times the media (Live or VOD) embedded page loaded by distinct users |
+| pageview_uu | Number of distinct users who ever loaded the media (Live or VOD) embedded page |
 | play_count | Number of times the media (Live or VOD) played |
-| play_uu | Number of times the media (Live or VOD) played by distinct users |
-| play_time | Total play time of the media (Live or VOD) in seconds |
+| play_uu | Number of distinct users who ever played the media (Live or VOD) |
+| total_play_time | Total play time of the media (Live or VOD) in seconds |
 
 ## Concept
 
@@ -64,10 +64,10 @@ GET <FILL_BY_FE>
 | [data.media] | string | live ID or VOD ID |
 | [data.mode] | string | media mode, "vod" or "live" |
 | [data.pageview_count] | integer | Number of times the media (Live or VOD) embedded page loaded  |
-| [data.pageview_uu] | integer | Number of times the media (Live or VOD) embedded page loaded by distinct users |
+| [data.pageview_uu] | integer | Number of distinct users who ever loaded the media (Live or VOD) embedded page |
 | [data.play_count] | integer | Number of times the media (Live or VOD) played |
-| [data.play_uu] | integer | Number of times the media (Live or VOD) played by distinct users |
-| [data.play_time] | integer | Total play time of the media (LIve or VOD) in seconds |
+| [data.play_uu] | integer | Number of distinct users who ever played the media (Live or VOD) |
+| [data.total_play_time] | integer | Total play time of the media (LIve or VOD) in seconds |
 
 ### Status
 
