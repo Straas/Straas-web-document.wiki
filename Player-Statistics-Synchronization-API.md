@@ -10,7 +10,7 @@ The Statistics Sync REST APIs provide data synchronization of media statistics f
 | pageview_uu | Number of distinct users who ever loaded the media (Live or VOD) embedded page |
 | play_count | Number of times the media (Live or VOD) played |
 | play_uu | Number of distinct users who ever played the media (Live or VOD) |
-| total_play_time | Total play time of the media (Live or VOD) in seconds |
+| play_time | Total play time of the media (Live or VOD) in seconds |
 
 ## Concept
 
@@ -67,7 +67,7 @@ GET <FILL_BY_FE>
 | [data.pageview_uu] | integer | Number of distinct users who ever loaded the media (Live or VOD) embedded page |
 | [data.play_count] | integer | Number of times the media (Live or VOD) played |
 | [data.play_uu] | integer | Number of distinct users who ever played the media (Live or VOD) |
-| [data.total_play_time] | integer | Total play time of the media (LIve or VOD) in seconds |
+| [data.play_time] | integer | Total play time of the media (LIve or VOD) in seconds |
 
 ### Status
 
