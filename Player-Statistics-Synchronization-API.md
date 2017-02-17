@@ -6,11 +6,11 @@ The Statistics Sync REST APIs provide data synchronization of media statistics f
 
 | Term | Description |
 | --- | --- |
-| pageview_count | Number of times the media (Live of VOD) embedded page loaded  |
-| pageview_uu | Number of times the media (Live of VOD) embedded page loaded by distinct users |
-| play_count | Number of times the media (Live of VOD) played |
-| play_uu | Number of times the media (Live of VOD) played by distinct users |
-| play_time | Total play time of the media in seconds |
+| pageview_count | Number of times the media (Live or VOD) embedded page loaded  |
+| pageview_uu | Number of times the media (Live or VOD) embedded page loaded by distinct users |
+| play_count | Number of times the media (Live or VOD) played |
+| play_uu | Number of times the media (Live or VOD) played by distinct users |
+| play_time | Total play time of the media (Live or VOD) in seconds |
 
 ## Concept
 
@@ -63,11 +63,11 @@ GET <FILL_BY_FE>
 | [data.account] | string | user account |
 | [data.media] | string | live ID or VOD ID |
 | [data.mode] | string | media mode, "vod" or "live" |
-| [data.pageview_count] | integer | Number of times the media (Live of VOD) embedded page loaded  |
-| [data.pageview_uu] | integer | Number of times the media (Live of VOD) embedded page loaded by distinct users |
-| [data.play_count] | integer | Number of times the media (Live of VOD) played |
-| [data.play_uu] | integer | Number of times the media (Live of VOD) played by distinct users |
-| [data.play_time] | integer | Total play time of the media in seconds |
+| [data.pageview_count] | integer | Number of times the media (Live or VOD) embedded page loaded  |
+| [data.pageview_uu] | integer | Number of times the media (Live or VOD) embedded page loaded by distinct users |
+| [data.play_count] | integer | Number of times the media (Live or VOD) played |
+| [data.play_uu] | integer | Number of times the media (Live or VOD) played by distinct users |
+| [data.play_time] | integer | Total play time of the media (LIve or VOD) in seconds |
 
 ### Status
 
