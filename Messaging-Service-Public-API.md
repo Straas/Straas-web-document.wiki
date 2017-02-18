@@ -130,7 +130,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 500 | Internal Server Error | | 
 
 ### [GET] Sync Aggregated Data
-Get recently changed aggregated data of some chats that belong to some account
+Get recently(**within two months**) changed aggregated data of some chats that belong to some account
 
 - **Method**: GET `/sync-aggregated-data`
 - **Example**: 
