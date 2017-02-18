@@ -137,7 +137,7 @@ Get recently(**within two months**) changed aggregated data of some chats that b
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" \
-      <host>/sync-aggregated-data?index=1487060435000&page_size=100
+      <host>/sync-aggregated-data?index=0&page_size=100
     ```
 
 - **Headers**:
@@ -150,8 +150,8 @@ Get recently(**within two months**) changed aggregated data of some chats that b
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `index` | v | use unix time in millisecond as index | couldn't sync data **two months ago**|
-    | `page_size` |  | number of results to return | range (1 ~ 1000), default 100 |
+    | `index` | v | index for syncing |  |
+    | `page_size` |  | Number of results to return (1 ~ 1000), default is 100 |  |
 
 - **Request Body**:
 
@@ -165,8 +165,8 @@ Get recently(**within two months**) changed aggregated data of some chats that b
 
     | Name | Meaning | Note |
     |---|---|---|
-    | `next_index` | index for next sync | it would return the same value as input, if there doesn't have any updated aggregated data |
-    | `data[]` | array contains aggregated data of chat |  |
+    | `next_index` | index for next sync | get same value as input, means there doesn't have any new data |
+    | `data[]` | array contains aggregated data of chat | empty if there doesn't have any new data |
 
     ```json
     {
