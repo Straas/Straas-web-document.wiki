@@ -298,11 +298,11 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get or set the current time (in seconds)
 
-* **duration**
+* **duration** `readonly`
 
   Get the length in time of the video in seconds.
 
-* **ended**
+* **ended** `readonly`
 
   Get whether or not the player is in the "ended" state.
 
@@ -310,7 +310,7 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get the current muted state, or turn mute on or off.
 
-* **networkState**
+* **networkState** `readonly`
 
   Get the current state of network activity for the element, from the codes in the list below.
 
@@ -319,7 +319,7 @@ player.volume = 0.5 // set player volume to 0.5
     - NETWORK_LOADING (numeric value 2) The user agent is actively trying to download data.
     - NETWORK_NO_SOURCE (numeric value 3) The element's resource selection algorithm is active, but it has not yet found a resource to use.
 
-* **paused**
+* **paused** `readonly`
 
   Get if the player is paused.
 
@@ -337,19 +337,19 @@ player.volume = 0.5 // set player volume to 0.5
   - HAVE_FUTURE_DATA (numeric value 3) Data for the immediate current playback position is available, as well as enough data for the user agent to advance the current playback position in the direction of playback.
   - HAVE_ENOUGH_DATA (numeric value 4) The user agent estimates that enough data is available for playback to proceed uninterrupted.
 
-* **seeking**
+* **seeking** `readonly`
 
   Get whether or not the player is in the "seeking" state.
 
-* **src**
+* **src** `readonly`
 
   Get the video source.
 
-* **videoHeight**
+* **videoHeight** `readonly`
 
   Get video height.
 
-* **videoWidth**
+* **videoWidth** `readonly`
 
   Get video Width.
 
@@ -357,10 +357,12 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get or set the current volume of the media.
 
-* **viewsCount**
+* **viewsCount** `readonly`
+
   Get player views count.
 
-* **usersCount**
+* **usersCount** `readonly`
+
   Get player concurrent users count.
 
 ## Player Events
