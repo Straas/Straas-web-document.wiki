@@ -1,3 +1,5 @@
+The Statistics Sync REST APIs provide data synchronization of media statistics from StraaS to your site.
+
 <!-- TOC -->
 
 - [Definitions](#definitions)
@@ -26,8 +28,6 @@
   - [Example](#example-2)
 
 <!-- /TOC -->
-
-The Statistics Sync REST APIs provide data synchronization of media statistics from StraaS to your site.
 
 ## Definitions
 
