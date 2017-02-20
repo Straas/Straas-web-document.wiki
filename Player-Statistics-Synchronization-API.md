@@ -67,7 +67,7 @@ This API provides data synchronization of **daily** statistics of both Live and 
 ### Endpoint
 
 ```
-GET /api/v1/app/sync/statistic
+GET https://app.straas.net/api/v1/app/sync/statistic
 ```
 
 ### Request Headers
@@ -153,7 +153,7 @@ Please note that hit count is accumulated data, **NOT** daily statistics.
 ### Endpoint
 
 ```
-GET /api/v1/app/sync/statistic
+GET https://app.straas.net/api/v1/app/sync/statistic
 ```
 
 ### Request Headers
@@ -223,7 +223,7 @@ This API provides data synchronization concurrent users of Live.
 ### Endpoint
 
 ```
-GET /api/v1/app/sync/statistic
+GET https://app.straas.net/api/v1/app/sync/statistic
 ```
 
 ### Request Headers
