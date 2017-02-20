@@ -357,6 +357,12 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get or set the current volume of the media.
 
+* **viewsCount**
+  Get player views count.
+
+* **usersCount**
+  Get player concurrent users count.
+
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
 
@@ -470,7 +476,10 @@ suspend	Sent when loading of the media is suspended; this may happen either beca
  * Sent when the audio volume changes (both when the volume is set and when the muted attribute is changed).
 * **waiting**
  * Sent when the requested operation (such as playback) is delayed pending the completion of another operation (such as a
-
+* **viewscountchange**
+ * Sent when player views count changed.
+* **userscountchange**
+ * Sent when concurrent users count changed.
 
 ## Player Functions
 Besides player events, player functions enable developers to control the player object in a synchronous way.
