@@ -1,6 +1,33 @@
+<!-- TOC -->
 
+- [Definitions](#definitions)
+- [Concept](#concept)
+- [Authentication](#authentication)
+- [Sync Live/VOD view count, view time and unique users](#sync-livevod-view-count-view-time-and-unique-users)
+  - [Endpoint](#endpoint)
+  - [Request Headers](#request-headers)
+  - [Request Parameters](#request-parameters)
+  - [Response](#response)
+  - [Status](#status)
+  - [Example](#example)
+- [Sync Live/VOD Hit Count](#sync-livevod-hit-count)
+  - [Endpoint](#endpoint-1)
+  - [Request Headers](#request-headers-1)
+  - [Request Parameters](#request-parameters-1)
+  - [Response](#response-1)
+  - [Status](#status-1)
+  - [Example](#example-1)
+- [Sync Live concurrent users](#sync-live-concurrent-users)
+  - [Endpoint](#endpoint-2)
+  - [Request Headers](#request-headers-2)
+  - [Request Parameters](#request-parameters-2)
+  - [Response](#response-2)
+  - [Status](#status-2)
+  - [Example](#example-2)
 
-The Statistics Sync REST APIs provide data synchronization of media statistics from Straas to your site.
+<!-- /TOC -->
+
+The Statistics Sync REST APIs provide data synchronization of media statistics from StraaS to your site.
 
 ## Definitions
 
