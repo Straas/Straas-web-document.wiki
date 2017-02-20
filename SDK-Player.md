@@ -6,7 +6,7 @@
   - [Import StraaS SDK](#import-straas-sdk)
   - [How to use StraaS SDK](#how-to-use-straas-sdk)
   - [Initialize player](#initialize-player)
-  - [Player APIs](#player-apis)
+  - [Player Properties](#player-properties)
   - [Player Events](#player-events)
   - [Player Functions](#player-functions)
   - [Get iframe from player](#get-iframe-from-player)
@@ -277,7 +277,7 @@ player = new Player('#player', {
     - `Player.ObjectFit.CONTAIN` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
     - `Player.ObjectFit.COVER` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
 
-## Player APIs
+## Player Properties
 > Getters and setters of SDK player.
 
 ```js
