@@ -29,6 +29,10 @@ you could sync data in following steps:
 Note that each ```media_type``` uses different index, please store last seen index of different media_type **separately**.
 Note that returned index are in ascending order but **NOT** continuous number.
 
+## Authentication
+
+These APIs are authenticated through an **application token**. Knowing how to create and get an **application token** please refer [application token document](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token).
+
 ## Sync Live/VOD view count, view time and unique users
 
 This API provides data synchronization of **daily** statistics of both Live and VOD.
@@ -36,7 +40,7 @@ This API provides data synchronization of **daily** statistics of both Live and 
 ### Endpoint
 
 ```
-GET <FILL_BY_FE>
+GET /api/v1/app/sync/statistic
 ```
 
 ### Request Headers
@@ -79,8 +83,8 @@ GET <FILL_BY_FE>
 
 ```bash
 curl -X GET \
-  -H <FILL_BY_FE> \
-  "https://<FILL_BY_FE>?media_type=media&update_index=3421&page_size=500"
+  -H "Authorization: Bearer <YOUR_TOKEN>" \
+  "https://app.straas.net/api/v1/app/sync/statistic?media_type=media&update_index=3421&page_size=500"
 
 Response:
 {
@@ -116,13 +120,13 @@ Response:
 
 ## Sync Live/VOD Hit Count
 
-This API provides data synchronization pageview of Live and VOD.
-Please note that pageview is cumulated data, **NOT** daily statistics.
+This API provides data synchronization hit count of Live and VOD.
+Please note that hit count is accumulated data, **NOT** daily statistics.
 
 ### Endpoint
 
 ```
-GET <FILL_BY_FE>
+GET /api/v1/app/sync/statistic
 ```
 
 ### Request Headers
@@ -134,7 +138,7 @@ GET <FILL_BY_FE>
 
 | Field | Required | Description |
 | --- | --- | --- |
-| media_type | O | must be "pageview" |
+| media_type | O | must be "hit_count" |
 | update_index | O | the last seen index |
 | page_size | X | Number of results to return per page (100 ~ 3000), default is 1000 |
 
@@ -160,8 +164,8 @@ GET <FILL_BY_FE>
 
 ```bash
 curl -X GET \
-  -H <FILL_BY_FE> \
-  "https://<FILL_BY_FE>?media_type=pageview&update_index=3421&page_size=500"
+  -H "Authorization: Bearer <YOUR_TOKEN>" \
+  "https://app.straas.net/api/v1/app/sync/statistic?media_type=hit_count&update_index=3421&page_size=500"
 
 Response:
 {
@@ -192,7 +196,7 @@ This API provides data synchronization concurrent users of Live.
 ### Endpoint
 
 ```
-GET <FILL_BY_FE>
+GET /api/v1/app/sync/statistic
 ```
 
 ### Request Headers
@@ -230,8 +234,8 @@ GET <FILL_BY_FE>
 
 ```bash
 curl -X GET \
-  -H <FILL_BY_FE> \
-  "https://<FILL_BY_FE>?media_type=ccu&update_index=3421&page_size=500"
+  -H "Authorization: Bearer <YOUR_TOKEN>" \
+  "https://app.straas.net/api/v1/app/sync/statistic?media_type=ccu&update_index=3421&page_size=500"
 
 Response:
 {
