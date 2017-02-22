@@ -303,6 +303,7 @@ Following tables provide an overview of the `role-privilege` mappings.
 |NORMAL(member)|X|X|X|X|
 |NORMAL(guest)|X|X|X|X|
 |BLOCKED|X|X|X|X|
+Note that, only NORMAL user could be blocked/un-blocked
 
 ##### Message Operations
 |   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|
