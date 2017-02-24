@@ -29,9 +29,9 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
 
       // 3. This function creates an <iframe> (and StraaS Chatroom)
       //    after the API code downloads.
-      var StraaSChatroom;
+      var chatroom;
       function onStraaSChatroomIframeReady() {
-        chatroom = new StraaS.Chatroom('chatroom', {
+        chatroom = new StraaSChatroom.Chatroom('chatroom', {
           accountId: <account_id provided from StraaS>,
           showOnlineUserThreshold: <threshold to determine if show online user number>,
           chatroomName: <chatroomName provided by StraaS>,
