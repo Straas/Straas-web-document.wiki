@@ -239,9 +239,17 @@ player = new Player('#player', {
 
   #### autoPlay
 
-    - `Player.AutoPlay.YES`
+    - `Player.AutoPlay.YES` - NOT support on mobile web for now. see note.
 
     - `Player.AutoPlay.NO` (default)
+
+    note:
+
+    The auto play limitation in mobile browsers is an intentional limitation put in by the OS developers.
+
+    see section [User Control of Downloads Over Cellular Networks](https://developer.apple.com/library/content/documentation/AudioVideo/Conceptual/Using_HTML5_Audio_Video/Device-SpecificConsiderations/Device-SpecificConsiderations.html) on developer.apple.com
+
+    see http://stackoverflow.com/questions/20499341/html5-video-autoplay-on-mobile-browser
 
   #### playlistMenu
 
