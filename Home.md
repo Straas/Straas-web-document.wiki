@@ -8,4 +8,4 @@ StraaS also provides mobile SDK to help you adapt to mobile generation
 
 * [StraaS-android-sdk](https://github.com/StraaS/StraaS-android-sdk-sample)
 * [StraaS-iOS-sdk](https://github.com/StraaS/StraaS-iOS-sdk)
-* [StraaS-web-messaging](https://github.com/StraaS/StraaS-web-messaging
+* [StraaS-web-messaging](https://github.com/StraaS/StraaS-web-messaging)
