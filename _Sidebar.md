@@ -46,7 +46,7 @@
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
 
 ## Realtime Interactions
-* [Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki)
+* [Web Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki)
 
 ## Messaging Server-side APIs
 * [Message Public APIs](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API)
