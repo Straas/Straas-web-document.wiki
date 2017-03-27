@@ -1,1 +1,0 @@
-The page is deprecated. The lastest document please refer [web messaging](https://github.com/StraaS/StraaS-web-messaging/wiki)
