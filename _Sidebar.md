@@ -20,7 +20,7 @@
 * [Sell content by redeem code](https://github.com/StraaS/StraaS-web-document/wiki/Content-Monetization#sell-your-content-by-redeem-code-passcode-or-gift-code)
 
 ## How to play a stream
-* [Introduction](https://github.com/StraaS/web-document/wiki/Introducution)
+* [Introduction](https://github.com/StraaS/web-document/wiki/Introduction)
     - [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/Introducution#iframe-embedded-player)
     - [SDK Player](https://github.com/StraaS/web-document/wiki/Introducution#sdk-player)
 * [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
