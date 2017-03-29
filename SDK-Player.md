@@ -521,11 +521,11 @@ suspend	Sent when loading of the media is suspended; this may happen either beca
  * Sent when concurrent users count changed.
 
 #### **livestopped**
-  * Sent when Live streaming has been stopped.
+  * Sent when streaming is stopped.
 #### **liveended**
-  * Sent if Live Event has been ended.
+  * Sent if live Event is ended.
 #### **livepreparing**
-  * Sent when live is wait for streaming.
+  * Sent when live is waiting for data.
 #### **livestreaming**
   * Sent when live is streaming.
 
