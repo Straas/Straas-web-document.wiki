@@ -33,7 +33,10 @@
       - [**waiting**](#waiting)
       - [**viewscountchange**](#viewscountchange)
       - [**userscountchange**](#userscountchange)
+      - [**livestopped**](#livestopped)
       - [**liveended**](#liveended)
+      - [**livepreparing**](#livepreparing)
+      - [**livestreaming**](#livestreaming)
   - [Player Functions](#player-functions)
   - [Get iframe from player](#get-iframe-from-player)
   - [Sample Code (index.js)](#sample-code-indexjs)
@@ -517,8 +520,14 @@ suspend	Sent when loading of the media is suspended; this may happen either beca
 #### **userscountchange**
  * Sent when concurrent users count changed.
 
+#### **livestopped**
+  * Sent when Live streaming has been stopped.
 #### **liveended**
   * Sent if Live Event has been ended.
+#### **livepreparing**
+  * Sent when live is wait for streaming.
+#### **livestreaming**
+  * Sent when live is streaming.
 
 ## Player Functions
 Besides player events, player functions enable developers to control the player object in a synchronous way.
