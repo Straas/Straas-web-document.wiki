@@ -516,7 +516,7 @@ player = new Player(..., {
 #### **volumechange**
  * Sent when the audio volume changes (both when the volume is set and when the muted attribute is changed).
 #### **waiting**
- * Sent when the requested operation (such as playback) is delayed pending the completion of another operation (such as a
+ * The waiting event is fired when playback has stopped because of a temporary lack of data.
 #### **viewscountchange**
  * Sent when player views count changed.
 #### **userscountchange**
