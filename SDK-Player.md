@@ -508,7 +508,9 @@ player = new Player(..., {
  * Sent when a seek operation begins.
 #### **stalled**
  * Sent when the user agent is trying to fetch media data, but data is unexpectedly not forthcoming.
-suspend	Sent when loading of the media is suspended; this may happen either because the download has completed or because it has been paused for any other reason.
+
+#### **suspend** 
+ * Sent when loading of the media is suspended; this may happen either because the download has completed or because it has been paused for any other reason.
 #### **timeupdate**
  * The time indicated by the element's currentTime attribute has changed.
 #### **volumechange**
