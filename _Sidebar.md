@@ -27,7 +27,7 @@
     - [Video](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#video)
     - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
     - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
-* [SDK Player](https://github.com/StraaS/web-document/wiki/SDK-Player)
+* [SDK Player](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player)
     - [Import Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#import-strass-sdk)
     - [How to use Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#how-to-use-strass-sdk)
     - [Initialize player](https://github.com/StraaS/web-document/wiki/SDK-Player#initialize-player)
