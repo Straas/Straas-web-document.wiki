@@ -162,12 +162,14 @@ player = new Player('#player', {
   plugins: [...],
 })
 ```
-**Notice** Due to downward compatibility reason, following options are still acceptable, but they will removed in the furture:
+**Notice:** Due to downward compatibility reason, following options are still acceptable, but they will be removed in the future:
 
 ```js
 player = new Player('#player', {
   playerVars: {
+    //loopPlay rename to loop and Player.LoopPlay rename to Player.Loop
     loopPlay: Player.LoopPlay.YES,
+    //autoPlay rename to autoplay, Player.AutoPlay rename to Player.Autoplay
     autoPlay: Player.AutoPlay.YES,
   }
 })
