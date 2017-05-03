@@ -40,6 +40,7 @@
   - [Player Functions](#player-functions)
   - [Get iframe from player](#get-iframe-from-player)
   - [Sample Code (index.js)](#sample-code-indexjs)
+  - [Changelog]
 
 <!-- /TOC -->
 
@@ -572,3 +573,6 @@ var iframe = player.getIframe()
 Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-web-sdk-sample/tree/gh-pages/basic)
 
 for more, please see [online demo](https://straas.github.io/StraaS-web-sdk-sample/), also see [online demo source code](https://github.com/StraaS/StraaS-web-sdk-sample)
+
+# Changelog
+#### 1.1.0
