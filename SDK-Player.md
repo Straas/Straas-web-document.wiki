@@ -166,6 +166,7 @@ player = new Player('#player', {
 **Notice:** Due to downward compatibility reason, following options are still acceptable, but they will be removed in the future:
 
 ```js
+//Version 1.1.0
 player = new Player('#player', {
   playerVars: {
     //loopPlay rename to loop and Player.LoopPlay rename to Player.Loop
