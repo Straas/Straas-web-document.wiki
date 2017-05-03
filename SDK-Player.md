@@ -138,6 +138,9 @@ playerInstance = new Player('#player', ...)
 
 **Argument2** is an object with all the required and optional configuration related to video, and event triggers.
 
+**There are some changes on new release 1.1.0. For more information, read the link as follows:**
+
+https://github.com/StraaS/StraaS-web-player-sdk/releases
 
 ```js
 player = new Player('#player', {
@@ -163,15 +166,13 @@ player = new Player('#player', {
   plugins: [...],
 })
 ```
-**Notice:** Due to downward compatibility reason, following options are still acceptable, but they will be removed in the future:
+**Notice:** Due to downward compatibility reason, following options are still acceptable, but they will be removed in the future release:
 
 ```js
-//Version 1.1.0 and below
+//Version < 1.1.0
 player = new Player('#player', {
   playerVars: {
-    //loopPlay rename to loop and Player.LoopPlay rename to Player.Loop
     loopPlay: Player.LoopPlay.YES,
-    //autoPlay rename to autoplay, Player.AutoPlay rename to Player.Autoplay
     autoPlay: Player.AutoPlay.YES,
   }
 })
@@ -283,7 +284,7 @@ player = new Player('#player', {
 
   #### autoPlay
 
-    - `Player.AutoPlay.YES` - NOT support on mobile web for now. see note.
+    - `Player.AutoPlay.YES` - **Supported on iOS 10 or above with new release 1.1.0**
 
     - `Player.AutoPlay.NO` (default)
 
@@ -294,6 +295,12 @@ player = new Player('#player', {
     see section [User Control of Downloads Over Cellular Networks](https://developer.apple.com/library/content/documentation/AudioVideo/Conceptual/Using_HTML5_Audio_Video/Device-SpecificConsiderations/Device-SpecificConsiderations.html) on developer.apple.com
 
     see http://stackoverflow.com/questions/20499341/html5-video-autoplay-on-mobile-browser
+
+  #### muted ( >= 1.1.0 )
+
+    - `Player.Muted.YES`
+
+    - `Player.Muted.NO` (default)
 
   #### playlistMenu
 
