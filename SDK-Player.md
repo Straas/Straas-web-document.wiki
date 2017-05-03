@@ -148,6 +148,7 @@ player = new Player('#player', {
   playerVars: {
     loop: Player.Loop.YES,
     autoplay: Player.Autoplay.YES,
+    //'muted' switch is shipped with version 1.1.0
     muted: Player.Muted.YES,
     playlistMenu: Player.PlaylistMenu.YES,
     showViewsCount: true,
