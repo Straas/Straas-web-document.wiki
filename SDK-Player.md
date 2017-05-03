@@ -273,7 +273,7 @@ player = new Player('#player', {
 	  })
 	```
 
-  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/straas-sdk-example/plugin-usage/)
+  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/StraaS-web-sdk-sample/plugin-usage/)
 
 * **playerVars** (optional)：
   #### loopPlay
