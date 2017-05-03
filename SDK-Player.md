@@ -162,6 +162,16 @@ player = new Player('#player', {
   plugins: [...],
 })
 ```
+**Notice** Due to downward compatibility reason, following options are still acceptable, but they will removed in the furture:
+
+```js
+player = new Player('#player', {
+  playerVars: {
+    loopPlay: Player.LoopPlay.YES,
+    autoPlay: Player.AutoPlay.YES,
+  }
+})
+```
 
 * **type**
     - Player.Type.VIDEO: Only single VOD
