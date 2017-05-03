@@ -146,8 +146,9 @@ player = new Player('#player', {
   accountId: 'straas.io',                // requirement, replace by yours
   token: '',
   playerVars: {
-    loopPlay: Player.LoopPlay.YES,
-    autoPlay: Player.AutoPlay.YES,
+    loop: Player.Loop.YES,
+    autoplay: Player.Autoplay.YES,
+    muted: Player.Muted.YES,
     playlistMenu: Player.PlaylistMenu.YES,
     showViewsCount: true,
     objectFit: Player.ObjectFit.COVER,
