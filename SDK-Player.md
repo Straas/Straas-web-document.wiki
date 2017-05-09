@@ -49,7 +49,7 @@ This section introduces how to initialize a StraaS player by iframe SDK. StraaS 
 
 # DEMO
 
-[https://straas.github.io/straas-web-sdk-example/](https://straas.github.io/StraaS-web-sdk-sample/)
+[https://straas.github.io/straas-web-player-sdk/](https://straas.github.io/StraaS-web-player-sdk/)
 
 # HTML Sample
 
@@ -75,7 +75,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 
 ## How to use StraaS SDK
 
-In [index.js](https://straas.github.io/StraaS-web-sdk-sample/basic/index.js), it writes code as
+In [index.js](https://straas.github.io/StraaS-web-player-sdk/basic/index.js), it writes code as
 below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to
 put all your code running inside `StraaSOnInit`.
 
@@ -273,7 +273,7 @@ player = new Player('#player', {
 	  })
 	```
 
-  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/StraaS-web-sdk-sample/plugin-usage/)
+  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/StraaS-web-player-sdk/plugin-usage/)
 
 * **playerVars** (optional)：
   #### loopPlay
@@ -576,6 +576,6 @@ var iframe = player.getIframe()
 
 ## Sample Code (index.js)
 
-Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-web-sdk-sample/tree/gh-pages/basic)
+Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-we-player-sdk/tree/gh-pages/basic)
 
-for more, please see [online demo](https://straas.github.io/StraaS-web-sdk-sample/), also see [online demo source code](https://github.com/StraaS/StraaS-web-sdk-sample)
+for more, please see [online demo](https://straas.github.io/StraaS-web-player-sdk/), also see [online demo source code](https://github.com/StraaS/StraaS-web-player-sdk)
