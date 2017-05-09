@@ -576,6 +576,6 @@ var iframe = player.getIframe()
 
 ## Sample Code (index.js)
 
-Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-we-player-sdk/tree/gh-pages/basic)
+Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-web-player-sdk/tree/gh-pages/basic)
 
 for more, please see [online demo](https://straas.github.io/StraaS-web-player-sdk/), also see [online demo source code](https://github.com/StraaS/StraaS-web-player-sdk)
