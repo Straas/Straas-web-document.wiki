@@ -225,8 +225,8 @@ allows to archive recent messages too, archived messaged will be keep 6 months. 
     | archiveId | v | user generated ID bind to the archive message | id should match the regular expression pattern ^[A-Za-z0-9_-]{10,32}$ |
     | channelCode | v | the name of chatroom to archive | |
     | msgType | v | indicate the type of sending msg | "text" or "raw" |
-    | oldestDate | v | | unix time in millisecond, oldestDate not older than (**2 weeks**) |
-    | latestDate | v | | unix time in millisecond, latestDate - oldestDate <= 1 day |
+    | oldestDate | v | | unix timestamp in millisecond, oldestDate not older than (**2 weeks**) |
+    | latestDate | v | | unix timestamp in millisecond, latestDate - oldestDate <= 1 day |
 
 - **Response**:
 
