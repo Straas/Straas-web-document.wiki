@@ -190,3 +190,53 @@ Get recently(**within two months**) changed aggregated data of some chats that b
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 500 | Internal Server Error | |
+
+
+### [POST] Archive Messages
+
+Since get-messages-by-chat API only allow users to retrieve recent messages, for the requirement to retrieve old messages, archive-msg API archives messages with user generated id and given date ragne. Although API only
+allows to archive recent messages too, archived messaged will be keep 6 months. End user could retrieve archived messages via our SDK  with the archived id.
+
+- **Method**: POST `/archive-msg`
+- **Example**: 
+
+    ```sh
+      curl -H "Content-Type: application/json" \
+      -H "Authorization: Bearer <APP_TOKEN>" \
+      -d '{
+        "archiveId": "a123412341234123412341",
+        "channelCode: "testChatRoomName",
+        "msgType": "text",
+        "oldestDate": 1494801537000,
+        "latestDate": 1494809537000
+      }`
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Request Body**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | archiveId | v | user generated ID bind to the archive message | id should match the regular expression pattern ^[A-Za-z0-9_-]{10,32}$ |
+    | channelCode | v | the name of chatroom to archive | |
+    | msgType | v | indicate the type of sending msg | "text" or "raw" |
+    | oldestDate | v | | unix time in millisecond, oldestDate not older than (**2 weeks**) |
+    | latestDate | v | | unix time in millisecond, latestDate - oldestDate <= 1 day |
+
+- **Response**:
+
+    **200**
+
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | NotFound | chat room not found |
+    | 500 | Internal Server Error | |
