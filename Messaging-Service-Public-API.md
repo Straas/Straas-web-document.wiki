@@ -10,6 +10,8 @@ And currently have following functions:
 2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 3. [`GET` `https://mgp.straas.net/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 
+## Chatroom API
+Chatroom API could be used to create, update the data of chatrooms.
 
 ### [POST] Create chatroom
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
