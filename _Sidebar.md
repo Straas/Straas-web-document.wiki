@@ -57,4 +57,4 @@
 ## API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
 * [StraaS MessageManager API Document](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
-* [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Player-Statistics-Synchronization-API)
+* [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
