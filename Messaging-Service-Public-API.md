@@ -71,6 +71,9 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 409 | Conflict | chat existed |
     | 500 | Internal Server Error | |
 
+## User API
+User API could let you change and update your user data.
+
 ### [PUT] Create or update manager's role
 Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#roles-of-messaging-service))
 - **Method**: PUT `/manager`
@@ -131,6 +134,8 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 404 | Not Found | chat/member not found |
     | 500 | Internal Server Error | | 
 
+## Message API
+Message APIs could let you sync and control related messages.
 ### [GET] Sync Aggregated Data
 Get recently(**within two months**) changed aggregated data of some chats that belong to some account
 
