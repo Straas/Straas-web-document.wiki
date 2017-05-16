@@ -49,10 +49,14 @@
 * [Web Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki)
 
 ## Messaging Server-side APIs
-* [Message Public APIs](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API)
-    - [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#introduction)
-      - [Create Chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-      - [Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
+* [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#introduction)
+### Chatroom API
+* [Create chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+### User API
+* [Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
+### Message API
+* [Sync Aggregated Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
+* [Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 
 ## API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
