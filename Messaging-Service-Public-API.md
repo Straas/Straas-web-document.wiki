@@ -230,7 +230,7 @@ allows to archive recent messages too, archived messages will be kept for a long
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
     | archiveId | v | user generated ID bind to the archive message | id should match the regular expression pattern ^[A-Za-z0-9_-]{10,32}$ |
-    | channelCode | v | the name of chatroom to archive | |
+    | chatroomName | v | the name of chatroom to archive | |
     | msgType | v | indicate the type of sending msg | "text" or "raw" |
     | oldestDate | v | | unix timestamp in millisecond, oldestDate not older than (**2 weeks**) |
     | latestDate | v | | unix timestamp in millisecond, latestDate - oldestDate <= 1 day |
