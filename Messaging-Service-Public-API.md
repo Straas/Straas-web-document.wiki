@@ -202,7 +202,7 @@ Get recently(**within two months**) changed aggregated data of some chats that b
 ### [POST] Archive Messages
 
 Since get-messages-by-chat API only allow users to retrieve recent messages, for the requirement to retrieve old messages, archive-msg API archives messages with user generated id and given date range. Although API only
-allows to archive recent messages too, archived messages will be kept 6 months. End user could retrieve archived messages via our SDK with the archive id.
+allows to archive recent messages too, archived messages will be kept for a long time. End user could retrieve archived messages via our SDK with the archive id.
 
 - **Method**: POST `/archive-msg`
 - **Example**: 
