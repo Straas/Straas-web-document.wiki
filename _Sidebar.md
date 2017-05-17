@@ -27,15 +27,6 @@
     - [Video](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#video)
     - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
     - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
-* [SDK Player](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player)
-    - [Import Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#import-strass-sdk)
-    - [How to use Strass SDK](https://github.com/StraaS/web-document/wiki/SDK-Player#how-to-use-strass-sdk)
-    - [Initialize player](https://github.com/StraaS/web-document/wiki/SDK-Player#initialize-player)
-    - [Player APIs](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-apis)
-    - [Player Events](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-events)
-    - [Player Functions](https://github.com/StraaS/StraaS-web-document/wiki/SDK-Player#player-functions)
-    - [Get iframe from player](https://github.com/StraaS/web-document/wiki/SDK-Player#get-iframe-from-player)
-    - [Sample Code](https://github.com/StraaS/web-document/wiki/SDK-Player#sample-code-indexjs)
 
 ## Broadcasting
 * [WebRTC in Browser](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#webrtc-in-browser)
