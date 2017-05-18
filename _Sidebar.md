@@ -36,20 +36,24 @@
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
 
-## Realtime Interactions
-* [Web Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki)
 
-## Messaging Server-side APIs
+## Messaging Service
+### Concept
+* [Core Concept](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept)
+
+### SDK
+* [Web Messaging SDK](https://github.com/StraaS/StraaS-web-messaging/wiki)
+
+### Messaging Server-side APIs
 * [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#introduction)
-### Chatroom API
-* [Create chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-### User API
-* [Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
-### Message API
-* [Sync Aggregated Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
-* [Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
+#### Chatroom API
+* [[POST]Create chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+#### User API
+* [[PUT]Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
+#### Message API
+* [[GET] Sync Aggregated Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
+* [[POST] Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 
-## API Document
+# API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
-* [StraaS MessageManager API Document](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
 * [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
