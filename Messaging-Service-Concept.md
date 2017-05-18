@@ -21,3 +21,40 @@ This kind of messages are used to broadcast data and are not subjected to the in
 And for data in data channel, there are 2 more different types of data to send, raw data and aggregated data:
   1. `raw data`: Raw data are used to broadcast json to users, e.g.: the current live shopping item for eCommerce. This kind of data could transports larger data size (2048 characters), and the available rps is smaller than others.
   2. `aggregated data`: Aggregated data is designed for data which is highly correlated and could be compressed into a smaller size. This kind of data could have higher rps, but the receiver could received constant frequency, by which the UI performance could be significantly improved.
+
+
+## Roles of Messaging Service
+To provide different management privileges for different users, we offer `role` to define the preset of privilege. 
+
+Following tables provide an overview of the `role-privilege` mappings.
+
+#### User Operations
+|   |promote NORMAL(member) to be MODERATOR|demote MODERATOR to be NORMAL(member)"| block NORMAL| revive blocked user|
+|---|---|---|---|---|
+|LOCAL_MANAGER|O|O|O|O|
+|MASTER|O|O|O|O|
+|MODERATOR|X|X|O|O|
+|NORMAL(member)|X|X|X|X|
+|NORMAL(guest)|X|X|X|X|
+|BLOCKED|X|X|X|X|
+Note that, only NORMAL user could be blocked/un-blocked
+
+#### Message Operations
+|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|
+|---|---|---|---|---|---|---|
+|LOCAL_MANAGER|O|O|O|O|O|O|
+|MASTER|O|O|O|O|O|O|
+|MODERATOR|O|O|O|O|O|O|
+|NORMAL(member)|O|O|X|X|X|X|
+|NORMAL(guest)|O|X|X|X|X|X|
+|BLOCKED|X|X|X|X|X|X|
+#### Chat Operations
+|   |change chatWriteMode|
+|---|---|
+|LOCAL_MANAGER|O|
+|MASTER|O|
+|MODERATOR|O|
+|NORMAL(member)|X|
+|NORMAL(guest)|X|
+|BLOCKED|X|
+
