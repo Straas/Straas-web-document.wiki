@@ -22,6 +22,16 @@ And for data in data channel, there are 2 more different types of data to send, 
   1. `raw data`: Raw data are used to broadcast json to users, e.g.: the current live shopping item for eCommerce. This kind of data could transports larger data size (2048 characters), and the available rps is smaller than others.
   2. `aggregated data`: Aggregated data is designed for data which is highly correlated and could be compressed into a smaller size. This kind of data could have higher rps, but the receiver could received constant frequency, by which the UI performance could be significantly improved.
 
+### Summary
+In summary, the properties are in following table.
+
+|   |text channel|data channel-raw data|data channel-aggregated data|
+|---|---|---|---|
+|User Privilege|O|X|X|
+|Transporting Size|120|2048|100|
+|Input Rate|medium|low|high|
+|Received Rate|medium|low|constant|
+
 
 ## Roles of Messaging Service
 To provide different management privileges for different users, we offer `role` to define the preset of privilege. 
