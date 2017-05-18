@@ -14,7 +14,7 @@ The main differences of these 2 types are provided as following.
 ### Text Channel
   This kind of messages are limited by the input interval, user privilege and each user will have different kinds of privilege in input interval (e.g.: the managers are not limited by input interval). To manage the user text, most of the control, censorship and logic is designed for this channel.
 
-### Data Channel ([Web](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#data-channel), [ios](https://github.com/StraaS/StraaS-iOS-sdk/wiki/Messaging-Service#data-channel0, [Android](https://straas.github.io/StraaS-android-sdk-sample/io/straas/android/sdk/messaging/ChatroomManager.html))
+### Data Channel ([Web](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#data-channel), [ios](https://github.com/StraaS/StraaS-iOS-sdk/wiki/Messaging-Service#data-channel), [Android](https://straas.github.io/StraaS-android-sdk-sample/io/straas/android/sdk/messaging/ChatroomManager.html))
 
 This kind of messages are used to broadcast data and are not subjected to the input interval and user privilege.
 
