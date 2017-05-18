@@ -5,17 +5,19 @@ To fit in OTT scenarios, StraaS also provides management UI from our iframe sdk.
 
 In following sections, we will explain some design rationale through to help our clients have better understandings of our technology.
 
-## 2 types of messages
+## 2 channel of messages
 In StraaS messaging service, we define to types of messaging to fit to different applications. Theses 2 types are 
-1. `text messages`
-2. data messages
+1. `text channel`
+2. `data channel`
 
-The main differences of these 2 types are: 
-### Text messages
-  This kind of messages are limited by the input interval, user privilege.
+The main differences of these 2 types are provided as following.
+### Text Channel
+  This kind of messages are limited by the input interval, user privilege and each user will have different kinds of privilege in input interval (e.g.: the managers are not limited by input interval). To manage the user text, most of the control, censorship and logic is designed for this channel.
 
-### data messages`: This kind of messages are used to broadcast data and are not subjected to the input interval and user privilege.
+### Data Channel
 
-And for data messages, there are 2 more different types of data to send, raw data and aggregated data:
+This kind of messages are used to broadcast data and are not subjected to the input interval and user privilege.
+
+And for data in data channel, there are 2 more different types of data to send, raw data and aggregated data:
   1. `raw data`: Raw data are used to broadcast json to users, e.g.: the current live shopping item for eCommerce. This kind of data could transports larger data size (2048 characters), and the available rps is smaller than others.
   2. `aggregated data`: Aggregated data is designed for data which is highly correlated and could be compressed into a smaller size. This kind of data could have higher rps, but the receiver could received constant frequency, by which the UI performance could be significantly improved.
