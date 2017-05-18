@@ -21,7 +21,7 @@ This kind of messages are used to broadcast data and are not subjected to the in
 And for data in data channel, there are 2 more different types of data to send, raw data and aggregated data:
   1. `raw data`: Raw data are used to broadcast json to users, e.g.: the current live shopping item for eCommerce. This kind of data could transports larger data size (2048 characters), and the available rps is smaller than others.
   2. `aggregated data`: Aggregated data is designed for data which is highly correlated and could be compressed into a smaller size. This kind of data could have higher input rate, but the receiver could received constant frequency, by which the UI performance could be significantly improved.
-  When using data channel, the sent key will be aggregated and the receiver method would receive the aggregated data e.g.: {"key": "key name", "n": "count of your key name"}.
+  When using data channel, the sent key will be aggregated and the receiver method would receive the aggregated data in specific period, the receive data is a in json formate like: {"key": "like", "n": "20"}.
 
 ### Summary
 In summary, the properties are in following table.
