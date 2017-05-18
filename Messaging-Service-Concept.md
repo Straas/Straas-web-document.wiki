@@ -7,12 +7,14 @@ In following sections, we will explain some design rationale through to help our
 
 ## 2 types of messages
 In StraaS messaging service, we define to types of messaging to fit to different applications. Theses 2 types are 
-1. text messages
+1. `text messages`
 2. data messages
 
 The main differences of these 2 types are: 
-  1. `text messages`: This kind of messages are limited by the input interval, user privilege.
-  2. `data messages`: This kind of messages are used to broadcast data and are not subjected to the input interval and user privilege.
+### Text messages
+  This kind of messages are limited by the input interval, user privilege.
+
+### data messages`: This kind of messages are used to broadcast data and are not subjected to the input interval and user privilege.
 
 And for data messages, there are 2 more different types of data to send, raw data and aggregated data:
   1. `raw data`: Raw data are used to broadcast json to users, e.g.: the current live shopping item for eCommerce. This kind of data could transports larger data size (2048 characters), and the available rps is smaller than others.
