@@ -1,4 +1,4 @@
-To make authenticated calls to StraaS APIs, you will retrieve an `client_id` and `client_secret` 
+To make authenticated calls to StraaS APIs, you will retrieve `client_id` and `client_secret` 
 by creating an [application](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#create-an-application) in [StraaS CMS](https://cms.straas.io). Once you obtain secrets, you can start to make authenticated requests.
 StraaS APIs use token-based authentication. The BEARER token should
 be provided in an Authorization header for all API calls.
