@@ -1,7 +1,20 @@
 To make authenticated calls to StraaS APIs, you will retrieve an `client_id` and `client_secret` 
-from StraaS operation team. Once you obtain secrets, you can start to make authenticated requests.
+by creating an [application](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#create-an-application) in [StraaS CMS](https://cms.straas.io). Once you obtain secrets, you can start to make authenticated requests.
 StraaS APIs use token-based authentication. The BEARER token should
 be provided in an Authorization header for all API calls.
+
+## Create an application
+Before using any APIs, you should create applications in the [StraaS CMS application settings page](https://cms.straas.io/#/applications).
+
+There are several types of applications used in different application roles.
+
+**Server application** represents an account role and is able to generate an [application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) which owns access permissions of app APIs. It is usually used in your server side.
+
+**Mobile application** is used in mobile SDK for both Android and iOS. It allows SDK to generate a [member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) for member APIs access.
+
+**Browser application** is used in web SDK. Currently, it is created automatically when the SDK is executed under a new domain name. You may create it yourself to limit the domain access in the future.
+
+Every application contains a `client_id` and a `client_secret`. The following sessions will show you how to [get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token) with `client_id` and `client_secret`.
 
 ## Access tokens
 There are two kinds of StraaS's APIs, app APIs and member APIs,
@@ -20,7 +33,7 @@ own assets such as a paid video or a public playlist by member tokens.
 **NOTE that for security reason, each token will be expired 24 hours after created. Please implement the related cache to improve the performance**
 
 ## Get an application token
-To get an application token, you should get the **client_id** and **client_secret** from StraaS team at first.
+To get an application token, you should get the **client_id** and the **client_secret** from an [application](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#create-an-application) which is explained above.
 
 Send a **POST** request to [create app token API](https://straas.github.io/StraaS-web-document/#apptoken-create-token) to get a valid access token:
 ```
