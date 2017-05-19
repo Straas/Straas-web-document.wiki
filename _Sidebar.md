@@ -3,6 +3,7 @@
 * [Integrate with StraaS service](https://github.com/StraaS/StraaS-web-document/wiki/StraaS-API-Overview#integrate-with-straas-service)
 
 ## Authentication
+* [Create an application](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#create-an-application)
 * [Access tokens](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens)
 * [Get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
