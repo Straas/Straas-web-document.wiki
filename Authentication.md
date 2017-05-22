@@ -14,7 +14,7 @@ There are several types of applications used in different application roles.
 
 **Browser application** is used in web SDK. Currently, a new browser application is created automatically when the SDK is executed under a new domain name. You may create it yourself to limit the domain access in the future.
 
-A server application contains a `client_id` and a `client_secret`. The following sessions will show you how to [get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token) with `client_id` and `client_secret`.
+After creating a server application, you will obtain a `client_id` and a `client_secret`. The following sessions will show you how to [get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token) with `client_id` and `client_secret`.
 
 For mobile app developers, please refer to [Android authentication](https://github.com/StraaS/StraaS-android-sdk-sample/wiki/SDK-Credential#get-client-id) and [iOS authentication](https://github.com/StraaS/StraaS-iOS-sdk/wiki/SDK-Configuration#configure-your-application) to learn how to create a mobile application for credential settings and also learn how to integrate StraaS SDK into your mobile app.
 
