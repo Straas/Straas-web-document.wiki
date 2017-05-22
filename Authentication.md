@@ -14,7 +14,7 @@ There are several types of applications used in different application roles.
 
 **Browser application** is used in web SDK. Currently, a new browser application is created automatically when the SDK is executed under a new domain name. You may create it yourself to limit the domain access in the future.
 
-Every application contains a `client_id` and a `client_secret`. The following sessions will show you how to [get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token) with `client_id` and `client_secret`.
+Every server application contains a `client_id` and a `client_secret`. The following sessions will show you how to [get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token) with `client_id` and `client_secret`.
 
 ## Access tokens
 There are two kinds of StraaS's APIs, app APIs and member APIs,
