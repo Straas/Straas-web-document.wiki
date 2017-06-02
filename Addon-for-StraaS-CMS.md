@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 You have an admin panel, you have StraaS CMS, uh! Addon for StraaS CMS.
 
@@ -6,21 +6,21 @@ If your own service has an admin panel already, you might wish to combine it wit
 
 StraaS CMS users will be able to access your own admin panel in CMS through an iframe if you implement single sign-on (SSO) as described in this document.
 
-#How addon works
+# How addon works
 
 StraaS CMS will generate a jwt for current user. The user’s view in browser iframe will be redirected to your site with this jwt. Your site can confirm the authenticity of the jwt, then set a cookie for the user session and redirect them to your own admin panel. Thus display your addon in CMS.
 
 ![](https://cloud.githubusercontent.com/assets/468564/20712465/1362e194-b67f-11e6-99b3-67fe5566def4.png)
 
-#Requirements
+# Requirements
 
 To ensure your addon is embeddable within StraaS CMS. Your site must accept https requests & set X-Frame-Options to ALLOW-FROM https://cms.straas.io.
 
-#Addon setting
+# Addon setting
 
 After you specified the name, icon, sso_url, secret of your addon in our CMS (帳號管理 > 附加功能). This addon entry will be displayed in CMS menu.
 
-#Signing in the user on redirect
+# Signing in the user on redirect
 
 When the user clicks your addon entry in CMS menu, they will be directed via HTTP POST to sso_url where you can handle the single sign-on.
 
