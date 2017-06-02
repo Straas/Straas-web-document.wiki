@@ -37,7 +37,7 @@ Once the `status` of video ingestion is turned into transcoding, you should neve
 
 ## Check if the video is ready
 Since the transcoding time for each video is different, you have to check the `status` by
-[getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion) and polling once a while. And the time needed approximately equals to your video length.
+[getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion) and polling it once a while. And the time needed approximately equals to your video length.
 
 When the `status` of video ingestion becomes completed, you just finished the whole upload process.
 
