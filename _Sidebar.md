@@ -13,6 +13,13 @@
 * [Create a new member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
 * [Retrieve your member in StraaS](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#retrieve-your-member-in-straas)
 
+## Video uploading
+* [Create a video ingestion](https://github.com/StraaS/StraaS-web-document/wiki/Video-uploading#create-a-video-ingestion)
+* [Upload the video](https://github.com/StraaS/StraaS-web-document/wiki/Video-uploading#upload-the-video)
+* [Transcode the video](https://github.com/StraaS/StraaS-web-document/wiki/Video-uploading#transcode-the-video)
+* [Check if the video is ready](https://github.com/StraaS/StraaS-web-document/wiki/Video-uploading#check-if-the-video-is-ready)
+
+
 ## Sell your content
 * [Prerequisites](https://github.com/StraaS/web-document/wiki/Content-Monetization#prerequisites)
 * [Create your monetization rule](https://github.com/StraaS/web-document/wiki/Content-Monetization#create-your-monetization-rule)
@@ -29,14 +36,13 @@
     - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
     - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
 
+## Common Concept
+* [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
+
 ## Broadcasting
 * [WebRTC in Browser](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#webrtc-in-browser)
     - [Getting Started](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#getting-started)
     - [API Reference](https://github.com/StraaS/StraaS-web-document/wiki/Broadcasting#api-reference)
-
-## Common Concept
-* [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
-
 
 ## Messaging Service
 ### Concept
