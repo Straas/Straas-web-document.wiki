@@ -27,6 +27,7 @@ More API details are described in [StraaS APIs Documentation](https://straas.git
 ## Integrate with StraaS Service
 * [Authentication](https://github.com/StraaS/web-document/wiki/Authentication)
 * [Register a member avatar in StraaS](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS)
+* [Video uploading](https://github.com/StraaS/web-document/wiki/Video-uploading)
 * [Sell your content](https://github.com/StraaS/web-document/wiki/Sell-your-content)
 * [How to play a stream](https://github.com/StraaS/web-document/wiki/How-to-play-a-stream)
 * [Common Concept](https://github.com/StraaS/web-document/wiki/Common-Concept)
