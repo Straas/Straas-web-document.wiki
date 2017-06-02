@@ -31,7 +31,7 @@ curl -X PUT -H 'Content-Type: video/mp4' --data-binary @"/tmp/video.mp4" 'UPLOAD
 What if you encounter a problem during the upload? Don't worry, you could just start over this upload process again and again before you go to the next step.
 
 ## Transcode the video
-After you finished file upload, [update the video ingestion](https://straas.github.io/StraaS-web-document/#video-transcode-video-ingestion) to notify us to start transcoding.
+After you finished file upload, [update the video ingestion](https://straas.github.io/StraaS-web-document/#video-transcode-video-ingestion) to notify system to start transcoding.
 
 Once the `status` of video ingestion is turned into transcoding, you should never touch the `upload_url` again, and wait till it completed.
 
