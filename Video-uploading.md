@@ -1,4 +1,4 @@
-By using StraaS to accelerate your online business, you might want to upload your existing videos. Besides providing with video upload UI through CMS. We also provide video upload API to fulfill your needs:
+By using StraaS to accelerate your online business, you might want to upload your existing videos. Besides our CMS had already provided UI for you to achieve it. For the following extra needs, video upload API is the way to go:
 
 * You want to integrate video upload function into your own system
 * You got lots of videos along with its metadata to upload
@@ -31,7 +31,7 @@ curl -X PUT -H 'Content-Type: video/mp4' --data-binary @"/tmp/video.mp4" 'UPLOAD
 What if you encounter a problem during the upload? Don't worry, you could just start over this upload process again and again before you go to the next step.
 
 ## Transcode the video
-After you finished file upload, [update the video ingestion](https://straas.github.io/StraaS-web-document/#video-transcode-video-ingestion) to notify system to start transcoding.
+After you finished file upload, [update the video ingestion](https://straas.github.io/StraaS-web-document/#video-transcode-video-ingestion) to notify our system to start transcoding.
 
 Once the `status` of video ingestion is turned into transcoding, you should never touch the `upload_url` again, and wait till it completed.
 
