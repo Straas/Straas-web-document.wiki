@@ -41,4 +41,4 @@ Since the transcoding time for each video is different, you have to check the `s
 
 When the `status` of video ingestion becomes completed, you just finished the whole upload process.
 
-You could then [get video details](https://straas.github.io/StraaS-web-document/#video-get-video-details) and [update video details](https://straas.github.io/StraaS-web-document/#video-update-video-details).
+You could then [get video details](https://straas.github.io/StraaS-web-document/#video-get-video-details), [update video details](https://straas.github.io/StraaS-web-document/#video-update-video-details) and publish your video.
