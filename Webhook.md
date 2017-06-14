@@ -21,11 +21,18 @@ Create/update a subscription. If you use StraaS porn videos scan service, please
 ### [PUT] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `PUT`
-- **Example**: 
+- **Curl**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X PUT \
       -d '{"validation":"<validate notification is from StraaS>", "destination_url": "<url to receive notification>"}' \
+      https://webhook.straas.net/v1/subscriptions/stream
+```
+- **Example**: 
+
+```sh
+curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X PUT \
+      -d '{"validation":"straasVal", "destination_url": "https://straas.io"}' \
       https://webhook.straas.net/v1/subscriptions/stream
 ```
 
