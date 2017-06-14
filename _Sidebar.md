@@ -7,7 +7,6 @@
 * [Access tokens](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens)
 * [Get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
-* [Make authenticated API requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
 ## Register a member avatar in StraaS
 * [Create a new member](https://github.com/StraaS/web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
