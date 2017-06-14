@@ -61,6 +61,8 @@
 * [[GET] Sync Aggregated Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 * [[POST] Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 
+## Webhook
+
 # API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
 * [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
