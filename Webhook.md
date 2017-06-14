@@ -75,7 +75,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 
 Delete a subscription. If you used StraaS porn videos scan service, please use type `stream` to unsubscribe. 
 
-### [DELETE] **https://webhook.straas.net/v1/subscriptions/:type**
+### [DELETE] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `DELETE`
 - **Example**: 
@@ -115,7 +115,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 
 Get a type of subscription.
 
-### [GET] **https://webhook.straas.net/v1/subscriptions/:type**
+### [GET] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `GET`
 - **Example**: 
@@ -176,7 +176,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>"
 
 Test a subscription. After call this API, it `POST` payload of your request body to a destination url you subscribe.
 
-### [POST] **https://webhook.straas.net/v1/test/:type**
+### [POST] `https://webhook.straas.net/v1/test/:type`
 
 - **Method**: `POST`
 - **Example**: 
