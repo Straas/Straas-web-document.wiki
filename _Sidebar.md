@@ -66,7 +66,6 @@
 * [Unsubscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#unsubscribe-api)
 * [Test Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#get-subscription-api)
 
-
 # API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
 * [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
