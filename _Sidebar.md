@@ -64,8 +64,8 @@
 * [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#introduction)
 * [Subscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#subscribe-api)
 * [Unsubscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#unsubscribe-api)
-* [Test Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#test-subscription-api)
 * [Get Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#get-subscription-api)
+* [Test Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#test-subscription-api)
 
 # API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
