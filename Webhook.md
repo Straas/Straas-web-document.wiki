@@ -18,7 +18,7 @@ Currently have following functions:
 
 Create/update a subscription. If you use StraaS porn videos scan service, please use type `stream` to subscribe.
 
-### [PUT] **https://webhook.straas.net/v1/subscriptions/:type**
+### [PUT] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `PUT`
 - **Example**: 
