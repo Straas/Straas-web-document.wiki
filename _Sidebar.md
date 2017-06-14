@@ -64,7 +64,7 @@
 ## Webhook
 * [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#introduction)
 * [Subscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#subscribe-api)
-* [Unsubscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)
+* [Unsubscribe API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#unsubscribe-api)
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
 * [Make authenticated API requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 
