@@ -26,7 +26,7 @@ Create/update a subscription. If you use StraaS porn videos scan service, please
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X PUT \
       -d '{"validation":"<validate notification is from StraaS>", "destination_url": "<url to receive notification>"}' \
-      https://webhook.straas.net/v1/subscriptions/stream
+      https://webhook.straas.net/v1/subscriptions/:type
 ```
 - **Curl Example**: 
 
