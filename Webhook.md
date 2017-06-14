@@ -89,14 +89,14 @@ Delete a subscription. If you used StraaS porn videos scan service, please use t
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X DELETE \
-      https://webhook.straas.net/v1/subscriptions/stream
+      https://webhook.straas.net/v1/subscriptions/:type
 ```
 
 - **Curl Example**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X DELETE \
-      https://webhook.straas.net/v1/subscriptions/:type
+      https://webhook.straas.net/v1/subscriptions/stream
 ```
 
 - **Headers**:
@@ -132,10 +132,17 @@ Get a type of subscription.
 ### [GET] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `GET`
-- **Example**: 
+- **Curl**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>"
+      https://webhook.straas.net/v1/subscriptions/:type
+```
+
+- **Curl Example**: 
+
+```sh
+curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q"
       https://webhook.straas.net/v1/subscriptions/stream
 ```
 
@@ -193,12 +200,20 @@ Test a subscription. After call this API, it `POST` payload of your request body
 ### [POST] `https://webhook.straas.net/v1/test/:type`
 
 - **Method**: `POST`
-- **Example**: 
+- **Curl**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
       -d '{"payload": <a json object>}' \
-      https://webhook.straas.net/v1/test/stream
+      https://webhook.straas.net/v1/test/:type
+```
+
+- **Curl Example**: 
+
+```sh
+
+curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q"
+      https://webhook.straas.net/v1/subscriptions/stream
 ```
 
 - **Headers**:
