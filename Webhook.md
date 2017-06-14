@@ -28,7 +28,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
       -d '{"validation":"<validate notification is from StraaS>", "destination_url": "<url to receive notification>"}' \
       https://webhook.straas.net/v1/subscriptions/stream
 ```
-- **Example**: 
+- **Curl Example**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X PUT \
