@@ -212,7 +212,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X POST \
-      -d '{"payload": <a json object>}' \
+      -d '{"payload": {"test": 123456} }' \
       https://webhook.straas.net/v1/test/stream
 ```
 
