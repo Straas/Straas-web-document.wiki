@@ -85,11 +85,18 @@ Delete a subscription. If you used StraaS porn videos scan service, please use t
 ### [DELETE] `https://webhook.straas.net/v1/subscriptions/:type`
 
 - **Method**: `DELETE`
-- **Example**: 
+- **Curl**: 
 
 ```sh
 curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X DELETE \
       https://webhook.straas.net/v1/subscriptions/stream
+```
+
+- **Curl Example**: 
+
+```sh
+curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X DELETE \
+      https://webhook.straas.net/v1/subscriptions/:type
 ```
 
 - **Headers**:
