@@ -62,7 +62,7 @@
 * [[POST] Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 
 ## Webhook
-* [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#create-an-application)
+* [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#introduction)
 * [Access tokens](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens)
 * [Get an application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)
 * [Get a member token](https://github.com/StraaS/web-document/wiki/Authentication#get-a-member-token)
