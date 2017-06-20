@@ -6,9 +6,10 @@ All the public apis use app token authorization ([how to get an app token?](http
 
 And currently have following functions: 
 
-1. [`POST` `https://mgp.straas.net/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-2. [`PUT` `https://mgp.straas.net/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
-3. [`GET` `https://mgp.straas.net/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
+1. [`POST` `/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+2. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
+3. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
+4. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -212,7 +213,7 @@ allows to archive recent messages too, archived messages will be kept for a long
       -H "Authorization: Bearer <APP_TOKEN>" \
       -d '{
         "archiveId": "a123412341234123412341",
-        "channelCode: "testChatRoomName",
+        "chatroomName": "testChatRoomName",
         "msgType": "text",
         "oldestDate": 1494801537000,
         "latestDate": 1494809537000
