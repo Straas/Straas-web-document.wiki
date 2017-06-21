@@ -19,6 +19,8 @@ Don't forget your specified `content_type` and the return `video_id` & `upload_u
 
 After creation, you could retrieve the info of video ingestion any time with `video_id` by [getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion)
 
+Please note that one video ingestion is only for one video file to upload.
+
 ## Upload the video
 Then you can upload your video before the time of `expired_at` which is one day from creation time.
 
