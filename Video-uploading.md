@@ -28,6 +28,8 @@ Use any HTTP client to PUT your file directly into the `upload_url`, along with 
 curl -X PUT -H 'Content-Type: video/mp4' --data-binary @"/tmp/video.mp4" 'UPLOAD_URL_HERE'
 ```
 
+If you succeed, you would receive HTTP 200 response with exact bytes of file size in the x-goog-stored-content-length header.
+
 What if you encounter a problem during the upload? Don't worry, you could just start over this upload process again and again before you go to the next step.
 
 ## Transcode the video
