@@ -17,7 +17,7 @@ Call API to [create a video ingestion](https://straas.github.io/StraaS-web-docum
 
 Don't forget your specified `content_type` and the return `video_id` & `upload_url`, they will be used later.
 
-After creation, you could retrieve the info of video ingestion any time with `video_id` by [getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion)
+After creation, you could retrieve the info of video ingestion any time with `video_id` by [getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion).
 
 Please note that one video ingestion is only for one video file to upload.
 
