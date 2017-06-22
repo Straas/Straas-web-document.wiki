@@ -1,3 +1,19 @@
+- [Usage](#usage)
+  * [Video](#video)
+    + [Url format](#url-format)
+    + [Embedded html example](#embedded-html-example)
+    + [Params](#params)
+  * [Playlist](#playlist)
+    + [Url format](#url-format-1)
+    + [Embedded html example](#embedded-html-example-1)
+    + [Params](#params-1)
+  * [Live](#live)
+    + [Url format](#url-format-2)
+    + [Embedded html example](#embedded-html-example-2)
+    + [Params](#params-2)
+- [Localization](#localization)
+  * [Language codes](#language-codes)
+
 This section introduces how to use StraaS iframe Embedded Player, it's easy to play three types of StraaS media：[Video](#video), [Playlist](#playlist) and [Live](#live)
 
 # Usage
@@ -87,3 +103,17 @@ Attribute `src` has a parameter in query: `autoplay=1`, which means player will 
 |views_count|[1, 0]|If set to 1, player will show content views count|no|default 1 (true)|
 |users_count|[1, 0]|If set to 1, player will show current online users count|no|default 1 (true)|
 |object_fit|[contain, cover]|Set object fit mode for video and poster|no|default contain|
+
+# Localization
+
+StraaS player will automatically detect browser's language settings and display UI content in corresponding languages. If you need more advanced language setting, please refer our [Player SDK](https://github.com/StraaS/StraaS-web-player-sdk/releases/tag/1.2.0).
+
+## Language codes
+
+Now StraaS player supports the following languages, other languages which are not listed will make player language fallback to English.
+
+| Code | Language |
+| --- | --- |
+| en | English |
+| zh-tw	| Chinese (Taiwan) |
+| ja | Japanese |
