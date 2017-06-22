@@ -1,6 +1,6 @@
 # Get Started
 
-This section introduces how to use StraaS iframe Embedded Player, it's easy to play three types of StraaS stream：[Video](#Video), [Playlist](#Playlist), [Live](#Live)
+This section introduces how to use StraaS iframe Embedded Player, it's easy to play three types of StraaS stream：[Video](#video), [Playlist](#playlist) and [Live](#live)
 
 ## Video
 
