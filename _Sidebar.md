@@ -28,12 +28,11 @@
 
 ## How to play a stream
 * [Introduction](https://github.com/StraaS/web-document/wiki/Introduction)
-    - [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/Introduction#iframe-embedded-player)
-    - [SDK Player](https://github.com/StraaS/web-document/wiki/Introduction#sdk-player)
-* [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)
-    - [Video](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#video)
-    - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
-    - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
+* [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/Introduction#iframe-embedded-player)
+  - [Video](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#video)
+  - [Playlist](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#playlist)
+  - [Live](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player#live)
+* [Player SDK](https://github.com/StraaS/web-document/wiki/Introduction#sdk-player)
 
 ## Common Concept
 * [Pagination](https://github.com/StraaS/StraaS-web-document/wiki/Common-Concept#basics-of-pagination)
