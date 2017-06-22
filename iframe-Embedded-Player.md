@@ -1,6 +1,8 @@
-# Get Started
-
 This section introduces how to use StraaS iframe Embedded Player, it's easy to play three types of StraaS media：[Video](#video), [Playlist](#playlist) and [Live](#live)
+
+# Usage
+
+Using a embed player is the simplest way to display a StraaS media content in your website. Just do a little adjustment of the embed player in StraaS CMS and then copy & paste the generated embed html code in your html file at the place you want to show the player.
 
 ## Video
 
@@ -16,9 +18,9 @@ https://app.straas.net/[account_id]/videos/[video_id]
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="640" height="360" src="https://app.straas.net/straas-dev/videos/zKhrsFP6?autoplay=1&loop=1"></iframe>
 ```
 
-In this example, account_id is "straas-dev", video_id is "zKhrsFP6".
+In this example, account_id is **straas-dev**, video_id is **zKhrsFP6**.
 
-Attribute src includes two query parameters：`autoplay` and `loop`. `autoplay` plays the video at the time player is loaded. `loop` play the same vod or next vod in the playlist.
+Attribute `src` includes two query parameters：`autoplay=1` and `loop=1`, that means player will **autoplay** the media at the beginning and **loop** the video after finish playing.
 
 ### Params
 
@@ -44,7 +46,9 @@ https://app.straas.net/[account_id]/playlists/[playlist_id]
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/playlists/v5WchcLs?autoplay=1&loop=1&menu=1"></iframe>
 ```
 
-In this example, attribute src has a new parameter in query: `menu`, which means showing playlist menu when the value is 1.
+In this example, account_id is **straas-dev**, playlist_id is **v5WchcLs**.
+
+Attribute `src` has a parameter in query: `menu=1`, which means player will show the playlist menu.
 
 ### Params
 
@@ -69,6 +73,10 @@ https://app.straas.net/[account_id]/lives/[live_id]
 ```html
 <iframe frameborder="0" allowfullscreen="allowfullscreen" width="940" height="360" src="https://app.straas.net/straas-dev/lives/v5WabcLs?autoplay=1"></iframe>
 ```
+
+In this example, account_id is **straas-dev**, live_id is **v5WchcLs**.
+
+Attribute `src` has a parameter in query: `autoplay=1`, which means player will autoplay the live content page is load.
 
 ### Params
 
