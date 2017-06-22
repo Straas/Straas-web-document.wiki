@@ -5,13 +5,13 @@ Before starting using iframe Embedded Player or SDK Player, you must:
   2. Get StraaS account id and video id.
   3. Take jwt token from your end-user for verifying permission (SDK Player only).
 
-# Stream types
+# Media types
 
-StraaS provides two ways to play stream：[iframe Embedded](#iframe) Player and [SDK Player](#player)
-. Both ways have three types of stream.
+StraaS provides two ways to play a stream：[iframe Embedded Player](#iframe) and [Player SDK](#player)
+. Both ways have three types of media.
 
 * Video：Only single VOD
-* Playlist：A list of VOD playlist
+* Playlist：A list of VODs
 * Live：A live stream
 
 
@@ -19,8 +19,8 @@ StraaS provides two ways to play stream：[iframe Embedded](#iframe) Player and 
 
 ## [iframe Embedded Player](https://github.com/StraaS/web-document/wiki/iframe-Embedded-Player)<a name="iframe"></a>
 
-iframe is a html tag for embedded player, StraaS also support this type. If you don't need any javascript, StraaS iframe embedded player is suitable. StraaS iframe embedded player can't play VOD requiring  payment. If you try to do so, an error throw.
+If you don't need any customized skin, player plugins, or extra interactions, the easiest way to show a StraaS player in your website is embedding our Iframe player in your HTML code. Note that StraaS iframe embedded player do not support media that requires payment, if you need the payment UI to show on top of the player, please use our [Player SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki).
 
-## [SDK Player](https://github.com/StraaS/StraaS-web-player-sdk/wiki)<a name="player"></a>
+## [Player SDK ](https://github.com/StraaS/StraaS-web-player-sdk/wiki)<a name="player"></a>
 
-SDK Player is completed and more powerful for developer to design advanced player. It supports paywall (payment), html events, such as error, video changed event. You should use SDK Player if high customized player is required or paid content. 
+StraaS Player SDK is powerful for developers to design and integrate StraaS player in more advanced scenarios. It supports paywall (payment), player events, customized skins, extra plugins, etc. The player SDK is recommended if a highly customized player or paid content is required.
