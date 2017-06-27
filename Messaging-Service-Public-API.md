@@ -2,7 +2,7 @@
 Besides client side sdks, StraaS messaging service also provides server side api for higher privilege control actions. The server-to-server apis locate in an isolated cluster, which have hostname
 #### Hostname: `https://mgp.straas.net`  
 
-All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)), which you have to provide bear token in request header.
+All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)), which you have to provide bear token in request header.
 
 And currently have following functions: 
 
@@ -10,6 +10,7 @@ And currently have following functions:
 2. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 3. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 4. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
+5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-messages)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -248,3 +249,118 @@ allows to archive recent messages too, archived messages will be kept for a long
     | 401 | Unauthorized | wrong /expired token |
     | 404 | NotFound | chat room not found |
     | 500 | Internal Server Error | |
+
+### [POST] Create Message
+Create a message from server side of some partners, then it would be broadcasted by socket event
+
+- **Method**: POST `/app/messages`
+- **Example**: 
+
+    ```sh
+      curl -H "Content-Type: application/json" \
+      -H "Authorization: Bearer <TOKEN>" -X POST \
+      -d '{
+        "chatroom_name": "<CHATROOM_NAME>",
+        "msg_type": "text",  
+        "text": "some text"
+      }' \
+      <host>/app/messages
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  |  |
+    | `msg_type` |  | `text`(default) or `raw` |  |
+    | `value` |  | `json` type, used in `raw` message | max length of `JSON.stringify(value)` is 2048 |
+    | `text` |  | `string` type, used in `text` message | max length is 300. text would be cropped if it exceeds max length |
+
+ * for text message, new line would be replace by space
+
+    ```js
+      text.replace(/\r?\n|\r/gm, " ")
+    ```
+
+    **E.g.:**
+
+    ```json
+    {
+      "chatroom_name": "straas-test",
+      "msg_type": "text",
+      "text": "this is a text message"
+    }
+    ```
+
+    ```json
+    {
+      "chatroom_name": "straas-test",
+      "msg_type": "raw",
+      "value": {
+        "custom-defined-field": "this is a raw message"
+      }
+    }
+    ```
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `message_id` | unique id of message |  |
+
+    ```json
+    {
+      "message_id": "58104d56b1e769eb00e266fe"
+    } 
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | Not Found| chat not exist |
+    | 429 | Too Many Request| reach rate limit |
+    | 500 | Internal Server Error | |
+
+- **Socket Event**:
+
+    * event `message` for text message
+
+    ```js
+    socket.emit("message", {
+      "id":"5628563d989b73094eb6da25",
+      "category": "SYSTEM",
+      "text": "some text",
+      "createdDate":"2015-10-22T03:21:33.459Z",
+      "creator":{
+        "name": "system",
+        "label": -1
+      }
+    })
+    ```
+
+    * event `raw_data` for raw message
+
+    ```js
+    socket.emit("raw_data", {
+      "id":"5628563d989b73094eb6da25",
+      "category": "SYSTEM",
+      "value": {
+        "aaa": "bbb"
+      },
+      "createdDate":"2015-10-22T03:21:33.459Z",
+      "creator":{
+        "name": "system",
+        "label": -1
+      }
+    })
+    ```
