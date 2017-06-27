@@ -10,7 +10,7 @@ And currently have following functions:
 2. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 3. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 4. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
-5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-messages)
+5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
