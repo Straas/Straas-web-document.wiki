@@ -66,6 +66,10 @@
 * [[GET] Get Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#get-subscription-api)
 * [[POST] Test Subscription API](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#test-subscription-api)
 
+## Sample Code
+* [PHP](https://github.com/StraaS/StraaS-web-document/wiki/Sample-Code#php)
+* [JavaScript](https://github.com/StraaS/StraaS-web-document/wiki/Sample-Code#javascript)
+
 # API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
 * [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
