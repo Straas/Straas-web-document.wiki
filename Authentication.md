@@ -10,7 +10,7 @@ There are several types of applications used in different application roles.
 
 **Server application** represents an account role and is able to generate an [application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) which owns access permissions of app APIs. It is usually used in your server side.
 
-**Mobile application** is used in mobile SDK for both Android and iOS. It allows SDK to generate a [member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) for member APIs access.
+**Mobile application** is used in mobile SDK for both Android and iOS. It allows SDK to grant access to member APIs. If your requirements involve a member system (i.e. your client is a logging user instead of a guest), you can create a [member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) for your member to retrieval more powerful functions such as broadcasting or purchase.
 
 **Browser application** is used in web SDK. Currently, a new browser application is created automatically when the SDK is executed under a new domain name. You may create it yourself to limit the domain access in the future.
 
