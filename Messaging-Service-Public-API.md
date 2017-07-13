@@ -1,16 +1,18 @@
 # Introduction
 Besides client side sdks, StraaS messaging service also provides server side api for higher privilege control actions. The server-to-server apis locate in an isolated cluster, which have hostname
-#### Hostname: `https://mgp.straas.net`  
+#### Hostname: `https://mgp.straas.net`
 
 All the public apis use app token authorization ([how to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-application-token)), which you have to provide bear token in request header.
 
-And currently have following functions: 
+And currently have following functions:
 
 1. [`POST` `/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
 2. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
 3. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 4. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
+6. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
+7. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -18,7 +20,7 @@ Chatroom API could be used to create, update the data of chatrooms.
 ### [POST] Create chatroom
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
 - **Method**: POST `/public-chatroom`
-- **Example**: 
+- **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
@@ -62,7 +64,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     ```json
     {
       "chat_id": "58104d56b1e769eb00e266fe"
-    } 
+    }
     ```
 - **Error Response**:
 
@@ -79,7 +81,7 @@ User API could let you change and update your user data.
 ### [PUT] Create or update manager's role
 Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service))
 - **Method**: PUT `/manager`
-- **Example**: 
+- **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <TOKEN>" -X PUT \
@@ -125,7 +127,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | `ok` |  |  |
 
     ```json
-    {} 
+    {}
     ```
 - **Error Response**:
 
@@ -134,7 +136,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 404 | Not Found | chat/member not found |
-    | 500 | Internal Server Error | | 
+    | 500 | Internal Server Error | |
 
 ## Message API
 Message APIs could let you sync and control related messages.
@@ -142,7 +144,7 @@ Message APIs could let you sync and control related messages.
 Get recently(**within two months**) changed aggregated data of some chats that belong to some account
 
 - **Method**: GET `/sync-aggregated-data`
-- **Example**: 
+- **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" \
@@ -207,7 +209,7 @@ Since get-messages-by-chat API only allow users to retrieve recent messages, for
 allows to archive recent messages too, archived messages will be kept for a long time. End user could retrieve archived messages via our SDK with the archive id.
 
 - **Method**: POST `/archive-msg`
-- **Example**: 
+- **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" \
@@ -254,14 +256,14 @@ allows to archive recent messages too, archived messages will be kept for a long
 Create a message from server side of some partners, then it would be broadcasted by socket event
 
 - **Method**: POST `/app/messages`
-- **Example**: 
+- **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" \
       -H "Authorization: Bearer <TOKEN>" -X POST \
       -d '{
         "chatroom_name": "<CHATROOM_NAME>",
-        "msg_type": "text",  
+        "msg_type": "text",
         "text": "some text"
       }' \
       <host>/app/messages
@@ -319,7 +321,7 @@ Create a message from server side of some partners, then it would be broadcasted
     ```json
     {
       "message_id": "58104d56b1e769eb00e266fe"
-    } 
+    }
     ```
 - **Error Response**:
 
@@ -364,3 +366,145 @@ Create a message from server side of some partners, then it would be broadcasted
       }
     })
     ```
+
+## Chat Metadata API
+Chat Metadata API could be used to get and set chat metadata of chatrooms.
+
+### [POST] Chat Metadata
+
+Set a metadata key-value pair to a chatroom
+
+- **Method**: POST `/chat/meta`
+- **Example**:
+
+    ```sh
+      curl -X POST \
+      -H "Content-Type: application/json" \
+      -H "Authorization: Bearer <APP_TOKEN>" \
+      https://mgp.straas.net/chat/meta \
+      -d '{
+        "chatroom_name": "testChatRoomName",
+        "key": "some_key",
+        "value": {"aaa": 10, "bbb": 5},
+        "broadcast": true
+      }`
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  |  |
+    | `key` | v | key of a metadatda pair | max size is 30 bytes and key names cannot start with underscore |
+    | `value` | v | value of metadata pair | value must be a valid JSON, the max size of broadcasting metadata is `1k` and none-broadcasting is `4k` |
+    | `broadcast` | v | indicate metadata is broadcasting or not | |
+
+- **Response**:
+
+    **200**
+
+    ```json
+    {}
+    ```
+
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 403 | Forbidden | operation is not allowed |
+    | 404 | Not Found | chat room not found |
+    | 500 | Internal Server Error | |
+
+- **Remark**:
+
+    Each chatroom is allowed to store 100 different metadata keys, setting more than 100 keys will lead to Forbidden(403) response
+
+
+### [GET] Chat Metadata
+
+Query metadata key-value pairs of a chatroom
+
+- **Method**: GET `/chat/meta`
+- **Example**:
+
+    ```sh
+      curl \
+      -H "Authorization: Bearer <APP_TOKEN>" \
+      "https://mgp.straas.net/chat/meta?chatroom_name=testChatRoomName&keys[]=aaa&keys[]=bbb"
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  |  |
+    | keys | | array contains keys to query | query all keys associated to the chatroom if not specified |
+
+- **Response**:
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `meta` | array of Model Meta |  |
+
+    | Name | Meaning |
+    |---|---|
+    | scope | scope of metadata | now scope is always `chat` |
+    | key | key of a metadata pair | please note that `scope` + `key` is unique in a chatroom |
+    | value | value of a metadata pair | |
+    | broadcast | broadcasting or not | |
+
+    ```json
+    {
+      "meta": [
+        {
+          "scope": "chat",
+          "key": "aaa",
+          "value": {"a":10},
+          "broadcast": true
+        },
+        {
+          "scope": "chat",
+          "key": "aaa",
+          "value": [4, 5, 6, 7],
+          "broadcast": false
+        },
+        {
+          "scope": "chat",
+          "key": "bbb",
+          "value": null,
+          "broadcast": true
+        }
+      ]
+    }
+    ```
+
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | Not Found | chat room not found |
+    | 500 | Internal Server Error | |
+
+- **Remark**:
+
+    When keys are given, API only responses with existed keys, even no keys were found at all
