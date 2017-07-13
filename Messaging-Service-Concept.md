@@ -33,6 +33,21 @@ In summary, the properties are in following table.
 |Input Rate|medium|low|high|
 |Received Rate|medium|low|constant|
 
+## Chat Metadata
+
+Messaging service provides metadata API for you to store arbitrary data associated to a chat room. For example, you could
+store detail profile of the chat room owner. Metadata is stored in key and JSON value pairs, it could be retrieved through messaging SDK and server-side API.
+
+There are 2 types of metadata, broadcasting and none-broadcasting:
+Any changes of broadcasting metadata will be synchronized to clients immediately through messaging SDK. None-broadcasting metadata needs to be query manually and accept lower change frequency, but it can carry much larger data.
+
+In summary, the properties are in following table.
+
+|   |broadcast|none-broadcast|
+|---|---|---|
+|Retrieving|Active server push|Manual query|
+|Transporting Size|1024|4096|
+|Change Rate|high|low|
 
 ## Roles of Messaging Service
 To provide different management privileges for different users, we offer `role` to define the preset of privilege. 
@@ -59,6 +74,7 @@ Note that, only NORMAL user could be blocked/un-blocked
 |NORMAL(member)|O|O|X|X|X|X|
 |NORMAL(guest)|O|X|X|X|X|X|
 |BLOCKED|X|X|X|X|X|X|
+
 #### Chat Operations
 |   |change chatWriteMode|
 |---|---|
@@ -69,3 +85,12 @@ Note that, only NORMAL user could be blocked/un-blocked
 |NORMAL(guest)|X|
 |BLOCKED|X|
 
+#### Chat Meta Operations
+|   |Set|
+|---|---|
+|LOCAL_MANAGER|O|
+|MASTER|O|
+|MODERATOR|O|
+|NORMAL(member)|X|
+|NORMAL(guest)|X|
+|BLOCKED|X|
