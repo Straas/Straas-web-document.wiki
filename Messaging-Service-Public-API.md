@@ -409,7 +409,7 @@ Set a metadata key-value pair to a chatroom
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
     | `chatroom_name` | v |  |  |
-    | `key` | v | key of a metadatda pair | max size is 30 bytes and key names cannot start with underscore |
+    | `key` | v | key of a metadatda pair |  key must be UTF-8 encoded, can be a maximum of 30 bytes, and cannot contain ., $, #, [, ], /, or ASCII control characters 0-31 or 127 and key names cannot start with underscore |
     | `value` | v | value of metadata pair | value must be a valid JSON, the max size of broadcasting metadata is `1k` and none-broadcasting is `4k` |
     | `broadcast` | v | indicate metadata is broadcasting or not | |
 
