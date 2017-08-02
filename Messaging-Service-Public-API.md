@@ -79,7 +79,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
 - **Rate Limit**:
 
     | Type | Limit |
-    | --- | --- | --- |
+    | --- | --- | 
     | Broadcast | 1 request per second per chatroom |
     | None-broadcast | 1 request per 30 seconds per chatroom |
 
