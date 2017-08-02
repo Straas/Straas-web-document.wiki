@@ -73,7 +73,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 409 | Conflict | chat existed |
-    | 429 | Too Man Request | hit rate limit |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 - **Rate Limit**:
@@ -144,7 +144,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 404 | Not Found | chat/member not found |
-    | 429 | Too Man Request | hit rate limit |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 ## Message API
@@ -209,7 +209,7 @@ Get recently(**within two months**) changed aggregated data of some chats that b
     | --- | --- | --- |
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
-    | 429 | Too Man Request | hit rate limit |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 
@@ -259,8 +259,8 @@ allows to archive recent messages too, archived messages will be kept for a long
     | --- | --- | --- |
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
-    | 404 | NotFound | chat room not found |
-    | 429 | Too Man Request | hit rate limit |
+    | 404 | Not Found | chat room not found |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 ### [POST] Create Message
@@ -436,7 +436,7 @@ Set a metadata key-value pair to a chatroom
     | 401 | Unauthorized | wrong /expired token |
     | 403 | Forbidden | operation is not allowed |
     | 404 | Not Found | chat room not found |
-    | 429 | Too Man Request | hit rate limit |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 - **Remark**:
@@ -515,7 +515,7 @@ Query metadata key-value pairs of a chatroom
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 404 | Not Found | chat room not found |
-    | 429 | Too Man Request | hit rate limit |
+    | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 - **Rate Limit**:
