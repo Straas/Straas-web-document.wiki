@@ -31,7 +31,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 - **Curl Example**: 
 
 ```sh
-curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X PUT \
+curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X PUT \
       -d '{"validation":"straasVal", "destination_url": "https://straas.io"}' \
       https://webhook.straas.net/v1/subscriptions/stream
 ```
@@ -95,7 +95,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 - **Curl Example**: 
 
 ```sh
-curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X DELETE \
+curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X DELETE \
       https://webhook.straas.net/v1/subscriptions/stream
 ```
 
@@ -142,7 +142,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>"
 - **Curl Example**: 
 
 ```sh
-curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q"
+curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>"
       https://webhook.straas.net/v1/subscriptions/stream
 ```
 
@@ -211,7 +211,7 @@ curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" 
 - **Curl Example**: 
 
 ```sh
-curl -H "Content-Type: application/json" -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhcHBfaWQiOjUsImFjY291bnRfaWQiOiJjbGF4IiwiZXhwIjoxNDk3NTAwOTM2fQ.vo5Hext55K4S5JuyUsj5pakxNvF1VIiNvez-TONoZ0Q" -X POST \
+curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
       -d '{"payload": {"test": 123456} }' \
       https://webhook.straas.net/v1/test/stream
 ```
@@ -345,11 +345,11 @@ The body as below is an example which `POST` to your destination url when porn v
 
 - **TAG**:
 
-| TAG | meaning | tupu results |
-| --- | --- | --- |
-| porn | porn | 54bcfc6c329af61034f7c2fc: 0 |
-| sexy | sexy | 54bcfc6c329af61034f7c2fc: 1 |
-| advertising | advertising | 56a8645b0c800bff40990cf1: 3 |
+| TAG | meaning |
+| --- | --- |
+| porn | porn |
+| sexy | sexy |
+| advertising | advertising |
 
 - **RATE**:
 
