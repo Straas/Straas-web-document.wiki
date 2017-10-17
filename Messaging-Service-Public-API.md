@@ -13,7 +13,7 @@ And currently have following functions:
 5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
 6. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
 7. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
-8. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#add-member-to-chatroom)
+8. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-member-to-chatroom)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
