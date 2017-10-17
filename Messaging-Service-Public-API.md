@@ -13,6 +13,7 @@ And currently have following functions:
 5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
 6. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
 7. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
+8. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#add-member-to-chatroom)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -39,7 +40,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
 
-- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
+- **Request Body**: `application/json`
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
@@ -108,7 +109,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
 
-- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
+- **Request Body**: `application/json`
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
@@ -286,7 +287,7 @@ Create a message from server side of some partners, then it would be broadcasted
     |---|---|---|---|
     |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
 
-- **Request Body**: `application/x-www-form-urlencoded` or `application/json`
+- **Request Body**: `application/json`
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
@@ -525,3 +526,53 @@ Query metadata key-value pairs of a chatroom
 - **Remark**:
 
     When keys are given, API only responses with existed keys, even no keys were found at all
+
+### [POST] Add member to chatroom
+
+Add an existed member to a chatroom.
+
+- **Method**: POST `/chat-user`
+- **Example**:
+
+    ```sh
+      curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
+      -d '{
+        "chatroom_name":"<CHATROOM_NAME>",
+        "member_id":"<MEMBER_ID>",
+        "role":"NORMAL"
+      }' \
+      <host>/chat-user
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  |  |
+    | `member_id` | v |  | the member must be created by CMS create member API |
+    | `role` | v | role of the member in the chatroom | (MASTER|MODERATOR|LOCAL_MANAGER|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
+
+- **Response**:
+
+    **200**
+
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | Not Found | chatroom not found or member not found |
+    | 409 | Conflict | chat existed |
+    | 429 | Too Many Request | hit rate limit |
+    | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    10 requests per second
