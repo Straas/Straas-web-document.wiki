@@ -66,14 +66,14 @@ Following tables provide an overview of the `role-privilege` mappings.
 Note that, only NORMAL user could be blocked/un-blocked
 
 #### Message Operations
-|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|
-|---|---|---|---|---|---|---|
-|LOCAL_MANAGER|O|O|O|O|O|O|
-|MASTER|O|O|O|O|O|O|
-|MODERATOR|O|O|O|O|O|O|
-|NORMAL(member)|O|O|X|X|X|X|
-|NORMAL(guest)|O|X|X|X|X|X|
-|BLOCKED|X|X|X|X|X|X|
+|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|pin/unpin message|
+|---|---|---|---|---|---|---|---|
+|LOCAL_MANAGER|O|O|O|O|O|O|O|
+|MASTER|O|O|O|O|O|O|O|
+|MODERATOR|O|O|O|O|O|O|O|
+|NORMAL(member)|O|O|X|X|X|X|X|
+|NORMAL(guest)|O|X|X|X|X|X|X|
+|BLOCKED|X|X|X|X|X|X|X|
 
 #### Chat Operations
 |   |change chatWriteMode|
