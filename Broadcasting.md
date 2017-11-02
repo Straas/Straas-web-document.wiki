@@ -23,7 +23,7 @@ You need only a single API call to start broadcasting.
 ### Getting Started
 
 - Prepare MediaStream using WebAPI `MediaDevices.getUserMedia()`.
- - **Note:** Now we only support stream of 720p video w/ audio.
+    - **Note:** Now we only support stream of 720p video w/ audio.
 
 ```js
 let stream;
@@ -41,7 +41,7 @@ navigator.mediaDevices.getUserMedia({
 ```
 
 - Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
- - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
+    - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
 
 ```js
 let peerConn = new RTCPeerConnection({
