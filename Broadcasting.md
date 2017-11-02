@@ -62,7 +62,7 @@ peerConn.onicecandidate = function (event) {
    iceCandidates += ('a=' + event.candidate.candidate + '\r\n');
   } else {
     console.log('ICE gathering has finished');
-    startBroadcasting(); // Will define later
+    startBroadcasting(); // Will be defined later
   }
 };
 
