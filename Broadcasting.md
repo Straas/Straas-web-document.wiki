@@ -15,6 +15,7 @@ You need only a single API call to start broadcasting.
 ### Prerequisite
 
 - Acquire stream key of the live event, via StraaS CMS portal or StraaS CMS API.
+    - [CMS API Create Live](https://straas.github.io/StraaS-web-document/#live-create-live)
 - Acquire TRUN server credential information of the live event, via StraaS CMS API.
 
 ### Getting Started
@@ -104,7 +105,7 @@ function startBroadcasting() {
 ```
 
 - Now all set! You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
- - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
+    - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
 
 ```js
 peerConn.oniceconnectionstatechange = function(event) {
