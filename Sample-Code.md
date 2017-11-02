@@ -49,6 +49,17 @@ curl_close ($ch);
     <script type="text/javascript" src="https://unpkg.com/axios/dist/axios.min.js"></script>
     <script type="text/javascript">
       const streamKey = 'replace_with_your_stream_key_here';
+      const peerConnConfig = {
+        iceServers: [
+          // replace with TURN server credential info returned from CMS API
+          {
+            urls: ['turn:1.2.3.4?transport=tcp'],
+            username: '1509677133:foobar',
+            credential: 'foobarcredential'
+          }
+        ],
+        iceTransportPolicy: 'relay',
+      };
       const gumConstraints = {
         audio: true,
         video: {
@@ -58,17 +69,8 @@ curl_close ($ch);
       };
 
       let peerConn = new RTCPeerConnection(
+        peerConnConfig,
         {
-          iceServers: [
-            // replace with TURN server credential info returned from CMS API
-            {
-              urls: ['turn:1.2.3.4?transport=tcp'],
-              username: '1509677133:foobar',
-              credential: 'foobarcredential'
-            }
-          ],
-          iceTransportPolicy: 'relay',
-        }, {
           optional: [{'DtlsSrtpKeyAgreement': false}]
         }
       );
