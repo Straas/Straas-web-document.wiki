@@ -14,7 +14,8 @@ You need only a single API call to start broadcasting.
 
 ### Prerequisite
 
-- Acquire stream key of the live event, via StraaS CMS portal or StraaS APIs.
+- Acquire stream key of the live event, via StraaS CMS portal or StraaS CMS API.
+- Acquire TRUN server credential information of the live event, via StraaS CMS API.
 
 ### Getting Started
 
@@ -41,7 +42,15 @@ navigator.mediaDevices.getUserMedia({
 
 ```js
 let peerConn = new RTCPeerConnection({
-  iceServers: [{url: "stun:stun.l.google.com:19302"}]
+  iceServers: [
+    // replace with TURN server credential info returned from CMS API
+    {
+      urls: ['turn:1.2.3.4?transport=tcp'],
+      username: '1509677133:foobar',
+      credential: 'foobarcredential'
+    }
+  ],
+  iceTransportPolicy: 'relay',
 }, {
   optional: [{'DtlsSrtpKeyAgreement': false}]
 });
