@@ -131,6 +131,8 @@ function stopBroadcasting() {
 }
 ```
 
+### [Sample Code](https://github.com/StraaS/StraaS-web-document/wiki/Sample-Code#webrtc-broadcasting-sample)
+
 ### API Reference
 
 - API Host: `rtc-middleware.straas.io`
