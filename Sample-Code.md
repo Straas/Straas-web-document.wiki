@@ -59,7 +59,15 @@ curl_close ($ch);
 
       let peerConn = new RTCPeerConnection(
         {
-          iceServers: [{urls: ['stun:stun.l.google.com:19302']}]
+          iceServers: [
+            // replace with TURN server credential info returned from CMS API
+            {
+              urls: ['turn:1.2.3.4?transport=tcp'],
+              username: '1509677133:foobar',
+              credential: 'foobarcredential'
+            }
+          ],
+          iceTransportPolicy: 'relay',
         }, {
           optional: [{'DtlsSrtpKeyAgreement': false}]
         }
@@ -90,10 +98,14 @@ curl_close ($ch);
           });
       };
       peerConn.oniceconnectionstatechange = function (event) {
-        if (peerConn.iceconnectionstate === 'failed' ||
-            peerConn.iceconnectionstate === 'closed') {
+        if (!peerConn) {
+          return;
+        }
+
+        if (peerConn.iceConnectionState === 'failed' ||
+            peerConn.iceConnectionState === 'closed') {
           // peer connection encountered some errors.
-          callStopBroadcastingAPI();
+          terminate();
         }
       };
 
@@ -111,6 +123,18 @@ curl_close ($ch);
       }
 
       function terminate() {
+        if (!peerConn) {
+          return;
+        }
+
+        for (const stream of peerConn.getLocalStreams()) {
+          for (const track of stream.getTracks()) {
+            track.stop();
+          }
+        }
+        peerConn.close();
+        peerConn = null;
+
         return callStopBroadcastingAPI();
       }
 
