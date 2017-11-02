@@ -18,6 +18,7 @@ You need only a single API call to start broadcasting.
 - Acquire stream key of the live event, via StraaS CMS portal or StraaS CMS API.
     - [CMS API Create Live](https://straas.github.io/StraaS-web-document/#live-create-live)
 - Acquire TRUN server credential information of the live event, via StraaS CMS API.
+    - [CMS API Get Live WebRTC TURN](https://straas.github.io/StraaS-web-document/#live-get-live-s-webrtc-turn-credential)
 
 ### Getting Started
 
