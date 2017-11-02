@@ -26,15 +26,15 @@ You need only a single API call to start broadcasting.
 let stream;
 
 navigator.mediaDevices.getUserMedia({
-  audio: true,
-  video: {
-    width: { min: 1280 },
-    height: { min: 720 },
-  }
-})
-.then(mediaStream => {
-  stream = mediaStream;
-});
+    audio: true,
+    video: {
+      width: { min: 1280 },
+      height: { min: 720 },
+    }
+  })
+  .then(mediaStream => {
+    stream = mediaStream;
+  });
 ```
 
 - Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
@@ -59,7 +59,7 @@ let offerSDP;
 
 peerConn.onicecandidate = function (event) {
   if (event.candidate) {
-   iceCandidates += ('a=' + event.candidate.candidate + '\r\n');
+    iceCandidates += ('a=' + event.candidate.candidate + '\r\n');
   } else {
     console.log('ICE gathering has finished');
     startBroadcasting(); // Will be defined later
@@ -68,10 +68,10 @@ peerConn.onicecandidate = function (event) {
 
 peerConn.addStream(stream);
 peerConn.createOffer()
-.then(offer => {
-  offerSDP = offer.sdp;
-  return peerConn.setLocalDescription(offer);
-});
+  .then(offer => {
+    offerSDP = offer.sdp;
+    return peerConn.setLocalDescription(offer);
+  });
 ```
 
 - Call API `POST /broadcasts/webrtc` when ICE gathering has finished, and set remote description from the API response.
@@ -88,18 +88,18 @@ function startBroadcasting() {
 
   // Replace your HTTP request function here
   httpRequest('POST', path, headers, body)
-  .then(responseText => {
-    let response = JSON.parse(responseText);
-    let remoteDesc = new RTCSessionDescription({type: 'answer', sdp: response.sdp});
+    .then(responseText => {
+      let response = JSON.parse(responseText);
+      let remoteDesc = new RTCSessionDescription({type: 'answer', sdp: response.sdp});
 
-    remoteCandidates = response.remoteCandidates;
-    return peerConn.setRemoteDescription(remoteDesc);
-  })
-  .then(() => {
-    for (let candidate of remoteCandidates) {
-      peerConn.addIceCandidate(new RTCIceCandidate({candidate: candidate}));
-    }
-  });
+      remoteCandidates = response.remoteCandidates;
+      return peerConn.setRemoteDescription(remoteDesc);
+    })
+    .then(() => {
+      for (let candidate of remoteCandidates) {
+        peerConn.addIceCandidate(new RTCIceCandidate({candidate: candidate}));
+      }
+    });
 }
 ```
 
