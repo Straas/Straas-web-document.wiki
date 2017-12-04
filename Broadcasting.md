@@ -42,6 +42,7 @@ navigator.mediaDevices.getUserMedia({
 
 - Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
     - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
+    - In this example, video bitrate is limited to 1000 Kbps to get a reliable stream. You could choose your own bitrate setting, or remove the limitation which means the bitrate limit is controlled by browsers.
 
 ```js
 let peerConn = new RTCPeerConnection({
@@ -72,9 +73,16 @@ peerConn.onicecandidate = function (event) {
 peerConn.addStream(stream);
 peerConn.createOffer()
   .then(offer => {
+    const videoBitrateKbps = 1000;
+    offer.sdp = setVideoBitrate(offer.sdp, videoBitrateKbps);
     offerSDP = offer.sdp;
     return peerConn.setLocalDescription(offer);
   });
+
+// SDP modification
+function setVideoBitrate(sdp, bitrateKbps) {
+  return sdp.replace(/a=mid:video\r\n/g, 'a=mid:video\r\nb=AS:' + bitrateKbps + '\r\n');
+}
 ```
 
 - Call API `POST /broadcasts/webrtc` when ICE gathering has finished, and set remote description from the API response.
