@@ -22,6 +22,8 @@ You need only a single API call to start broadcasting.
 
 ### Getting Started
 
+#### Stream
+
 - Prepare MediaStream using WebAPI `MediaDevices.getUserMedia()`.
     - **Note:** Now we only support stream of 720p video w/ audio.
 
@@ -39,6 +41,7 @@ navigator.mediaDevices.getUserMedia({
     stream = mediaStream;
   });
 ```
+#### RTCPeerConnection and SDP
 
 - Prepare RTCPeerConnection, and set `onicecandidate` event handler to retrieve ICE candidate information.
     - **Note:** Now we do not support `DtlsSrtpKeyAgreement`.
@@ -85,6 +88,8 @@ function setVideoBitrate(sdp, bitrateKbps) {
 }
 ```
 
+#### StraaS API
+
 - Call API `POST /broadcasts/webrtc` when ICE gathering has finished, and set remote description from the API response.
 
 ```js
@@ -114,18 +119,6 @@ function startBroadcasting() {
 }
 ```
 
-- Now all set! You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
-    - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
-
-```js
-peerConn.oniceconnectionstatechange = function(event) {
-  if (peerConn.iceconnectionstate === "failed" ||
-      peerConn.iceconnectionstate === "closed") {
-    // peer connection encountered some errors.
-    stopBroadcasting();
-};
-```
-
 - To stop broadcasting, call API `DELETE /broadcasts/webrtc`.
 
 ```js
@@ -139,6 +132,20 @@ function stopBroadcasting() {
   // Replace your HTTP request function here
   httpRequest('DELETE', path, headers, body);
 }
+```
+
+#### Connection State Events
+
+- You can listen to RTCPeerConnection `oniceconnectionstatechange` event to get the streaming status.
+    - [WebAPI Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/oniceconnectionstatechange)
+
+```js
+peerConn.oniceconnectionstatechange = function(event) {
+  if (peerConn.iceconnectionstate === "failed" ||
+      peerConn.iceconnectionstate === "closed") {
+    // peer connection encountered some errors.
+    stopBroadcasting();
+};
 ```
 
 ### [Sample Code](https://github.com/StraaS/StraaS-web-document/wiki/Sample-Code#webrtc-broadcasting-sample)
