@@ -67,6 +67,7 @@ curl_close ($ch);
           height: { min: 720 },
         }
       };
+      const videoBitrateKbps = 1000;
 
       let peerConn = new RTCPeerConnection(
         peerConnConfig,
@@ -119,6 +120,7 @@ curl_close ($ch);
             return peerConn.createOffer();
           })
           .then((offer) => {
+            offer.sdp = setVideoBitrate(offer.sdp, videoBitrateKbps);
             offerSDP = offer.sdp;
             return peerConn.setLocalDescription(offer);
           });
@@ -138,6 +140,11 @@ curl_close ($ch);
         peerConn = null;
 
         return callStopBroadcastingAPI();
+      }
+
+      // SDP modification
+      function setVideoBitrate(sdp, bitrateKbps) {
+        return sdp.replace(/a=mid:video\r\n/g, 'a=mid:video\r\nb=AS:' + bitrateKbps + '\r\n');
       }
 
       // StraaS WebRTC Broadcasting APIs
