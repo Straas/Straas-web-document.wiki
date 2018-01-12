@@ -100,6 +100,13 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | [data.play_uu] | integer | Number of distinct users who ever played the media (Live or VOD) |
 | [data.play_duration] | integer | Total play time of the media (LIve or VOD) in seconds |
 
+### Remark
+
+| Item | Description |
+| --- | --- |
+| Data point interval | 1 Day |
+| Update interval | 15 minutes |
+
 ### Status
 
 ```
@@ -181,6 +188,13 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | [data.mode] | string | media mode, "vod" or "live" |
 | [data.value] | integer | number of page views |
 
+### Remark
+
+| Item | Description |
+| --- | --- |
+| Data point interval | N/A, hit count is cumulated data |
+| Update interval | 1 minutes |
+
 ### Status
 
 ```
@@ -250,6 +264,13 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | [data.account] | string | user account |
 | [data.media] | string | live ID or VOD ID |
 | [data.value] | integer | number of page views |
+
+### Remark
+
+| Item | Description |
+| --- | --- |
+| Data point interval | 1 minutes |
+| Update interval | 1 minutes |
 
 ### Status
 
