@@ -192,7 +192,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 
 | Item | Description |
 | --- | --- |
-| Data point interval | N/A, hit count is cumulated data |
+| Data point interval | N/A, hit count is accumulated data |
 | Update interval | 1 minutes |
 
 ### Status
