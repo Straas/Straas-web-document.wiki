@@ -10,7 +10,7 @@ There are several types of applications used in different application roles.
 
 **Server application** represents an account role and is able to generate an [application token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) which owns access permissions of app APIs. It is usually used in your server side.
 
-**Mobile application** is used in mobile SDK for both Android and iOS. It allows SDK to grant access to member APIs. If your requirements involve a member system (i.e. your client is a logging user instead of a guest), you can create a [member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) for your member to retrieval more powerful functions such as broadcasting.
+**Mobile application** is used in mobile SDK for both Android and iOS. It allows SDK to grant access to StraaS service. If your requirements involve a member system (i.e. your client is a logging user instead of a guest), you can create a [member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#access-tokens) for your member to retrieval more powerful functions such as broadcasting.
 
 **Browser application** is used in web SDK. Currently, a new browser application is created automatically when the SDK is executed under a new domain name. You may create it yourself to limit the domain access in the future.
 
@@ -19,18 +19,14 @@ After creating a server application, you will obtain a `client_id` and a `client
 For mobile app developers, please refer to [Android authentication](https://github.com/StraaS/StraaS-android-sdk-sample/wiki/SDK-Credential#get-client-id) and [iOS authentication](https://github.com/StraaS/StraaS-iOS-sdk/wiki/SDK-Configuration#configure-your-application) to learn how to create a mobile application for credential settings and also learn how to integrate StraaS SDK into your mobile app.
 
 ## Access tokens
-There are two kinds of StraaS's APIs, app APIs and member APIs,
-indicating different roles and privileges. You need different types of access tokens
-to access these two types of APIs.
+There are two kinds of access tokens, app tokens and member tokens, indicating different roles and privileges.
 
 **Application token** grants access to app APIs, which are used
 to access the assets including videos, playlists, monetization settings and 
 the member’s data under a specific StraaS account. Most actions can be achieved
 by app APIs.
 
-**Member token** represents access to member APIs, which are in charge
-of access control of end users (i.e. audiences). Members can only access their
-own assets such as a paid video or a public playlist by member tokens.
+**Member token** represents the privileges of a StraaS login user who is also in your member system. StraaS members can access their own assets such as a paid video or a public playlist with member tokens by StraaS SDK. 
 
 **NOTE that for security reason, each token will be expired 24 hours after created. Please implement the related cache to improve the performance**
 
@@ -75,7 +71,7 @@ A success response will look like this:
 
 ## Make authenticated API requests
 Once you get the token, you can add the following header to your request to make an authenticated
-request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the app token(for app APIs) or the member token(for member APIs).
+request: `Authorization: Bearer <YOUR_TOKEN>`. The `<YOUR_TOKEN>` is the value of the app token(for app APIs).
 
 Example:
 ```
