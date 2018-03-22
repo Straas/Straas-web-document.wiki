@@ -88,7 +88,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
 User API could let you change and update your user data.
 
 ### [PUT] Create or update manager's role
-Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service)) Please note that the member must be added into the chatroom before you can change his privilege, more details here.
+Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service)) Please note that the member must be added into the chatroom before you can change his privilege, more details [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-member-to-chatroom).
 - **Method**: PUT `/manager`
 - **Example**:
 
@@ -527,7 +527,7 @@ Query metadata key-value pairs of a chatroom
 
     When keys are given, API only responses with existed keys, even no keys were found at all
 
-### [POST] Add member to chatroom
+### [POST] Add a member into chatroom
 
 Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically connecting a member ID with a chatroom for further account manipulation, e.g. promoting as a chatroom manager. The member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line61) for more details.
 
