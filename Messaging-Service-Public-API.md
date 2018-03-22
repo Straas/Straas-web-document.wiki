@@ -529,7 +529,7 @@ Query metadata key-value pairs of a chatroom
 
 ### [POST] Add member to chatroom
 
-Add an existed member to a chatroom.
+Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically connects a member id with a chatroom for further account manipulation. The member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line61) for more details.
 
 - **Method**: POST `/chat-user`
 - **Example**:
