@@ -1,4 +1,4 @@
-
+The Viewing Logs APIs provide different kinds of viewing logs.
 
 <!-- TOC -->
 
