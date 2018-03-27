@@ -1,4 +1,4 @@
-The Video Viewing Logs API provides data synchronization of media statistics from StraaS to your site.
+
 
 <!-- TOC -->
 
