@@ -1,11 +1,11 @@
-The Viewing Logs API provides data synchronization of media statistics from StraaS to your site.
+The Video Viewing Logs API provides data synchronization of media statistics from StraaS to your site.
 
 <!-- TOC -->
 
 - [Definitions](#definitions)
 - [Concept](#concept)
 - [Authentication](#authentication)
-- [Viewing logs](#viewing-logs)
+- [Video Viewing logs](#video-viewing-logs)
   - [Endpoint](#endpoint)
   - [Request Headers](#request-headers)
   - [Request Parameters](#request-parameters)
@@ -28,7 +28,7 @@ Straas calculates viewing logs data of yesterday at 01:00 UTC everyday.
 
 These APIs are authenticated through an **application token**. Knowing how to create and get an **application token** please refer [application token document](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token).
 
-## Viewing logs
+## Video Viewing logs
 
 This API provides viewing logs of **daily** statistics of VOD.
 
@@ -87,13 +87,13 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 ```bash
 curl -X GET \
   -H "Authorization: Bearer <YOUR_TOKEN>" \
-  "https://app.straas.net/api/v1/app/viewing_logs?account=aaa&uid=uuu&start=2018-03-27T00:00:00.000Z&end=2018-03-28T00:00:00.000Z"
+  "https://app.straas.net/api/v1/app/members/uuu/video_viewing_logs?start_time=2018-03-27T00:00:00.000Z&end_time=2018-03-28T00:00:00.000Z"
 
 HTTP/1.1 200 OK
-Link: <https://app.straas.net/api/v1/app/viewing_logs?account=aaa&uid=uuu&start=2018-03-27T00:00:00.000Z&end=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="first",
-  <https://app.straas.net/api/v1/app/viewing_logs?account=aaa&uid=uuu&start=2018-03-27T00:00:00.000Z&end=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="last",
-  <https://app.straas.net/api/v1/app/viewing_logs?account=aaa&uid=uuu&start=2018-03-27T00:00:00.000Z&end=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="next",
-  <https://app.straas.net/api/v1/app/viewing_logs?account=aaa&uid=uuu&start=2018-03-27T00:00:00.000Z&end=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="prev"
+Link: <https://app.straas.net/api/v1/app/members/uuu/video_viewing_logs?start_time=2018-03-27T00:00:00.000Z&end_time=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="first",
+  <https://app.straas.net/api/v1/app/members/uuu/video_viewing_logs?start_time=2018-03-27T00:00:00.000Z&end_time=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="last",
+  <https://app.straas.net/api/v1/app/members/uuu/video_viewing_logs?start_time=2018-03-27T00:00:00.000Z&end_time=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="next",
+  <https://app.straas.net/api/v1/app/members/uuu/video_viewing_logs?start_time=2018-03-27T00:00:00.000Z&end_time=2018-03-28T00:00:00.000Z&per_page=100&page=1>; rel="prev"
 Total: 3
 Page: 1
 Per-Page: 100
