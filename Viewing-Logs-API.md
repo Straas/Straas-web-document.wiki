@@ -49,7 +49,7 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 
 | Field | Required | Description |
 | --- | --- | --- |
-| id | O | member id |
+| id | O | member ID |
 | start_time | O | start time in query, iso8601 format |
 | end_time | O | end time in query, iso8601 format |
 | page | X | pagination, which page is it? default is 1 |
@@ -70,9 +70,8 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 | Field | Type | Description |
 | --- | --- | --- |
 | data | array | viewing log data |
-| [data.account] | string | customer account |
-| [data.uid] | string | user ID |
-| [data.media] | string | vod ID |
+| [data.member_id] | string | member ID |
+| [data.video_id] | string | vod ID |
 | [data.viewed_start] | string | iso8601 format |
 | [data.viewed_end] | string | iso8601 format |
 * ordered by `viewed_start asc`
