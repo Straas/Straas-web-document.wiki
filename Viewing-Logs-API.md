@@ -35,7 +35,7 @@ This API provides viewing logs of **daily** statistics of VOD.
 ### Endpoint
 
 ```
-GET https://app.straas.net/api/v1/app/viewing_logs
+GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 ```
 
 ### Request Headers
@@ -49,13 +49,12 @@ GET https://app.straas.net/api/v1/app/viewing_logs
 
 | Field | Required | Description |
 | --- | --- | --- |
-| account | O | customer account |
-| uid | O | user ID in account |
-| start | O | start time in query, iso8601 format |
-| end | O | end time in query, iso8601 format |
+| id | O | member id |
+| start_time | O | start time in query, iso8601 format |
+| end_time | O | end time in query, iso8601 format |
 | page | X | pagination, which page is it? default is 1 |
 | per_page | X | pagination, how many data in one page? default is 100 |
-* difference of `end` and `start` must smaller than one month
+* difference of `end_time` and `start_time` must smaller than one month
 
 ### Response Headers
 
