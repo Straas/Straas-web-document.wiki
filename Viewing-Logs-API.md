@@ -50,12 +50,12 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 | Field | Required | Description |
 | --- | --- | --- |
 | id | O | member ID |
-| start_time | O | start time in query, iso8601 format |
-| end_time | O | end time in query, iso8601 format |
+| start_time | O | start time in query, iso8601 format, day unit |
+| end_time | O | end time in query, iso8601 format, day unit |
 | page | X | pagination, which page is it? default is 1 |
 | per_page | X | pagination, how many data in one page? default is 100 |
 * difference of `end_time` and `start_time` must smaller than one month
-* note that, `start_time` and `end_time` would be truncated to day unit
+* note that, `start_time` and `end_time` would be truncated to day unit. e.g. `2018-03-27T03:12:14.457Z` => `2018-03-27T00:00:00.000Z`
 
 ### Response Headers
 
