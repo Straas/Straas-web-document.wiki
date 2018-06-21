@@ -1,5 +1,7 @@
 ## WebRTC in Browser
 
+This feature is **DEPRECATED**. Please contact StraaS team for more information.
+
 ### Overview
 
 StraaS provides a set of APIs for browsers to broadcast, utilizing WebRTC WebAPIs.
