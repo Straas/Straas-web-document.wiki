@@ -44,7 +44,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
 
     **E.g.:**
 
@@ -114,7 +114,7 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
     | `member_id` | v |  |  |
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
     | `role` | v |  | enum: `LOCAL_MANAGER`, `NORMAL` |
 
     **E.g.:**
@@ -291,7 +291,7 @@ Create a message from server side of some partners, then it would be broadcasted
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
     | `msg_type` |  | `text`(default) or `raw` |  |
     | `value` |  | `json` type, used in `raw` message | max length of `JSON.stringify(value)` is 2048 |
     | `text` |  | `string` type, used in `text` message | max length is 300. text would be cropped if it exceeds max length |
@@ -416,7 +416,7 @@ Set a metadata key-value pair to a chatroom
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
     | `key` | v | key of a metadatda pair |  key must match regular expression `^[A-Za-z0-9][A-Za-z0-9_-@#]{0,29}$` | |
     | `value` | v | value of metadata pair | value must be a valid JSON, the max size of broadcasting metadata is `1k` and none-broadcasting is `4k` |
     | `broadcast` | v | indicate metadata is broadcasting or not | |
@@ -468,7 +468,7 @@ Query metadata key-value pairs of a chatroom
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
     | keys | | array contains keys to query | query all keys associated to the chatroom if not specified |
 
 - **Response**:
@@ -554,7 +554,7 @@ Add an existed member to a chatroom. Please note that adding a member into a cha
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    | `chatroom_name` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
     | `member_id` | v |  | the member must be created by CMS create member API |
     | `role` | v | role of the member in the chatroom | (MASTER|MODERATOR|LOCAL_MANAGER|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
 
