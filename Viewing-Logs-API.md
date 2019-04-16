@@ -71,8 +71,9 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 | Field | Type | Description |
 | --- | --- | --- |
 | data | array | viewing log data |
-| [data.member_id] | string | member ID |
-| [data.video_id] | string | vod ID |
+| [data.account] | string | account ID |
+| [data.uid] | string | member ID |
+| [data.media] | string | vod ID |
 | [data.viewed_start] | string | iso8601 format |
 | [data.viewed_end] | string | iso8601 format |
 * ordered by `viewed_start asc`
