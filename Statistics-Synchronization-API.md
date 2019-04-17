@@ -318,7 +318,7 @@ GET https://app.straas.net/api/v1/app/sync/broadcasting_hour
 
 | Field | Required | Description |
 | --- | --- | --- |
-| update_index | O | the last seen index |
+| update_index | O | the last seen index, use 0 for the first time |
 | page_size | X | Number of results to return per page (1 ~ 1000), default is 100 |
 
 ### Response
