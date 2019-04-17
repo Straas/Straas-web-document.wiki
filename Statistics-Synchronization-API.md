@@ -74,6 +74,8 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 
 | Field | Required | Description |
 | --- | --- | --- |
+| Authorization | O | Bearer <application_token> |
+- refer to [Authentication](#authentication) sessoin, for more details about `application token`
 
 ### Request Parameters
 
@@ -167,6 +169,8 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 
 | Field | Required | Description |
 | --- | --- | --- |
+| Authorization | O | Bearer <application_token> |
+- refer to [Authentication](#authentication) sessoin, for more details about `application token`
 
 ### Request Parameters
 
@@ -244,6 +248,8 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 
 | Field | Required | Description |
 | --- | --- | --- |
+| Authorization | O | Bearer <application_token> |
+- refer to [Authentication](#authentication) sessoin, for more details about `application token`
 
 ### Request Parameters
 
