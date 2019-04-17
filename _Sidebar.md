@@ -72,6 +72,6 @@
 
 # API Document
 * [StraaS CMS API Document](https://straas.github.io/StraaS-web-document/)
-* [Player Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
+* [Statistics Synchronization API](https://github.com/StraaS/StraaS-web-document/wiki/Statistics-Synchronization-API)
 * [Make authenticated API requests](https://github.com/StraaS/web-document/wiki/Authentication#make-authenticated-api-requests)
 * [Viewing Logs API](https://github.com/StraaS/StraaS-web-document/wiki/Viewing-Logs-API)
