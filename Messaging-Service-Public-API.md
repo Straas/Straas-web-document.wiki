@@ -77,12 +77,6 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
-- **Rate Limit**:
-
-    | Type | Limit |
-    | --- | --- | 
-    | Broadcast | 1 request per second per chatroom |
-    | None-broadcast | 1 request per 30 seconds per chatroom |
 
 ## User API
 User API could let you change and update your user data.
@@ -439,6 +433,13 @@ Set a metadata key-value pair to a chatroom
     | 404 | Not Found | chat room not found |
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    | Type | Limit |
+    | --- | --- | 
+    | Broadcast | 1 request per second per chatroom |
+    | None-broadcast | 1 request per 30 seconds per chatroom |
 
 - **Remark**:
 
