@@ -416,8 +416,8 @@ GET https://app.straas.net/api/v1/app/data/playevent/download_urls
 
 | Field | Type | Description |
 | --- | --- | --- |
-| time | string | timestamp in RFC3339 format |
-| download_urls | array of string | signed url of compressed file<br>if there doesn't have any data, it gets an empty array |
+| time | string | RFC3339 format in day unit(UTC+0) |
+| download_urls | array of string | signed url of compressed file<br>it might contain more than two links, based on data size<br> if there doesn't have any data, it gets an empty array |
 
 ### Remark
 
@@ -455,12 +455,12 @@ curl -X GET \
 | mode | live or vod |
 | media_id | id of live or vod |
 | event | init: the player is loaded<br> start: the player starts to play<br> view: client watches video from start_time to end_time<br> end: the video is finished |
-| start_time | only has meaning in view event |
-| end_time | only has meaning in view event |
+| start_time | only has meaningful value in view event, 0 on others |
+| end_time | only has meaningful value in view event, 0 on others |
 | ip |  |
 | user_agent | based on the device where member watches video |
 | time_stamp | RFC3339 format, UTC+0 |
-| session_id | notify one watches video from different devices or browsers |
+| session_id | it would be changed after reloading player on browser or mobile device |
 
 #### Error Response
 
