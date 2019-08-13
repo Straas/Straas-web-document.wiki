@@ -387,7 +387,7 @@ curl -X GET \
 ## Get Playevent Download URLs
 
 This API provides download urls of playevent logs
-- this feature is not enable by default, [contact us](https://straas.io/contact/) for acquiring permission
+- this feature is not enabled by default, [contact us](https://straas.io/contact/) for acquiring permission
 
 ### Endpoint
 
@@ -454,7 +454,7 @@ curl -X GET \
 | longitude | geolocation data |
 | mode | live or vod |
 | media_id | id of live or vod |
-| event | init: the player is loaded<br> start: the player is start to play<br> view: client watch video from start_time to end_time<br> end: the video is finished |
+| event | init: the player is loaded<br> start: the player starts to play<br> view: client watches video from start_time to end_time<br> end: the video is finished |
 | start_time | only has meaning in view event |
 | end_time | only has meaning in view event |
 | ip |  |
