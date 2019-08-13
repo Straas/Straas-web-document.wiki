@@ -387,6 +387,7 @@ curl -X GET \
 ## Get Playevent Download URLs
 
 This API provides download urls of playevent logs
+- this feature is not enable by default, [contact us](https://straas.io/contact/) for acquiring permission
 
 ### Endpoint
 
