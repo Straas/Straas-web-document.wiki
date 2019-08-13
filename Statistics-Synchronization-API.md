@@ -459,7 +459,7 @@ curl -X GET \
 | end_time | only has meaningful value in view event, 0 on others |
 | ip |  |
 | user_agent | based on the device where member watches video |
-| time_stamp | RFC3339 format, UTC+0 |
+| time_stamp | RFC3339 format, UTC+0, the time that event happened at |
 | session_id | it would be changed after reloading player on browser or mobile device |
 
 #### Error Response
