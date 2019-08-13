@@ -10,6 +10,7 @@ The Statistics Sync REST APIs provide data synchronization of media statistics f
   * [Sync Live/VOD Hit Count](#sync-live-vod-hit-count)
   * [Sync Live concurrent users](#sync-live-concurrent-users)
   * [Sync Live Broadcasting Hour](#sync-live-broadcasting-hour)
+  * [Get Playevent Download URLs](#get-playevent-download-urls)
 
 ## Definitions
 
@@ -380,6 +381,91 @@ curl -X GET \
 | Code | Type | Description |
 | --- | --- | --- |
 | 400 | Bad Request | missing required parameters |
+| 401 | Unauthorized | invalid app token |
+| 500 | Internal Server Error | |
+
+## Get Playevent Download URLs
+
+This API provides download urls of playevent logs
+
+### Endpoint
+
+```
+GET https://app.straas.net/api/v1/app/data/playevent/download_urls
+```
+
+### Request Headers
+
+| Field | Required | Description |
+| --- | --- | --- |
+| Authorization | O | Bearer <application_token> |
+- for more details about `application token`, refer to the [document](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)
+
+### Request Parameters
+
+| Field | Required | Description |
+| --- | --- | --- |
+| time | O | RFC3339 format in day unit(UTC+0), e.g. `2019-08-13T00:00:00Z`  |
+
+- note that, you could only retrieve data within half a year
+- the download urls of some day would be generated on next day 1AM(UTC+0)
+  - e.g. the urls of 8/13 is generated on 8/14 01:00(UTC+0)
+
+### Response
+
+| Field | Type | Description |
+| --- | --- | --- |
+| time | string | timestamp in RFC3339 format |
+| download_urls | array of string | signed url of compressed file<br>if there doesn't have any data, it gets an empty array |
+
+### Remark
+
+| Item | Description |
+| --- | --- |
+| Update interval | 1 day |
+
+### Example
+
+```bash
+curl -X GET \
+  -H "Authorization: Bearer <application_token>" \
+  "https://app.straas.net/api/v1/app/data/playevent/download_urls?time=2019-08-13T00:00:00Z"
+```
+
+#### Success Response (http status code 200)
+
+```json
+{
+  "time": "2019-08-13T00:00:00Z",
+  "download_urls": [
+    "https://some-where/csv-0000.gz",
+    "https://some-where/csv-0001.gz"
+  ]
+}
+```
+
+- decompress the file, you would get csv file with following fields
+
+| Field | Description |
+| --- | --- |
+| member_id |  |
+| latitude | geolocation data |
+| longitude | geolocation data |
+| mode | live or vod |
+| media_id | id of live or vod |
+| event | init: the player is loaded<br> start: the player is start to play<br> view: client watch video from start_time to end_time<br> end: the video is finished |
+| start_time | only has meaning in view event |
+| end_time | only has meaning in view event |
+| ip |  |
+| user_agent | based on the device where member watches video |
+| time_stamp | RFC3339 format, UTC+0 |
+| session_id | notify one watches video from different devices or browsers |
+
+#### Error Response
+
+| Code | Type | Description |
+| --- | --- | --- |
+| 400 | Bad Request | missing or invalid required parameters |
 | 401 | Unauthorized | invalid app token |
 | 500 | Internal Server Error | |
 
