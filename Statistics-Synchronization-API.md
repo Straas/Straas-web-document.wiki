@@ -69,6 +69,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | media_type | O | must be "media" |
 | update_index | O | the last seen index |
 | page_size | X | Number of results to return per page (100 ~ 3000), default is 1000 |
+- note that, you could only retrieve data within 10 days
 
 ### Response
 
@@ -164,6 +165,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | media_type | O | must be "hit_count" |
 | update_index | O | the last seen index |
 | page_size | X | Number of results to return per page (100 ~ 3000), default is 1000 |
+- note that, you could only retrieve data within 10 days
 
 ### Response
 
@@ -243,6 +245,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | media_type | O | must be "ccu" |
 | update_index | O | the last seen index |
 | page_size | X | Number of results to return per page (100 ~ 3000), default is 1000 |
+- note that, you could only retrieve data within 10 days
 
 ### Response
 
@@ -321,6 +324,7 @@ GET https://app.straas.net/api/v1/app/sync/broadcasting_hour
 | --- | --- | --- |
 | update_index | O | the last seen index, use 0 for the first time |
 | page_size | X | Number of results to return per page (1 ~ 1000), default is 100 |
+- note that, you could only retrieve data within 2 days
 
 ### Response
 
