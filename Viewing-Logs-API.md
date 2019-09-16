@@ -71,9 +71,8 @@ GET https://app.straas.net/api/v1/app/members/:id/video_viewing_logs
 | Field | Type | Description |
 | --- | --- | --- |
 | data | array | viewing log data |
-| [data.account] | string | account ID |
-| [data.uid] | string | member ID |
-| [data.media] | string | vod ID |
+| [data.member_id] | string | member ID |
+| [data.video_id] | string | vod ID |
 | [data.viewed_start] | string | iso8601 format |
 | [data.viewed_end] | string | iso8601 format |
 * ordered by `viewed_start asc`
@@ -103,24 +102,21 @@ Response:
 {
   "data": [
     {
-      "account": "aaa",
-      "uid": "uuu",
-      "media": "vod_1",
+      "member_id": "uuu",
+      "video_id": "vod_1",
       "viewed_start": "2018-03-27T03:12:14.457Z",
       "viewed_end": "2018-03-27T03:20:14.457Z"
     },
     // log belongs to different session might not merge together
     {
-      "account": "aaa",
-      "uid": "uuu",
-      "media": "vod_1",
+      "member_id": "uuu",
+      "video_id": "vod_1",
       "viewed_start": "2018-03-27T03:25:14.457Z",
       "viewed_end": "2018-03-27T03:30:14.457Z"
     },
     {
-      "account": "aaa",
-      "uid": "uuu",
-      "media": "vod_2",
+      "member_id": "uuu",
+      "video_id": "vod_2",
       "viewed_start": "2018-03-27T03:33:14.457Z",
       "viewed_end": "2018-03-27T03:36:14.457Z"
     }
