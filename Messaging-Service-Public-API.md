@@ -437,11 +437,6 @@ Create a message from server side of some partners, then it would be broadcasted
 
 - Set banned words which would be blocked in the chatroom
 
-#### Ban word mechanism
-1. for an input msg, we use [jieba](https://github.com/fxsjy/jieba) to segment text first
-2. compare those segments with banned words to check if there is exactly match
-3. if it's yes, our server would return http code 422
-
 - **Method**: PUT `/banned-words`
 - **Example**:
 
