@@ -50,14 +50,7 @@
 * [Web Messaging SDK](https://github.com/StraaS/StraaS-web-messaging/wiki)
 
 ### Messaging Server-side APIs
-* [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#introduction)
-#### Chatroom API
-* [[POST]Create chatroom](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-#### User API
-* [[PUT]Create or update manager's role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role) 
-#### Message API
-* [[GET] Sync Aggregated Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
-* [[POST] Archive Message](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
+* [APIs](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API)
 
 ## Webhook
 * [Introduction](https://github.com/StraaS/StraaS-web-document/wiki/Webhook#introduction)
