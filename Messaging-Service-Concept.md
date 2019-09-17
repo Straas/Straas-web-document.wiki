@@ -94,3 +94,5 @@ Note that, only NORMAL user could be blocked/un-blocked
 |NORMAL(member)|X|
 |NORMAL(guest)|X|
 |BLOCKED|X|
+
+## Banned Word Mechanism
