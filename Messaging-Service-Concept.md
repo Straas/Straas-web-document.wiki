@@ -96,3 +96,11 @@ Note that, only NORMAL user could be blocked/un-blocked
 |BLOCKED|X|
 
 ## Banned Word Mechanism
+By setting banned words in the chatroom, our service would blocked msg automatically. This is useful when there doesn't have enough moderators in the chatroom to monitor.
+
+### Step
+1. When server gets an input msg, first it uses [jieba library](https://github.com/fxsjy/jieba) to segment the text.
+1. compare those segments with pre-defined banned words to check if there is exactly match
+1. server returns http code 422 when it detects banned words in msg
+
+Refer to [api section](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-set-banned-word) to utilize this functionality
