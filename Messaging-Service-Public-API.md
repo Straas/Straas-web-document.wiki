@@ -6,14 +6,24 @@ All the public apis use app token authorization ([how to get an app token?](http
 
 And currently have following functions:
 
+### Chatroom api
 1. [`POST` `/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-2. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
-3. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
-4. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
-5. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
-6. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
-7. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
-8. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-member-to-chatroom)
+
+### User api
+1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
+1. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-member-to-chatroom)
+
+### Message api
+1. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
+1. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
+1. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
+1. [`PUT` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-banned-word)
+1. [`GET` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-banned-word)
+
+
+### Chat Metadata api
+1. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
+1. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -141,6 +151,56 @@ Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role
     | 404 | Not Found | chat/member not found |
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
+
+### [POST] Add a member into chatroom
+
+Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically creating the relationship between a member ID and a chatroom for further account manipulation, e.g. promoting as a chatroom manager while the member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line61) for more details.
+
+- **Method**: POST `/chat-user`
+- **Example**:
+
+    ```sh
+      curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
+      -d '{
+        "chatroom_name":"<CHATROOM_NAME>",
+        "member_id":"<MEMBER_ID>",
+        "role":"NORMAL"
+      }' \
+      <host>/chat-user
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  | length range [2, 60] |
+    | `member_id` | v |  | the member must be created by CMS create member API |
+    | `role` | v | role of the member in the chatroom | (MASTER|MODERATOR|LOCAL_MANAGER|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
+
+- **Response**:
+
+    **200**
+
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | Not Found | chatroom not found or member not found |
+    | 409 | Conflict | chat existed |
+    | 429 | Too Many Request | hit rate limit |
+    | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    10 requests per second
 
 ## Message API
 Message APIs could let you sync and control related messages.
@@ -373,6 +433,110 @@ Create a message from server side of some partners, then it would be broadcasted
     })
     ```
 
+### [PUT] Set banned word
+
+- Set banned words which would be blocked in the chatroom
+- **Method**: PUT `/banned-words`
+- **Example**:
+
+    ```sh
+      curl -H "Content-Type: application/json" \
+      -H "Authorization: Bearer <TOKEN>" -X PUT \
+      -d '{
+        "banned_words": ["abc", "def"]
+      }' \
+      <host>/banned-words
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `banned_words` | v |  | maximum number of banned word is 500 |
+
+  - it would update all banned words in database, if you want to keep old banned words, remember to put those old banned words in api body
+    - e.g. have ["a"], set ["b"], get only ["b"]; set ["a", "b"] to get both
+  - set an empty array to clear all banned words
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+
+
+    ```json
+    {}
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong / expired token |
+    | 429 | Too Many Request| reach rate limit |
+    | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    10 requests per second
+
+### [GET] Get banned word
+
+- **Method**: GET `/banned-words`
+- **Example**:
+
+    ```sh
+      curl -H "Content-Type: application/json" \
+      -H "Authorization: Bearer <TOKEN>" -X GET \      
+      <host>/banned-words
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Query Parameters**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    |banned_words||array of string|
+
+
+    ```json
+    {
+      "banned_words": ["abc", "def"]
+    }
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong / expired token |
+    | 429 | Too Many Request| reach rate limit |
+    | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    10 requests per second
+
 ## Chat Metadata API
 Chat Metadata API could be used to get and set chat metadata of chatrooms.
 
@@ -528,52 +692,3 @@ Query metadata key-value pairs of a chatroom
 
     When keys are given, API only responses with existed keys, even no keys were found at all
 
-### [POST] Add a member into chatroom
-
-Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically creating the relationship between a member ID and a chatroom for further account manipulation, e.g. promoting as a chatroom manager while the member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line61) for more details.
-
-- **Method**: POST `/chat-user`
-- **Example**:
-
-    ```sh
-      curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
-      -d '{
-        "chatroom_name":"<CHATROOM_NAME>",
-        "member_id":"<MEMBER_ID>",
-        "role":"NORMAL"
-      }' \
-      <host>/chat-user
-    ```
-
-- **Headers**:
-
-    | Name | Mandatory | Meaning | Note |
-    |---|---|---|---|
-    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
-
-- **Request Body**: `application/json`
-
-    | Name | Mandatory | Meaning | Note |
-    |---|---|---|---|
-    | `chatroom_name` | v |  | length range [2, 60] |
-    | `member_id` | v |  | the member must be created by CMS create member API |
-    | `role` | v | role of the member in the chatroom | (MASTER|MODERATOR|LOCAL_MANAGER|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
-
-- **Response**:
-
-    **200**
-
-- **Error Response**:
-
-    | Code | Type | Description |
-    | --- | --- | --- |
-    | 400 | Bad Request | invalid parameter |
-    | 401 | Unauthorized | wrong /expired token |
-    | 404 | Not Found | chatroom not found or member not found |
-    | 409 | Conflict | chat existed |
-    | 429 | Too Many Request | hit rate limit |
-    | 500 | Internal Server Error | |
-
-- **Rate Limit**:
-
-    10 requests per second
