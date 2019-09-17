@@ -11,14 +11,14 @@ And currently have following functions:
 
 ### User api
 1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
-1. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-member-to-chatroom)
+1. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-a-member-into-chatroom)
 
 ### Message api
 1. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
 1. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
 1. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
-1. [`PUT` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-banned-word)
-1. [`GET` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-banned-word)
+1. [`PUT` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-set-banned-word)
+1. [`GET` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-get-banned-word)
 
 
 ### Chat Metadata api
