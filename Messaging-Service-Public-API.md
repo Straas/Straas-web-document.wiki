@@ -436,6 +436,12 @@ Create a message from server side of some partners, then it would be broadcasted
 ### [PUT] Set banned word
 
 - Set banned words which would be blocked in the chatroom
+
+#### Ban word mechanism
+1. for an input msg, we use [jieba](https://github.com/fxsjy/jieba) to segment text first
+2. compare those segments with banned words to check if there is exactly match
+3. if it's yes, our server would return http code 422
+
 - **Method**: PUT `/banned-words`
 - **Example**:
 
@@ -443,7 +449,7 @@ Create a message from server side of some partners, then it would be broadcasted
       curl -H "Content-Type: application/json" \
       -H "Authorization: Bearer <TOKEN>" -X PUT \
       -d '{
-        "banned_words": ["abc", "def"]
+        "banned_words": ["只有", "支援", "中文"]
       }' \
       <host>/banned-words
     ```
@@ -460,6 +466,7 @@ Create a message from server side of some partners, then it would be broadcasted
     |---|---|---|---|
     | `banned_words` | v |  | maximum number of banned word is 500 |
 
+  - only support Chinese character
   - it would update all banned words in database, if you want to keep old banned words, remember to put those old banned words in api body
     - e.g. have ["a"], set ["b"], get only ["b"]; set ["a", "b"] to get both
   - set an empty array to clear all banned words
@@ -521,7 +528,7 @@ Create a message from server side of some partners, then it would be broadcasted
 
     ```json
     {
-      "banned_words": ["abc", "def"]
+      "banned_words": ["只有", "支援", "中文"]
     }
     ```
 - **Error Response**:
