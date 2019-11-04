@@ -421,7 +421,7 @@ GET https://app.straas.net/api/v1/app/data/playevent/download_urls
 | Field | Type | Description |
 | --- | --- | --- |
 | time | string | RFC3339 format in day unit(UTC+0) |
-| download_urls | array of string | signed url of compressed file<br>it might contain more than two links, based on data size<br> if there doesn't have any data, it gets an empty array |
+| download_urls | array of string | signed url of compressed file<br>it has one day expired time<br>it might contain more than two links, based on data size<br> if there doesn't have any data, it gets an empty array |
 
 ### Remark
 
