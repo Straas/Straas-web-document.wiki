@@ -7,7 +7,10 @@ All the public apis use app token authorization ([how to get an app token?](http
 And currently have following functions:
 
 ### Chatroom api
-1. [`POST` `/public-chatroom`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`POST` `/public-chatroom` (To be deporecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`GET` `/public-chartooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
+1. [`DELETE` `/public-chartooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
 
 ### User api
 1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
@@ -87,6 +90,124 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
+### [GET] List chatrooms
+Get chatroom list. 
+- **Method**: Get `/public-chatrooms`
+- **Example**:
+
+    ```sh
+    curl -X GET \
+    '<host>/public-chatrooms?page=1&per_page=100' \
+    -H 'Authorization: Bearer <APP_TOKEN>' \
+    -H 'Content-Type: application/json' \
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |page||Page of results to fetch.||
+    |per_page||Number of results to return per page.||
+
+- **Request Body**: `application/json`
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `chat_id` | unique id of chat | mongo generated id |
+
+    ```json
+    [
+      {
+        "chatroom_name": "room1",
+        "created_at": "2019-11-12T10:09:08.374Z"
+      },
+      {
+        "chatroom_name": "room2",
+        "created_at": "2019-12-10T09:13:11.653Z"
+      }
+    ]
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 409 | Conflict | chat existed |
+    | 429 | Too Many Request | hit rate limit |
+    | 500 | Internal Server Error | |
+
+### [DELETE] Delete chatroom
+Delete chatroom. 
+- **Method**: DELETE `/public-chatrooms`
+- **Example**:
+
+    ```sh
+    curl -X DELETE \
+    <host>/public-chatrooms \
+    -H 'Authorization: Bearer <APP_TOKEN>' \
+    -H 'Content-Type: application/json' \
+    -d '{
+      "chatroom_name":"room1"
+    }
+    '
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `chatroom_name` | v |  | length range [2, 60] |
+
+    **E.g.:**
+
+    ```json
+    {
+      "chatroom_name": "room1"
+    }
+    ```
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `chat_id` | unique id of chat | mongo generated id |
+
+    ```json
+    {}
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 409 | Conflict | chat existed |
+    | 429 | Too Many Request | hit rate limit |
+    | 500 | Internal Server Error | |
 
 ## User API
 User API could let you change and update your user data.
