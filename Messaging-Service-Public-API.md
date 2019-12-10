@@ -8,9 +8,9 @@ And currently have following functions:
 
 ### Chatroom api
 1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-1. [`POST` `/public-chatroom` (To be deporecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-1. [`GET` `/public-chartooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
-1. [`DELETE` `/public-chartooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
+1. [`POST` `/public-chatroom` (To be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`GET` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
+1. [`DELETE` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
 
 ### User api
 1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
