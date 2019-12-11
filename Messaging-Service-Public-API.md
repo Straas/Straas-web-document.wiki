@@ -7,8 +7,8 @@ All the public apis use app token authorization ([how to get an app token?](http
 And currently have following functions:
 
 ### Chatroom api
-1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatrooms)
-1. [`POST` `/public-chatroom` (legacy endpoint, to be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatrooms)
+1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`POST` `/public-chatroom` (legacy endpoint, to be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
 1. [`GET` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
 1. [`DELETE` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
 
@@ -31,7 +31,7 @@ And currently have following functions:
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
 
-### [POST] Create chatrooms
+### [POST] Create chatroom
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
 - **Method**: POST `/public-chatrooms`
 - **Rate Limit**:
