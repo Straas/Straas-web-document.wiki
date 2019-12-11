@@ -7,8 +7,8 @@ All the public apis use app token authorization ([how to get an app token?](http
 And currently have following functions:
 
 ### Chatroom api
-1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-1. [`POST` `/public-chatroom` (To be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
+1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatrooms)
+1. [`POST` `/public-chatroom` (legacy endpoint, to be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatrooms)
 1. [`GET` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
 1. [`DELETE` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
 
@@ -31,15 +31,19 @@ And currently have following functions:
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
 
-### [POST] Create chatroom
+### [POST] Create chatrooms
 Create a chatroom without an owner. Note that the `chat_id` in the response doesn't have to be stored, you can still get the `chat_id` later by providing `chatroom name` to our sdk.
-- **Method**: POST `/public-chatroom`
+- **Method**: POST `/public-chatrooms`
+- **Rate Limit**:
+
+    10 requests per second
+
 - **Example**:
 
     ```sh
       curl -H "Content-Type: application/json" -H "Authorization: Bearer <APP_TOKEN>" -X POST \
       -d '{"chatroom_name":"<CHATROOM_NAME>"}' \
-      <host>/public-chatroom
+      <host>/public-chatrooms
     ```
 
 - **Headers**:
@@ -91,8 +95,12 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 500 | Internal Server Error | |
 
 ### [GET] List chatrooms
-Get chatroom list. 
+List all chatrooms under your account. 
 - **Method**: Get `/public-chatrooms`
+- **Rate Limit**:
+
+    10 requests per second
+
 - **Example**:
 
     ```sh
@@ -112,18 +120,34 @@ Get chatroom list.
 
     | Name | Mandatory | Meaning | Note |
     |---|---|---|---|
-    |page||Page of results to fetch.||
-    |per_page||Number of results to return per page.||
+    |page||Page of results to fetch.|default: 1|
+    |per_page||Number of results to return per page.|default: 100, max: 100|
 
 - **Request Body**: `application/json`
 
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
 - **Response**:
+  - **Headers**
+     - implement pagination with web linking [RFC8288](https://tools.ietf.org/html/rfc8288)
+     - example
+
+     ```
+     Link: <https://host_name/public_chatrooms?page=10&per_page=100>; rel="last", 
+     <https://host_name/public_chatrooms?page=2&per_page=100>; rel="next"
+     Page: 1
+     Per-Page: 100
+     Total: 10
+     ```
 
     **200**
+    - array of json
 
     | Name | Meaning | Note |
     |---|---|---|
-    | `chat_id` | unique id of chat | mongo generated id |
+    | `chatroom_name` | custom self-defined | |
+    | `created_at` | timestamp in [RFC3339](https://tools.ietf.org/html/rfc3339) format | |
 
     ```json
     [
@@ -143,13 +167,16 @@ Get chatroom list.
     | --- | --- | --- |
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
-    | 409 | Conflict | chat existed |
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
 ### [DELETE] Delete chatroom
 Delete chatroom. 
 - **Method**: DELETE `/public-chatrooms`
+- **Rate Limit**:
+
+    1 requests per second
+
 - **Example**:
 
     ```sh
@@ -194,7 +221,6 @@ Delete chatroom.
 
     | Name | Meaning | Note |
     |---|---|---|
-    | `chat_id` | unique id of chat | mongo generated id |
 
     ```json
     {}
@@ -205,7 +231,7 @@ Delete chatroom.
     | --- | --- | --- |
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
-    | 409 | Conflict | chat existed |
+    | 404 | Not Found | chatroom doesn't exist |
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
