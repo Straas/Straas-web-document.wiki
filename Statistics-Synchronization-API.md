@@ -413,8 +413,11 @@ GET https://app.straas.net/api/v1/app/data/playevent/download_urls
 | time | O | RFC3339 format in day unit(UTC+0), e.g. `2019-08-13T00:00:00Z`  |
 
 - note that, you could only retrieve data within 180 days
-- the download urls of a day would be generated on next day 1AM(UTC+0)
-  - e.g. the urls of 8/13 is generated on 8/14 01:00(UTC+0)
+- the download urls of a day would be generated on next day 1AM(it depends on your required timezone, UTC+0 or UTC+8, it's UTC+0 by default, [contact us](https://straas.io/contact/) for changing timezone)
+  - e.g. in case UTC+0, the urls of 8/13 is generated on 8/14 01:00(UTC+0), the input `time` should be `2019-08-13T00:00:00Z`
+  - e.g. in case UTC+8, the urls of 8/13 is generated on 8/14 01:00(UTC+8), the input `time` should be `2019-08-12T16:00:00Z`
+- the input `time` would be truncated to day unit time in required timezone
+  - e.g. if your account uses UTC+8, an input time `2019-08-13T00:00:00Z` would be truncated to day unit time of UTC+8. that is `2019-08-12T16:00:00Z`
 
 ### Response
 
