@@ -25,8 +25,8 @@ And currently have following functions:
 
 
 ### Chat Metadata api
-1. [`POST` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
-1. [`GET` `/chat/meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
+1. [`POST` `/chat-meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
+1. [`GET` `/chat-meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
@@ -693,14 +693,14 @@ Chat Metadata API could be used to get and set chat metadata of chatrooms.
 
 Set a metadata key-value pair to a chatroom
 
-- **Method**: POST `/chat/meta`
+- **Method**: POST `/chat-meta`
 - **Example**:
 
     ```sh
       curl -X POST \
       -H "Content-Type: application/json" \
       -H "Authorization: Bearer <APP_TOKEN>" \
-      https://mgp.straas.net/chat/meta \
+      https://mgp.straas.net/chat-meta \
       -d '{
         "chatroom_name": "testChatRoomName",
         "key": "some_key",
@@ -763,13 +763,13 @@ Set a metadata key-value pair to a chatroom
 
 Query metadata key-value pairs of a chatroom
 
-- **Method**: GET `/chat/meta`
+- **Method**: GET `/chat-meta`
 - **Example**:
 
     ```sh
       curl \
       -H "Authorization: Bearer <APP_TOKEN>" \
-      "https://mgp.straas.net/chat/meta?chatroom_name=testChatRoomName&keys[]=aaa&keys[]=bbb"
+      "https://mgp.straas.net/chat-meta?chatroom_name=testChatRoomName&keys[]=aaa&keys[]=bbb"
     ```
 
 - **Headers**:
