@@ -747,6 +747,19 @@ Set a metadata key-value pair to a chatroom
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
+- **Socket Event**:
+
+  - if input `broadcast` is true, server would emit `meta` event
+
+    ```js
+    socket.emit("meta", [{
+      key: "some_key",
+      scope: "chat",
+      value: {"aaa": 10, "bbb": 5},
+      version: 1
+    }])
+    ```
+
 - **Rate Limit**:
 
     | Type | Limit |
