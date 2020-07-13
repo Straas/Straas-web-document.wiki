@@ -76,7 +76,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | Field | Type | Description |
 | --- | --- | --- |
 | next_index | string | update_index for next sync API requests |
-| data | array | media statistics data |
+| data | array | media statistics data. deduplication |
 | [data.index] | string | id of the record  |
 | [data.time] | string | timestamp at the beginning of the day in RFC3339 |
 | [data.account] | string | user account |
@@ -87,6 +87,9 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | [data.play_count] | integer | Number of times the media (Live or VOD) played |
 | [data.play_uu] | integer | Number of distinct users who ever played the media (Live or VOD) |
 | [data.play_duration] | integer | Total play time of the media (LIve or VOD) in seconds |
+- deduplication
+  - in order to get latest record from DB, we deduplicate those records by key (account, media, mode, time)
+  - in this way, the response size would not be the same as input `page_size`
 
 ### Remark
 
@@ -172,12 +175,16 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | Field | Type | Description |
 | --- | --- | --- |
 | next_index | string | update_index for next sync API requests |
-| data | array | media statistics data |
+| data | array | media statistics data. deduplication |
 | [data.index] | string | id of the record  |
 | [data.account] | string | user account |
 | [data.media] | string | live ID or VOD ID |
 | [data.mode] | string | media mode, "vod" or "live" |
 | [data.value] | integer | number of page views |
+- deduplication
+  - in order to get latest record from DB, we deduplicate those records by key (account, media, mode)
+  - in this way, the response size would not be the same as input `page_size`
+
 
 ### Remark
 
@@ -252,7 +259,7 @@ GET https://app.straas.net/api/v1/app/sync/statistic
 | Field | Type | Description |
 | --- | --- | --- |
 | next_index | string | update_index for next sync API requests |
-| data | array | media statistics data |
+| data | array | media statistics data. without deduplication |
 | [data.index] | string | id of the record  |
 | [data.time] | string | timestamp in RFC3339 |
 | [data.account] | string | user account |
