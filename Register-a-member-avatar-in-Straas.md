@@ -1,13 +1,12 @@
-Every StraaS member has his own resource access right and his purchase records.
-Before using any API related to a StraaS member(e.g. check member's permission of a VOD),
-you have to create a relation between your members and StraaS members. It is better
+Every Straas member has his own resource access right and his purchase records.
+Before using any API related to a Straas member(e.g. check member's permission of a VOD),
+you have to create a relation between your members and Straas members. It is better
 to construct the relation immediately when your new member signs up completely.
 
 ## Create a new member
-To create a new StraaS member, you should get an app token first
-([How to get an app token?](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-an-account-service-token)).
-Once you get the token then send a **POST** request to [Create New Member API]
-(https://straas.github.io/StraaS-web-document/#member-create-new-member)
+To create a new Straas member, you should get an app token first
+([How to get an app token?](https://github.com/Straas/Straas-web-document/wiki/Authentication#get-an-account-service-token)).
+Once you get the token then send a **POST** request to [Create New Member API](https://straas.github.io/Straas-web-document/#member-create-new-member)
 to create a new member.
 ```
 curl -X POST --header 'Content-Type: application/json' \
@@ -32,13 +31,12 @@ Note that, the pattern of **YOUR_MEMBER'S_ID** could be
 - email 
 - a string with length from 3 to 50, follows regular expression `"^[-_A-Za-z0-9]+$"`
 
-The detail api reference please see [link](https://straas.github.io/StraaS-web-document/#member-create-new-member).
+The detail api reference please see [link](https://straas.github.io/Straas-web-document/#member-create-new-member).
 
 ## Create a new member for message service
 A `name` and an `avatar_url` are required in the message SDK.
 
-You may build the two parameters by [Create New Member API]
-(https://straas.github.io/StraaS-web-document/#member-create-new-member).
+You may build the two parameters by [Create New Member API](https://straas.github.io/Straas-web-document/#member-create-new-member).
 
 ```
 curl -X POST --header 'Content-Type: application/json' \
@@ -59,8 +57,7 @@ A success response will look like this:
 }
 ```
 
-You can also update the name and avatar url by [Update Member API]
-(https://straas.github.io/StraaS-web-document/#member-update-member) later.
+You can also update the name and avatar url by [Update Member API](https://straas.github.io/Straas-web-document/#member-update-member) later.
 
 ```
 curl -X PUT --header 'Content-Type: application/json' \
@@ -81,10 +78,10 @@ A success response looks like this:
   "membership_type": "free"
 }
 ```
-## Retrieve Your Member in StraaS
+## Retrieve Your Member in Straas
 
-After the member is created, the services of StraaS can retrieve the related user information in our services. For security reason, we retrieve the member information through jwt token.
+After the member is created, the services of Straas can retrieve the related user information in our services. For security reason, we retrieve the member information through jwt token.
 
-You can learn how to get a member token in [get member token](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-a-member-token). Note that the member token has expired period which is `24 hours`, you can build a cache based on this information.
+You can learn how to get a member token in [get member token](https://github.com/Straas/Straas-web-document/wiki/Authentication#get-a-member-token). Note that the member token has expired period which is `24 hours`, you can build a cache based on this information.
 
-After you get a member token and provide it to our sdk, you can let your members use StraaS's service with their own identities.
+After you get a member token and provide it to our sdk, you can let your members use Straas's service with their own identities.
