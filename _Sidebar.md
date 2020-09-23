@@ -52,13 +52,6 @@
 ### Messaging Server-side APIs
 * [APIs](https://github.com/Straas/Straas-web-document/wiki/Messaging-Service-Public-API)
 
-## Webhook
-* [Introduction](https://github.com/Straas/Straas-web-document/wiki/Webhook#introduction)
-* [[PUT] Subscribe API](https://github.com/Straas/Straas-web-document/wiki/Webhook#subscribe-api)
-* [[DELETE] Unsubscribe API](https://github.com/Straas/Straas-web-document/wiki/Webhook#unsubscribe-api)
-* [[GET] Get Subscription API](https://github.com/Straas/Straas-web-document/wiki/Webhook#get-subscription-api)
-* [[POST] Test Subscription API](https://github.com/Straas/Straas-web-document/wiki/Webhook#test-subscription-api)
-
 ## Sample Code
 * [PHP](https://github.com/Straas/Straas-web-document/wiki/Sample-Code#php)
 * [JavaScript](https://github.com/Straas/Straas-web-document/wiki/Sample-Code#javascript)
