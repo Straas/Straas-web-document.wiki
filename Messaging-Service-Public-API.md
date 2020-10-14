@@ -328,7 +328,7 @@ Add an existed member to a chatroom. Please note that adding a member into a cha
     |---|---|---|---|
     | `chatroom_name` | v |  | length range [2, 60] |
     | `member_id` | v |  | the member must be created by CMS create member API |
-    | `role` | v | role of the member in the chatroom | (MASTER\|MODERATOR\|LOCAL_MANAGER\|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
+    | `role` | v | role of the member in the chatroom | (MODERATOR\|LOCAL_MANAGER\|NORMAL), Please refer https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service |
 
 - **Response**:
 
