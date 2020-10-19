@@ -239,7 +239,9 @@ Delete chatroom.
 User API could let you change and update your user data.
 
 ### [PUT] Create or update manager's role
-Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service)) Please note that the member must be added into the chatroom before you can change his privilege, more details [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-a-member-into-chatroom).
+Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service))  
+Note that, the member must existed under your account, or you would get an 404 error. (more details about [creating new member](https://github.com/Straas/Straas-web-document/wiki/Register-a-member-avatar-in-Straas#create-a-new-member))
+
 - **Method**: PUT `/manager`
 - **Example**:
 
