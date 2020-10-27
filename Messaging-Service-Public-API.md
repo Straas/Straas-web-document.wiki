@@ -343,7 +343,7 @@ Add an existed member to a chatroom. Please note that adding a member into a cha
     | 400 | Bad Request | invalid parameter |
     | 401 | Unauthorized | wrong /expired token |
     | 404 | Not Found | chatroom not found or member not found |
-    | 409 | Conflict | chat existed |
+    | 409 | Conflict | member already existed in chatroom |
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
