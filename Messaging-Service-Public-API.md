@@ -7,27 +7,27 @@ All the public apis use app token authorization ([how to get an app token?](http
 And currently have following functions:
 
 ### Chatroom api
-1. [`POST` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-1. [`POST` `/public-chatroom` (legacy endpoint, to be deprecated)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-chatroom)
-1. [`GET` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-list-chatrooms)
-1. [`DELETE` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
+1. [`POST` `/public-chatrooms`](#post-create-chatroom)
+1. [`POST` `/public-chatroom` (legacy endpoint, to be deprecated)](#post-create-chatroom)
+1. [`GET` `/public-chatrooms`](#get-list-chatrooms)
+1. [`DELETE` `/public-chatrooms`](#delete-delete-chatroom)
 
 ### User api
-1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-a-members-role-in-a-chatroom)
-1. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-a-member-into-chatroom)
-1. [`GET` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-get-a-members-data-of-a-chatroom)
+1. [`PUT` `/manager`](#put-create-or-update-a-members-role-in-a-chatroom)
+1. [`POST` `/chat-user`](#post-add-a-member-into-chatroom)
+1. [`GET` `/chat-user`](#get-get-a-members-data-of-a-chatroom)
 
 ### Message api
-1. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
-1. [`POST` `/archive-msg`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-archive-messages)
-1. [`POST` `/app/messages`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-create-message)
-1. [`PUT` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-set-banned-word)
-1. [`GET` `/banned_words`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-get-banned-word)
+1. [`GET` `/sync-aggregated-data`](#get-sync-aggregated-data)
+1. [`POST` `/archive-msg`](#post-archive-messages)
+1. [`POST` `/app/messages`](#post-create-message)
+1. [`PUT` `/banned_words`](#put-set-banned-word)
+1. [`GET` `/banned_words`](#get-get-banned-word)
 
 
 ### Chat Metadata api
-1. [`POST` `/chat-meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-chat-metadata)
-1. [`GET` `/chat-meta`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-chat-metadata)
+1. [`POST` `/chat-meta`](#post-chat-metadata)
+1. [`GET` `/chat-meta`](#get-chat-metadata)
 
 ## Chatroom API
 Chatroom API could be used to create, update the data of chatrooms.
