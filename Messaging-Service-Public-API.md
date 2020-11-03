@@ -357,7 +357,7 @@ Add an existed member to a chatroom. Please note that adding a member into a cha
     10 requests per second
 
 ### [GET] Get a member's data of a chatroom
-This API gets the member's data of some chatroom. A member might have different roles in different chats. Note that, this API only gets member's data (guest doesn't have member_id, and its role is always `NORMAL`)
+This API gets the member's data of some chatroom. A member might have different roles in different chats. Note that, this API only gets member's data (guest doesn't have member_id, and its role could only be `NORMAL` or `BLOCKED`)
 
 - **Method**: GET `/chat-user`
 - **Example**:
