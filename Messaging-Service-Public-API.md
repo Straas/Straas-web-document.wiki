@@ -13,8 +13,9 @@ And currently have following functions:
 1. [`DELETE` `/public-chatrooms`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#delete-delete-chatroom)
 
 ### User api
-1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-managers-role)
+1. [`PUT` `/manager`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#put-create-or-update-a-members-role-in-a-chatroom)
 1. [`POST` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#post-add-a-member-into-chatroom)
+1. [`GET` `/chat-user`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-get-a-members-data-of-a-chatroom)
 
 ### Message api
 1. [`GET` `/sync-aggregated-data`](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Public-API#get-sync-aggregated-data)
@@ -95,7 +96,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
     | 500 | Internal Server Error | |
 
 ### [GET] List chatrooms
-List all chatrooms under your account. 
+List all chatrooms under your account.
 - **Method**: Get `/public-chatrooms`
 - **Rate Limit**:
 
@@ -134,7 +135,7 @@ List all chatrooms under your account.
      - example
 
      ```
-     Link: <https://host_name/public_chatrooms?page=10&per_page=100>; rel="last", 
+     Link: <https://host_name/public_chatrooms?page=10&per_page=100>; rel="last",
      <https://host_name/public_chatrooms?page=2&per_page=100>; rel="next"
      Page: 1
      Per-Page: 100
@@ -171,7 +172,7 @@ List all chatrooms under your account.
     | 500 | Internal Server Error | |
 
 ### [DELETE] Delete chatroom
-Delete chatroom. 
+Delete chatroom.
 - **Method**: DELETE `/public-chatrooms`
 - **Rate Limit**:
 
@@ -236,10 +237,10 @@ Delete chatroom.
     | 500 | Internal Server Error | |
 
 ## User API
-User API could let you change and update your user data.
+User API could let you operate with your user data.
 
-### [PUT] Create or update manager's role
-Change a member's role to be `LOCAL_MANAGER` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service))  
+### [PUT] Create or update a member's role in a chatroom
+Change a member's role to be `LOCAL_MANAGER` or `MODERATOR` or `NORMAL`. (Detail about the role is in [here](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service))
 Note that, the member must existed under your account, or you would get an 404 error. (more details about [creating new member](https://github.com/Straas/Straas-web-document/wiki/Register-a-member-avatar-in-Straas#create-a-new-member))
 
 - **Method**: PUT `/manager`
@@ -268,7 +269,7 @@ Note that, the member must existed under your account, or you would get an 404 e
     |---|---|---|---|
     | `member_id` | v |  |  |
     | `chatroom_name` | v |  | length range [2, 60] |
-    | `role` | v |  | enum: `LOCAL_MANAGER`, `NORMAL` |
+    | `role` | v |  | enum: `LOCAL_MANAGER`, `MODERATOR`, `NORMAL` |
 
     **E.g.:**
 
@@ -301,9 +302,13 @@ Note that, the member must existed under your account, or you would get an 404 e
     | 429 | Too Many Request | hit rate limit |
     | 500 | Internal Server Error | |
 
+- **Rate Limit**:
+
+    10 requests per second
+
 ### [POST] Add a member into chatroom
 
-Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically creating the relationship between a member ID and a chatroom for further account manipulation, e.g. promoting as a chatroom manager while the member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line61) for more details.
+Add an existed member to a chatroom. Please note that adding a member into a chatroom is systematically creating the relationship between a member ID and a chatroom for further account manipulation, e.g. promoting as a chatroom manager while the member himself might actually stay out of the chatroom. The only way that a member can literally join in a chatroom and be able to chat with the others is through another API method `connect(chatroomName, options)`, please see [here](https://straas.github.io/StraaS-web-messaging/message-sdk.js.html#line60) for more details.
 
 - **Method**: POST `/chat-user`
 - **Example**:
@@ -350,6 +355,72 @@ Add an existed member to a chatroom. Please note that adding a member into a cha
 - **Rate Limit**:
 
     10 requests per second
+
+### [GET] Get a member's data of a chatroom
+This API gets the member's data of some chatroom. A member might have different roles in different chats. Note that, this API only gets member's data (guest doesn't have member_id, and its role is always `NORMAL`)
+
+- **Method**: GET `/chat-user`
+- **Example**:
+
+    ```sh
+      curl -H "Content-Type: application/json" -H "Authorization: Bearer <TOKEN>" \
+        -XGET <host>/chat-user?chatroom_name=<CHATROOM_NAME>&member_id=<MEMBER_ID>
+    ```
+
+- **Headers**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    |Authorization|v|app token belongs to partner|JWT generated from CMS, contains account_id|
+
+- **Query Parameters**:
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+    | `member_id` | v |  |  |
+    | `chatroom_name` | v |  | length range [2, 60] |
+
+- **Request Body**: `application/json`
+
+    | Name | Mandatory | Meaning | Note |
+    |---|---|---|---|
+
+- **Response**:
+
+    **200**
+
+    | Name | Meaning | Note |
+    |---|---|---|
+    | `member_id` |  |  |
+    | `chatroom_name` |  |  |
+    | `name` |  | if member doesn't have a name, it would be member_id |
+    | `avatar_url` |  |  |
+    | `personal_url` |  |  |
+    | `role` |  | more about [role](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service) |
+
+    ```json
+    {
+      "member_id": "some_member@ikala.tv",
+      "chatroom_name": "some_chat",
+      "name": "some_name",
+      "avatar_url": "https://some.picture/ooo.jpg",
+      "peronsal_url": "some url",
+      "role": "NORMAL"
+    }
+    ```
+- **Error Response**:
+
+    | Code | Type | Description |
+    | --- | --- | --- |
+    | 400 | Bad Request | invalid parameter |
+    | 401 | Unauthorized | wrong /expired token |
+    | 404 | Not Found | chat/member not found |
+    | 429 | Too Many Request | hit rate limit |
+    | 500 | Internal Server Error | |
+
+- **Rate Limit**:
+
+    100 requests per second
 
 ## Message API
 Message APIs could let you sync and control related messages.
@@ -646,7 +717,7 @@ Create a message from server side of some partners, then it would be broadcasted
 
     ```sh
       curl -H "Content-Type: application/json" \
-      -H "Authorization: Bearer <TOKEN>" -X GET \      
+      -H "Authorization: Bearer <TOKEN>" -X GET \
       <host>/banned-words
     ```
 
@@ -765,7 +836,7 @@ Set a metadata key-value pair to a chatroom
 - **Rate Limit**:
 
     | Type | Limit |
-    | --- | --- | 
+    | --- | --- |
     | Broadcast | 1 request per second per chatroom |
     | None-broadcast | 1 request per 30 seconds per chatroom |
 
