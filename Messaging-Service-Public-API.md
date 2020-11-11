@@ -78,7 +78,7 @@ Create a chatroom without an owner. Note that the `chat_id` in the response does
 
     | Name | Meaning | Note |
     |---|---|---|
-    | `chat_id` | unique id of chat | mongo generated id |
+    | `chat_id` | unique id of chat | mongo generated id. it's useless in our message sdk, do not need to store it. |
 
     ```json
     {
