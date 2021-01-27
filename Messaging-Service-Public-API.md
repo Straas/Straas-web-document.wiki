@@ -838,7 +838,7 @@ Set a metadata key-value pair to a chatroom
     | Type | Limit |
     | --- | --- |
     | Broadcast | 1 request per second per chatroom |
-    | None-broadcast | 1 request per 30 seconds per chatroom |
+    | None-broadcast | 30 request per second per chatroom |
 
 - **Remark**:
 
