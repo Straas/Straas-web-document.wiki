@@ -19,7 +19,7 @@ And currently have following functions:
 
 ### Message api
 1. [`GET` `/sync-aggregated-data`](#get-sync-aggregated-data)
-1. [`POST` `/archive-msg`](#post-archive-messages)
+1. [To be deprecated][`POST` `/archive-msg`](#post-archive-messages)
 1. [`POST` `/app/messages`](#post-create-message)
 1. [`PUT` `/banned_words`](#put-set-banned-word)
 1. [`GET` `/banned_words`](#get-get-banned-word)
@@ -489,6 +489,8 @@ Get recently(**within two months**) changed aggregated data of some chats that b
 
 
 ### [POST] Archive Messages
+
+**Note that, this api is going to be deprecatd.**
 
 Since get-messages-by-chat API only allow users to retrieve recent messages, for the requirement to retrieve old messages, archive-msg API archives messages with user generated id and given date range. Although API only
 allows to archive recent messages too, archived messages will be kept for a long time. End user could retrieve archived messages via our SDK with the archive id.
