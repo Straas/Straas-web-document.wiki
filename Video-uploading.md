@@ -1,4 +1,4 @@
-By using StraaS to accelerate your online business, you might want to upload your existing videos. Besides our CMS had already provided UI for you to achieve it. For the following extra needs, video upload API is the way to go:
+By using Straas to accelerate your online business, you might want to upload your existing videos. Besides our CMS had already provided UI for you to achieve it. For the following extra needs, video upload API is the way to go:
 
 * You want to integrate video upload function into your own system
 * You got lots of videos along with its metadata to upload
@@ -10,6 +10,7 @@ Here are the steps to upload videos through API.
 3. Transcode the video
 4. Check if the video is ready
 
+Note that, the uploading process should be implemented on server side. For security, it doesn't allow to upload video from customer's client side, e.g. web page. It might encounter CORS problem.
 
 ## Create a video ingestion
 Call API to [create a video ingestion](https://straas.github.io/Straas-web-document/#video-create-video-ingestion)
