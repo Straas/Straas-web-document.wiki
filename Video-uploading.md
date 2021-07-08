@@ -12,12 +12,12 @@ Here are the steps to upload videos through API.
 
 
 ## Create a video ingestion
-Call API to [create a video ingestion](https://straas.github.io/StraaS-web-document/#video-create-video-ingestion)
+Call API to [create a video ingestion](https://straas.github.io/Straas-web-document/#video-create-video-ingestion)
 , you have to specify `content_type` for your file to upload. We currently support video/mp4(.mp4), video/avi(.avi) and video/quicktime(.mov).
 
 Don't forget your specified `content_type` and the return `video_id` & `upload_url`, they will be used later.
 
-After creation, you could retrieve the info of video ingestion any time with `video_id` by [getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion).
+After creation, you could retrieve the info of video ingestion any time with `video_id` by [getting a video ingestion](https://straas.github.io/Straas-web-document/#video-get-video-ingestion).
 
 Please note that one video ingestion is only for one video file to upload.
 
@@ -35,14 +35,14 @@ If you succeed, you would receive HTTP 200 response with exact bytes of file siz
 What if you encounter a problem during the upload? Don't worry, you could just start over this upload process again and again before you go to the next step.
 
 ## Transcode the video
-After you finished file upload, [update the video ingestion](https://straas.github.io/StraaS-web-document/#video-transcode-video-ingestion) to notify our system to start transcoding.
+After you finished file upload, [update the video ingestion](https://straas.github.io/Straas-web-document/#video-transcode-video-ingestion) to notify our system to start transcoding.
 
 Once the `status` of video ingestion is turned into transcoding, you should never touch the `upload_url` again, and wait till it completed.
 
 ## Check if the video is ready
 Since the transcoding time for each video is different, you have to check the `status` and `progress_percent ` by
-[getting a video ingestion](https://straas.github.io/StraaS-web-document/#video-get-video-ingestion). And the time needed approximately equals to your video length.
+[getting a video ingestion](https://straas.github.io/Straas-web-document/#video-get-video-ingestion). And the time needed approximately equals to your video length.
 
 When the `status` of video ingestion becomes completed, you just finished the whole upload process.
 
-You could then [get video details](https://straas.github.io/StraaS-web-document/#video-get-video-details), [update video details](https://straas.github.io/StraaS-web-document/#video-update-video-details) and publish your video.
+You could then [get video details](https://straas.github.io/Straas-web-document/#video-get-video-details), [update video details](https://straas.github.io/Straas-web-document/#video-update-video-details) and publish your video.
